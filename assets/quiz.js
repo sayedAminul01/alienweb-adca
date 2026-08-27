@@ -9,6 +9,13 @@
 (function () {
   'use strict';
 
+  /* Certificate offer shown on the result screen. CERT_MIN is the pass mark
+   * that unlocks it; below that the student is nudged to retake instead. */
+  var CERT_MIN = 50;
+  var CERT_DISCOUNT = 40;
+  var WA_NUMBER = '919365489154';
+  var SITE_NAME = 'adca.alienweb.in';
+
   /* ---------- theme (shared with alienweb.in behaviour) ---------- */
   var root = document.documentElement;
   var THEME_KEY = 'alienweb-theme';
@@ -194,10 +201,70 @@
           '</div>' +
           '<button class="btn btn-primary" id="again">Try again</button>' +
         '</div>' +
+        certBlock(pct, correct) +
+        '<div class="result-ad" id="result-ad"></div>' +
         '<div class="review"><h3>Answer review</h3>' + review + '</div>';
 
       document.getElementById('again').addEventListener('click', renderIntro);
+      mountResultAd();
       shell.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    /* ---------- certificate offer ---------- */
+
+    /*
+     * Students who score 50% or more are offered the discounted certificate
+     * from Alien Institute of Computer. The WhatsApp message is prefilled with
+     * the score so the institute can see the result without asking for it —
+     * but the score is only ever put into a link the student chooses to open,
+     * never sent anywhere on its own.
+     */
+    function certBlock(pct, correct) {
+      if (pct < CERT_MIN) {
+        return '<div class="retry-note">' +
+                 '<p>Score ' + CERT_MIN + '% or above to unlock ' + CERT_DISCOUNT +
+                 '% off a certificate from Alien Institute of Computer. ' +
+                 'Review your answers below and try again.</p>' +
+               '</div>';
+      }
+
+      var testName = config.certTest || config.title || 'online test';
+      var msg = 'Hello Alien Institute of Computer,\n\n' +
+                'I have completed the ' + testName + ' on ' + SITE_NAME + '.\n' +
+                'My score: ' + pct + '% (' + correct + ' of ' + questions.length + ' correct)\n' +
+                'Date: ' + new Date().toLocaleDateString('en-GB') + '\n\n' +
+                'I would like to claim the ' + CERT_DISCOUNT +
+                '% discount on the course certificate. Please share the details.';
+
+      return '<div class="cert-cta">' +
+               '<span class="cert-badge">' + CERT_DISCOUNT + '% off unlocked</span>' +
+               '<h3>You qualify for a certificate at ' + CERT_DISCOUNT + '% off</h3>' +
+               '<p>You scored <b>' + pct + '%</b>. Students who score ' + CERT_MIN +
+                 '% or more can claim a course certificate from ' +
+                 '<b>Alien Institute of Computer</b> at ' + CERT_DISCOUNT +
+                 '% off. Send us your result on WhatsApp and we will take it from there.</p>' +
+               '<a class="btn btn-wa btn-lg" href="https://wa.me/' + WA_NUMBER +
+                 '?text=' + encodeURIComponent(msg) + '" target="_blank" rel="noopener">' +
+                 '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.2-.7.1s-.7 1-.9 1.2c-.2.2-.3.2-.6.1a8 8 0 0 1-2.4-1.5 9 9 0 0 1-1.7-2.1c-.2-.3 0-.5.1-.6l.5-.6.3-.5v-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3z"/><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>' +
+                 'Contact on WhatsApp' +
+               '</a>' +
+               '<p class="cert-note">Opens WhatsApp with your score filled in. Nothing is sent until you press send.</p>' +
+             '</div>';
+    }
+
+    /*
+     * The result ad markup lives in the page (so the slot id stays with the
+     * rest of the page's ad configuration) and is cloned in only once a result
+     * actually exists — an ad slot that is never revealed is never requested.
+     */
+    function mountResultAd() {
+      var tpl = document.getElementById('result-ad-tpl');
+      var host = document.getElementById('result-ad');
+      if (!tpl || !host) return;
+      host.appendChild(tpl.content.cloneNode(true));
+      try {
+        (window.adsbygoogle = window.adsbygoogle || []).push({});
+      } catch (e) {}
     }
 
     renderIntro();

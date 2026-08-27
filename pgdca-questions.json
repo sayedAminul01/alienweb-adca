@@ -1,0 +1,7692 @@
+{
+ "topics": [
+  {
+   "topic": "C Programming",
+   "category": "programming",
+   "questions": [
+    {
+     "q": "Who developed the C programming language?",
+     "o": [
+      "James Gosling",
+      "Dennis Ritchie",
+      "Bjarne Stroustrup",
+      "Guido van Rossum"
+     ],
+     "a": 1
+    },
+    {
+     "q": "At which laboratory was C originally developed?",
+     "o": [
+      "IBM Research",
+      "Bell Laboratories",
+      "Xerox PARC",
+      "MIT Media Lab"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which of these is the correct extension for a C source file?",
+     "o": [
+      ".cpp",
+      ".c",
+      ".cs",
+      ".class"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Execution of a C program always begins with which function?",
+     "o": [
+      "start()",
+      "begin()",
+      "main()",
+      "init()"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Which symbol is used to end most statements in C?",
+     "o": [
+      "Colon (:)",
+      "Semicolon (;)",
+      "Full stop (.)",
+      "Comma (,)"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the size of an int on a typical 32-bit compiler?",
+     "o": [
+      "1 byte",
+      "2 bytes",
+      "4 bytes",
+      "8 bytes"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Which header file must be included to use printf() and scanf()?",
+     "o": [
+      "conio.h",
+      "stdio.h",
+      "stdlib.h",
+      "string.h"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which format specifier is used to print an integer?",
+     "o": [
+      "%c",
+      "%d",
+      "%f",
+      "%s"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which format specifier is used to print a float value?",
+     "o": [
+      "%d",
+      "%f",
+      "%c",
+      "%l"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which format specifier is used to read a string with scanf()?",
+     "o": [
+      "%c",
+      "%d",
+      "%s",
+      "%p"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What is the value of an uninitialised local variable in C?",
+     "o": [
+      "Always zero",
+      "Always one",
+      "Undefined (garbage)",
+      "NULL"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Which keyword is used to define a constant value in C?",
+     "o": [
+      "final",
+      "const",
+      "static",
+      "fixed"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which of these is NOT a valid C keyword?",
+     "o": [
+      "auto",
+      "register",
+      "function",
+      "volatile"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Which operator is used to get the address of a variable?",
+     "o": [
+      "*",
+      "&",
+      "#",
+      "@"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which operator is used to access the value stored at an address?",
+     "o": [
+      "&",
+      "*",
+      "->",
+      "."
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does the modulus operator % return?",
+     "o": [
+      "The quotient",
+      "The remainder",
+      "The percentage",
+      "The power"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the result of 7 / 2 when both operands are integers in C?",
+     "o": [
+      "3.5",
+      "3",
+      "4",
+      "0"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which operator has the highest precedence in C?",
+     "o": [
+      "+",
+      "*",
+      "()",
+      "="
+     ],
+     "a": 2
+    },
+    {
+     "q": "What does the ++ operator do?",
+     "o": [
+      "Adds two variables",
+      "Increases the value by one",
+      "Doubles the value",
+      "Squares the value"
+     ],
+     "a": 1
+    },
+    {
+     "q": "In i++ (post-increment), when is the value of i increased?",
+     "o": [
+      "Before the expression is evaluated",
+      "After the expression is evaluated",
+      "It is never increased",
+      "Only inside loops"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which of these is a logical operator in C?",
+     "o": [
+      "&&",
+      "&",
+      "%",
+      "<<"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which operator is the equality comparison in C?",
+     "o": [
+      "=",
+      "==",
+      "===",
+      ":="
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the ternary operator in C?",
+     "o": [
+      "? :",
+      "&& ||",
+      "++ --",
+      "<< >>"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which loop in C is guaranteed to execute at least once?",
+     "o": [
+      "for loop",
+      "while loop",
+      "do-while loop",
+      "nested loop"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Which statement immediately exits a loop in C?",
+     "o": [
+      "continue",
+      "break",
+      "return",
+      "exit"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which statement skips the rest of the current loop iteration?",
+     "o": [
+      "break",
+      "continue",
+      "goto",
+      "skip"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How many times does the loop 'for(i=0; i<5; i++)' run?",
+     "o": [
+      "4 times",
+      "5 times",
+      "6 times",
+      "Infinite"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which control statement is used to choose between many fixed values?",
+     "o": [
+      "if-else",
+      "switch",
+      "while",
+      "for"
+     ],
+     "a": 1
+    },
+    {
+     "q": "In a switch statement, what happens if break is omitted from a case?",
+     "o": [
+      "The program crashes",
+      "Execution falls through to the next case",
+      "The switch exits",
+      "The case is skipped"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What can a switch statement in C NOT switch on?",
+     "o": [
+      "int",
+      "char",
+      "float",
+      "enum"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What is the index of the first element of an array in C?",
+     "o": [
+      "-1",
+      "0",
+      "1",
+      "Depends on the compiler"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How is an array of 10 integers declared in C?",
+     "o": [
+      "int arr(10);",
+      "int arr[10];",
+      "array int arr[10];",
+      "int arr{10};"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does the name of an array represent in C?",
+     "o": [
+      "The first element's value",
+      "The address of the first element",
+      "The array size",
+      "The last element"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Does C check array bounds at run time?",
+     "o": [
+      "Yes, always",
+      "No, it does not",
+      "Only for char arrays",
+      "Only in debug mode"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which character terminates a string in C?",
+     "o": [
+      "\\n",
+      "\\0",
+      "\\t",
+      "EOF"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which function returns the length of a string in C?",
+     "o": [
+      "length()",
+      "strlen()",
+      "size()",
+      "count()"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which function copies one string into another?",
+     "o": [
+      "strcat()",
+      "strcpy()",
+      "strcmp()",
+      "strchr()"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which function joins two strings together?",
+     "o": [
+      "strcpy()",
+      "strcat()",
+      "strlen()",
+      "strrev()"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does strcmp() return when two strings are equal?",
+     "o": [
+      "1",
+      "0",
+      "-1",
+      "NULL"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How much memory does char str[10] reserve?",
+     "o": [
+      "9 bytes",
+      "10 bytes",
+      "11 bytes",
+      "20 bytes"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a pointer in C?",
+     "o": [
+      "A variable that stores a memory address",
+      "A special kind of loop",
+      "A type of array",
+      "A comment marker"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How is an integer pointer declared?",
+     "o": [
+      "int p*;",
+      "int *p;",
+      "pointer int p;",
+      "int &p;"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What value does a NULL pointer hold?",
+     "o": [
+      "A random address",
+      "Address zero / no valid address",
+      "The first array element",
+      "-1"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which function allocates memory dynamically at run time?",
+     "o": [
+      "alloc()",
+      "malloc()",
+      "new()",
+      "create()"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which function releases dynamically allocated memory?",
+     "o": [
+      "delete()",
+      "free()",
+      "remove()",
+      "clear()"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How does calloc() differ from malloc()?",
+     "o": [
+      "It is faster",
+      "It initialises the memory to zero",
+      "It cannot fail",
+      "It works only for strings"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which function resizes a previously allocated memory block?",
+     "o": [
+      "resize()",
+      "realloc()",
+      "remalloc()",
+      "expand()"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does malloc() return if the allocation fails?",
+     "o": [
+      "0",
+      "NULL",
+      "-1",
+      "A garbage address"
+     ],
+     "a": 1
+    },
+    {
+     "q": "In C, how are arguments passed to a function by default?",
+     "o": [
+      "By reference",
+      "By value",
+      "By pointer",
+      "By name"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a function that calls itself called?",
+     "o": [
+      "Nested function",
+      "Recursive function",
+      "Inline function",
+      "Static function"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What must every recursive function have to avoid infinite recursion?",
+     "o": [
+      "A loop",
+      "A base condition",
+      "A global variable",
+      "A pointer"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does the return type void mean for a function?",
+     "o": [
+      "It returns zero",
+      "It returns nothing",
+      "It returns a pointer",
+      "It returns an error"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a structure in C?",
+     "o": [
+      "A collection of variables of different data types under one name",
+      "A type of loop",
+      "A built-in function",
+      "A pointer array"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which keyword defines a structure in C?",
+     "o": [
+      "class",
+      "struct",
+      "record",
+      "type"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which operator accesses a structure member through a pointer?",
+     "o": [
+      ".",
+      "->",
+      "::",
+      "&"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How does a union differ from a structure?",
+     "o": [
+      "A union can hold only integers",
+      "All union members share the same memory location",
+      "A union cannot be nested",
+      "A union has no members"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which storage class keeps a local variable's value between function calls?",
+     "o": [
+      "auto",
+      "static",
+      "register",
+      "extern"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which storage class suggests storing a variable in a CPU register?",
+     "o": [
+      "static",
+      "register",
+      "extern",
+      "volatile"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which storage class declares a variable defined in another file?",
+     "o": [
+      "static",
+      "extern",
+      "auto",
+      "const"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which mode opens a file for reading in C?",
+     "o": [
+      "\"w\"",
+      "\"r\"",
+      "\"a\"",
+      "\"x\""
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which file mode adds data to the end of an existing file?",
+     "o": [
+      "\"r\"",
+      "\"w\"",
+      "\"a\"",
+      "\"r+\""
+     ],
+     "a": 2
+    },
+    {
+     "q": "What happens when a file is opened in \"w\" mode and already exists?",
+     "o": [
+      "It is appended to",
+      "Its contents are erased",
+      "An error occurs",
+      "It is opened read-only"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which function closes an open file in C?",
+     "o": [
+      "close()",
+      "fclose()",
+      "endfile()",
+      "fend()"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does fopen() return if the file cannot be opened?",
+     "o": [
+      "0",
+      "NULL",
+      "-1",
+      "EOF"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which preprocessor directive includes a header file?",
+     "o": [
+      "#define",
+      "#include",
+      "#import",
+      "#header"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which preprocessor directive creates a macro?",
+     "o": [
+      "#include",
+      "#define",
+      "#macro",
+      "#const"
+     ],
+     "a": 1
+    },
+    {
+     "q": "When does the preprocessor run?",
+     "o": [
+      "After compilation",
+      "Before compilation",
+      "During linking",
+      "At run time"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which symbol begins a single-line comment in C99 and later?",
+     "o": [
+      "#",
+      "//",
+      "--",
+      "**"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How is a multi-line comment written in C?",
+     "o": [
+      "// ... //",
+      "/* ... */",
+      "<!-- ... -->",
+      "''' ... '''"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the output of printf(\"%d\", 10 > 5); in C?",
+     "o": [
+      "0",
+      "1",
+      "10",
+      "5"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which of these correctly represents a two-dimensional array?",
+     "o": [
+      "int a[3,4];",
+      "int a[3][4];",
+      "int a(3)(4);",
+      "int a{3}{4};"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the value of sizeof(char) in C?",
+     "o": [
+      "1",
+      "2",
+      "4",
+      "8"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which of these is NOT a valid variable name in C?",
+     "o": [
+      "total_marks",
+      "_count",
+      "2ndValue",
+      "value2"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Is C a case-sensitive language?",
+     "o": [
+      "Yes",
+      "No",
+      "Only for keywords",
+      "Only for functions"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What does the exit() function do?",
+     "o": [
+      "Exits the current loop",
+      "Terminates the program",
+      "Closes a file",
+      "Returns from a function"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which library must be included to use malloc() and free()?",
+     "o": [
+      "stdio.h",
+      "stdlib.h",
+      "string.h",
+      "math.h"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the purpose of the typedef keyword?",
+     "o": [
+      "To create a new data type from scratch",
+      "To give an existing type a new name",
+      "To convert one type to another",
+      "To delete a type"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which escape sequence moves the cursor to a new line?",
+     "o": [
+      "\\t",
+      "\\n",
+      "\\r",
+      "\\b"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which escape sequence inserts a horizontal tab?",
+     "o": [
+      "\\n",
+      "\\t",
+      "\\v",
+      "\\a"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does the getchar() function do?",
+     "o": [
+      "Prints a character",
+      "Reads a single character from input",
+      "Deletes a character",
+      "Converts a character to uppercase"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the correct way to compare two strings in C?",
+     "o": [
+      "Using ==",
+      "Using strcmp()",
+      "Using equals()",
+      "Using ="
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "topic": "Web Technology",
+   "category": "web",
+   "questions": [
+    {
+     "q": "What does HTML stand for?",
+     "o": [
+      "Hyper Text Markup Language",
+      "High Level Text Machine Language",
+      "Hyperlink Text Management Language",
+      "Home Tool Markup Language"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which tag is the root element of an HTML document?",
+     "o": [
+      "<head>",
+      "<html>",
+      "<body>",
+      "<doc>"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which tag contains the visible page content?",
+     "o": [
+      "<head>",
+      "<body>",
+      "<main>",
+      "<content>"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which tag defines the largest heading in HTML?",
+     "o": [
+      "<h6>",
+      "<h1>",
+      "<head>",
+      "<big>"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which tag creates a hyperlink?",
+     "o": [
+      "<link>",
+      "<a>",
+      "<href>",
+      "<url>"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which attribute of the <a> tag specifies the destination URL?",
+     "o": [
+      "src",
+      "href",
+      "link",
+      "target"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which tag inserts an image into a page?",
+     "o": [
+      "<picture>",
+      "<img>",
+      "<image>",
+      "<src>"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which attribute provides alternative text for an image?",
+     "o": [
+      "title",
+      "alt",
+      "desc",
+      "caption"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which tag creates an unordered (bulleted) list?",
+     "o": [
+      "<ol>",
+      "<ul>",
+      "<li>",
+      "<dl>"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which tag creates a numbered list?",
+     "o": [
+      "<ul>",
+      "<ol>",
+      "<nl>",
+      "<list>"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which tag defines an item inside a list?",
+     "o": [
+      "<item>",
+      "<li>",
+      "<dt>",
+      "<opt>"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which tag creates a table row?",
+     "o": [
+      "<td>",
+      "<tr>",
+      "<th>",
+      "<table>"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which tag defines a table header cell?",
+     "o": [
+      "<td>",
+      "<th>",
+      "<thead>",
+      "<header>"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which tag creates a line break?",
+     "o": [
+      "<break>",
+      "<br>",
+      "<lb>",
+      "<newline>"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which tag creates a horizontal rule?",
+     "o": [
+      "<line>",
+      "<hr>",
+      "<rule>",
+      "<div>"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which HTML tag is used to create a form?",
+     "o": [
+      "<input>",
+      "<form>",
+      "<field>",
+      "<submit>"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which form attribute specifies where the data is sent?",
+     "o": [
+      "method",
+      "action",
+      "target",
+      "url"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which HTTP method sends form data in the URL query string?",
+     "o": [
+      "POST",
+      "GET",
+      "PUT",
+      "PATCH"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which HTTP method is preferred for sending sensitive form data?",
+     "o": [
+      "GET",
+      "POST",
+      "HEAD",
+      "OPTIONS"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which input type creates a password field?",
+     "o": [
+      "type=\"secret\"",
+      "type=\"password\"",
+      "type=\"hidden\"",
+      "type=\"text\""
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which input type creates a set of options where only one can be chosen?",
+     "o": [
+      "checkbox",
+      "radio",
+      "select",
+      "option"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which input type allows multiple selections from a set?",
+     "o": [
+      "radio",
+      "checkbox",
+      "button",
+      "range"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does CSS stand for?",
+     "o": [
+      "Computer Style Sheets",
+      "Cascading Style Sheets",
+      "Creative Styling System",
+      "Central Style Source"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is CSS mainly used for?",
+     "o": [
+      "Adding interactivity",
+      "Controlling the presentation and layout of HTML",
+      "Storing data",
+      "Handling server requests"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which CSS selector targets an element by its id?",
+     "o": [
+      ".name",
+      "#name",
+      "name",
+      "*name"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which CSS selector targets elements by class?",
+     "o": [
+      "#name",
+      ".name",
+      "name",
+      "@name"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which CSS property changes the text colour?",
+     "o": [
+      "text-color",
+      "color",
+      "font-color",
+      "foreground"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which CSS property changes the background colour?",
+     "o": [
+      "bgcolor",
+      "background-color",
+      "back-color",
+      "color-bg"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which CSS property sets the space inside an element's border?",
+     "o": [
+      "margin",
+      "padding",
+      "spacing",
+      "border-space"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which CSS property sets the space outside an element's border?",
+     "o": [
+      "padding",
+      "margin",
+      "gap",
+      "offset"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which CSS property controls the size of text?",
+     "o": [
+      "text-size",
+      "font-size",
+      "size",
+      "font-height"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which CSS type has the highest priority in the cascade?",
+     "o": [
+      "External stylesheet",
+      "Internal stylesheet",
+      "Inline style",
+      "Browser default"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Which tag links an external CSS file to an HTML document?",
+     "o": [
+      "<style>",
+      "<link>",
+      "<css>",
+      "<script>"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which CSS display value places elements in a flexible row or column?",
+     "o": [
+      "block",
+      "flex",
+      "inline",
+      "table"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which CSS position value positions an element relative to the viewport?",
+     "o": [
+      "relative",
+      "fixed",
+      "static",
+      "absolute"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which CSS feature applies different styles at different screen sizes?",
+     "o": [
+      "Media queries",
+      "Pseudo-classes",
+      "Transitions",
+      "Selectors"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is the CSS box model made up of?",
+     "o": [
+      "Content, padding, border, margin",
+      "Header, body, footer",
+      "Width and height only",
+      "Rows and columns"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which scripting language runs in the browser to add interactivity?",
+     "o": [
+      "Java",
+      "JavaScript",
+      "PHP",
+      "Python"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which HTML tag embeds JavaScript in a page?",
+     "o": [
+      "<js>",
+      "<script>",
+      "<code>",
+      "<java>"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Is JavaScript the same language as Java?",
+     "o": [
+      "Yes, they are identical",
+      "No, they are entirely different languages",
+      "Java is a subset of JavaScript",
+      "They differ only in syntax"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which JavaScript keyword declares a block-scoped variable?",
+     "o": [
+      "var",
+      "let",
+      "int",
+      "define"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which JavaScript keyword declares a value that cannot be reassigned?",
+     "o": [
+      "let",
+      "const",
+      "final",
+      "static"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which JavaScript method writes a message to the browser console?",
+     "o": [
+      "print()",
+      "console.log()",
+      "alert()",
+      "write()"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which JavaScript method finds an element by its id?",
+     "o": [
+      "getElement()",
+      "document.getElementById()",
+      "findById()",
+      "querySelectorId()"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does DOM stand for?",
+     "o": [
+      "Document Object Model",
+      "Data Output Method",
+      "Dynamic Object Manager",
+      "Domain Object Map"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which JavaScript operator checks value and type equality?",
+     "o": [
+      "==",
+      "===",
+      "=",
+      "!="
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which JavaScript function displays a pop-up message box?",
+     "o": [
+      "message()",
+      "alert()",
+      "popup()",
+      "show()"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is an event in JavaScript?",
+     "o": [
+      "A syntax error",
+      "An action such as a click that a script can respond to",
+      "A variable type",
+      "A loop"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which JavaScript data type holds true or false?",
+     "o": [
+      "String",
+      "Boolean",
+      "Number",
+      "Object"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does JSON stand for?",
+     "o": [
+      "JavaScript Object Notation",
+      "Java Source Object Name",
+      "Joint Standard Object Network",
+      "JavaScript Online Node"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What does URL stand for?",
+     "o": [
+      "Universal Reference Link",
+      "Uniform Resource Locator",
+      "Unified Routing Language",
+      "User Registered Location"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does HTTP stand for?",
+     "o": [
+      "Hyper Text Transfer Protocol",
+      "High Transfer Text Protocol",
+      "Hyperlink Transmission Text Process",
+      "Host Transfer Test Protocol"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is the main difference between HTTP and HTTPS?",
+     "o": [
+      "HTTPS is faster",
+      "HTTPS encrypts the connection with TLS",
+      "HTTP supports images",
+      "There is no difference"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which HTTP status code means 'Not Found'?",
+     "o": [
+      "200",
+      "301",
+      "404",
+      "500"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Which HTTP status code means the request succeeded?",
+     "o": [
+      "200",
+      "302",
+      "404",
+      "503"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which HTTP status code indicates a permanent redirect?",
+     "o": [
+      "200",
+      "301",
+      "404",
+      "403"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which HTTP status code indicates an internal server error?",
+     "o": [
+      "400",
+      "403",
+      "500",
+      "404"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What is a web browser?",
+     "o": [
+      "A server that hosts websites",
+      "Software that requests and displays web pages",
+      "A search engine",
+      "A database"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a web server?",
+     "o": [
+      "A program that stores and delivers web pages to clients",
+      "A web browser",
+      "A modem",
+      "A search engine"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which of these is a popular open-source web server?",
+     "o": [
+      "Chrome",
+      "Apache",
+      "Photoshop",
+      "MySQL"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which language is commonly used for server-side scripting with MySQL?",
+     "o": [
+      "CSS",
+      "PHP",
+      "HTML",
+      "XML"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the purpose of a cookie in a web browser?",
+     "o": [
+      "Speeding up the CPU",
+      "Storing small pieces of data about a user's session",
+      "Blocking ads",
+      "Compressing images"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does XML stand for?",
+     "o": [
+      "Extensible Markup Language",
+      "Extended Machine Language",
+      "External Media Link",
+      "Executable Markup Layer"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is the main difference between HTML and XML?",
+     "o": [
+      "HTML displays data, XML describes and carries data",
+      "XML is older",
+      "HTML cannot use tags",
+      "They are identical"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is responsive web design?",
+     "o": [
+      "A site that loads quickly",
+      "A design that adapts its layout to different screen sizes",
+      "A site with animations",
+      "A site that uses only images"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which tag defines the title shown in the browser tab?",
+     "o": [
+      "<head>",
+      "<title>",
+      "<header>",
+      "<h1>"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which meta tag is essential for mobile responsive pages?",
+     "o": [
+      "charset",
+      "viewport",
+      "description",
+      "robots"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "topic": "SQL and RDBMS",
+   "category": "database",
+   "questions": [
+    {
+     "q": "What does SQL stand for?",
+     "o": [
+      "Structured Query Language",
+      "Simple Question Language",
+      "Sequential Query Logic",
+      "System Query Layer"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What does RDBMS stand for?",
+     "o": [
+      "Rapid Database Management System",
+      "Relational Database Management System",
+      "Remote Data Backup Management System",
+      "Recorded Data Batch Management System"
+     ],
+     "a": 1
+    },
+    {
+     "q": "In a relational database, what is a table also called?",
+     "o": [
+      "Tuple",
+      "Relation",
+      "Attribute",
+      "Domain"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a row in a database table also called?",
+     "o": [
+      "Attribute",
+      "Tuple",
+      "Domain",
+      "Schema"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a column in a database table also called?",
+     "o": [
+      "Tuple",
+      "Attribute",
+      "Record",
+      "Index"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the degree of a relation?",
+     "o": [
+      "The number of rows",
+      "The number of columns",
+      "The number of indexes",
+      "The number of keys"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the cardinality of a relation?",
+     "o": [
+      "The number of columns",
+      "The number of rows",
+      "The number of tables",
+      "The number of constraints"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which key uniquely identifies each record in a table?",
+     "o": [
+      "Foreign key",
+      "Primary key",
+      "Candidate key",
+      "Composite key"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Can a primary key column contain NULL values?",
+     "o": [
+      "Yes, always",
+      "No, never",
+      "Only one NULL",
+      "Only in MySQL"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a foreign key?",
+     "o": [
+      "A key from another country",
+      "A column that references the primary key of another table",
+      "A duplicate primary key",
+      "An encrypted key"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a candidate key?",
+     "o": [
+      "Any column with data",
+      "An attribute or set of attributes that could serve as the primary key",
+      "A deleted key",
+      "A key that allows NULLs"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a composite key?",
+     "o": [
+      "A key made of two or more columns",
+      "A key that is encrypted",
+      "A key in another table",
+      "An automatically generated key"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which SQL category includes CREATE, ALTER and DROP?",
+     "o": [
+      "DML",
+      "DDL",
+      "DCL",
+      "TCL"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which SQL category includes SELECT, INSERT, UPDATE and DELETE?",
+     "o": [
+      "DDL",
+      "DML",
+      "DCL",
+      "TCL"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which SQL category includes GRANT and REVOKE?",
+     "o": [
+      "DDL",
+      "DML",
+      "DCL",
+      "TCL"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Which SQL category includes COMMIT and ROLLBACK?",
+     "o": [
+      "DDL",
+      "DML",
+      "DCL",
+      "TCL"
+     ],
+     "a": 3
+    },
+    {
+     "q": "Which SQL command retrieves data from a table?",
+     "o": [
+      "GET",
+      "SELECT",
+      "FETCH",
+      "READ"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which SQL command adds a new row to a table?",
+     "o": [
+      "ADD",
+      "INSERT",
+      "CREATE",
+      "APPEND"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which SQL command modifies existing rows?",
+     "o": [
+      "MODIFY",
+      "UPDATE",
+      "CHANGE",
+      "ALTER"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which SQL command removes rows from a table but keeps its structure?",
+     "o": [
+      "DROP",
+      "DELETE",
+      "REMOVE",
+      "ERASE"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which SQL command removes an entire table including its structure?",
+     "o": [
+      "DELETE",
+      "DROP",
+      "TRUNCATE",
+      "CLEAR"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the key difference between DELETE and TRUNCATE?",
+     "o": [
+      "There is none",
+      "TRUNCATE removes all rows quickly and cannot use a WHERE clause",
+      "DELETE is faster",
+      "TRUNCATE deletes the table structure"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which clause filters rows in a SELECT statement?",
+     "o": [
+      "FILTER",
+      "WHERE",
+      "HAVING",
+      "ORDER BY"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which clause sorts the result of a query?",
+     "o": [
+      "SORT BY",
+      "ORDER BY",
+      "GROUP BY",
+      "ARRANGE"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which keyword sorts results in descending order?",
+     "o": [
+      "DOWN",
+      "DESC",
+      "REVERSE",
+      "BACKWARD"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which clause groups rows that share a value?",
+     "o": [
+      "ORDER BY",
+      "GROUP BY",
+      "PARTITION",
+      "CLUSTER"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which clause filters groups after GROUP BY?",
+     "o": [
+      "WHERE",
+      "HAVING",
+      "FILTER",
+      "WHEN"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the difference between WHERE and HAVING?",
+     "o": [
+      "They are identical",
+      "WHERE filters rows before grouping; HAVING filters groups after",
+      "HAVING is faster",
+      "WHERE only works with numbers"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which keyword removes duplicate rows from a result?",
+     "o": [
+      "UNIQUE",
+      "DISTINCT",
+      "SINGLE",
+      "ONLY"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which aggregate function returns the number of rows?",
+     "o": [
+      "SUM()",
+      "COUNT()",
+      "TOTAL()",
+      "NUM()"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which aggregate function returns the average of a column?",
+     "o": [
+      "MEAN()",
+      "AVG()",
+      "AVERAGE()",
+      "MID()"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which aggregate function returns the largest value?",
+     "o": [
+      "TOP()",
+      "MAX()",
+      "HIGH()",
+      "LARGE()"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which operator tests whether a value falls within a range?",
+     "o": [
+      "IN",
+      "BETWEEN",
+      "LIKE",
+      "RANGE"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which operator performs pattern matching on text?",
+     "o": [
+      "MATCH",
+      "LIKE",
+      "SIMILAR",
+      "PATTERN"
+     ],
+     "a": 1
+    },
+    {
+     "q": "In a LIKE pattern, what does the % wildcard match?",
+     "o": [
+      "Exactly one character",
+      "Zero or more characters",
+      "Only digits",
+      "Only letters"
+     ],
+     "a": 1
+    },
+    {
+     "q": "In a LIKE pattern, what does the underscore _ match?",
+     "o": [
+      "Zero or more characters",
+      "Exactly one character",
+      "A space",
+      "A number"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which operator checks whether a value is in a given list?",
+     "o": [
+      "BETWEEN",
+      "IN",
+      "LIKE",
+      "EXISTS"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How do you test for a NULL value in SQL?",
+     "o": [
+      "= NULL",
+      "IS NULL",
+      "== NULL",
+      "EQUALS NULL"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which JOIN returns only rows with matching values in both tables?",
+     "o": [
+      "LEFT JOIN",
+      "INNER JOIN",
+      "FULL JOIN",
+      "CROSS JOIN"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which JOIN returns all rows from the left table and matches from the right?",
+     "o": [
+      "INNER JOIN",
+      "LEFT JOIN",
+      "RIGHT JOIN",
+      "CROSS JOIN"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which JOIN returns the Cartesian product of two tables?",
+     "o": [
+      "INNER JOIN",
+      "CROSS JOIN",
+      "SELF JOIN",
+      "NATURAL JOIN"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a self join?",
+     "o": [
+      "A table joined with itself",
+      "A join with no condition",
+      "A join of three tables",
+      "An automatic join"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is a view in SQL?",
+     "o": [
+      "A physical copy of a table",
+      "A virtual table based on the result of a query",
+      "A backup file",
+      "An index"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is an index used for in a database?",
+     "o": [
+      "Storing backups",
+      "Speeding up data retrieval",
+      "Encrypting data",
+      "Compressing tables"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a stored procedure?",
+     "o": [
+      "A saved query result",
+      "A precompiled set of SQL statements stored in the database",
+      "A backup routine",
+      "A table constraint"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a trigger in a database?",
+     "o": [
+      "A manual command",
+      "Code that runs automatically in response to a table event",
+      "A type of index",
+      "A user permission"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does the ACID acronym stand for in transactions?",
+     "o": [
+      "Atomicity, Consistency, Isolation, Durability",
+      "Access, Control, Integrity, Data",
+      "Automatic, Correct, Indexed, Distributed",
+      "Aggregate, Compute, Insert, Delete"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which ACID property ensures a transaction completes fully or not at all?",
+     "o": [
+      "Consistency",
+      "Atomicity",
+      "Isolation",
+      "Durability"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which ACID property ensures committed changes survive a system failure?",
+     "o": [
+      "Atomicity",
+      "Durability",
+      "Isolation",
+      "Consistency"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is normalisation in database design?",
+     "o": [
+      "Making all data uppercase",
+      "Organising data to reduce redundancy and improve integrity",
+      "Compressing the database",
+      "Backing up tables"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does First Normal Form (1NF) require?",
+     "o": [
+      "No partial dependencies",
+      "All attribute values must be atomic (indivisible)",
+      "No transitive dependencies",
+      "Every column must be indexed"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does Second Normal Form (2NF) eliminate?",
+     "o": [
+      "Repeating groups",
+      "Partial dependency on part of a composite key",
+      "Transitive dependency",
+      "Multi-valued dependency"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does Third Normal Form (3NF) eliminate?",
+     "o": [
+      "Partial dependency",
+      "Transitive dependency",
+      "Atomic values",
+      "Foreign keys"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is denormalisation?",
+     "o": [
+      "Removing all data",
+      "Deliberately adding redundancy to improve read performance",
+      "Deleting a table",
+      "Encrypting a database"
+     ],
+     "a": 1
+    },
+    {
+     "q": "In an ER diagram, what shape usually represents an entity?",
+     "o": [
+      "Oval",
+      "Rectangle",
+      "Diamond",
+      "Circle"
+     ],
+     "a": 1
+    },
+    {
+     "q": "In an ER diagram, what shape usually represents a relationship?",
+     "o": [
+      "Rectangle",
+      "Diamond",
+      "Oval",
+      "Triangle"
+     ],
+     "a": 1
+    },
+    {
+     "q": "In an ER diagram, what shape usually represents an attribute?",
+     "o": [
+      "Rectangle",
+      "Oval",
+      "Diamond",
+      "Square"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which SQL statement changes the structure of an existing table?",
+     "o": [
+      "UPDATE",
+      "ALTER TABLE",
+      "MODIFY",
+      "CHANGE TABLE"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which constraint ensures all values in a column are different?",
+     "o": [
+      "NOT NULL",
+      "UNIQUE",
+      "CHECK",
+      "DEFAULT"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which constraint prevents a column from having empty values?",
+     "o": [
+      "UNIQUE",
+      "NOT NULL",
+      "PRIMARY KEY",
+      "CHECK"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which constraint validates data against a condition?",
+     "o": [
+      "CHECK",
+      "UNIQUE",
+      "DEFAULT",
+      "INDEX"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is a subquery?",
+     "o": [
+      "A query inside another query",
+      "A short query",
+      "A failed query",
+      "A saved query"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which command undoes changes made in the current transaction?",
+     "o": [
+      "COMMIT",
+      "ROLLBACK",
+      "UNDO",
+      "RESTORE"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which command permanently saves transaction changes?",
+     "o": [
+      "SAVE",
+      "COMMIT",
+      "WRITE",
+      "STORE"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Who proposed the relational model of databases?",
+     "o": [
+      "Charles Babbage",
+      "E. F. Codd",
+      "Alan Turing",
+      "Larry Ellison"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is DBMS software responsible for?",
+     "o": [
+      "Designing websites",
+      "Creating, managing and controlling access to databases",
+      "Compiling programs",
+      "Managing printers"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "topic": "Data Structures",
+   "category": "programming",
+   "questions": [
+    {
+     "q": "What is a data structure?",
+     "o": [
+      "A way of organising and storing data for efficient access",
+      "A type of computer hardware",
+      "A programming language",
+      "An operating system feature"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which data structure follows the Last In First Out (LIFO) principle?",
+     "o": [
+      "Queue",
+      "Stack",
+      "Linked list",
+      "Tree"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which data structure follows the First In First Out (FIFO) principle?",
+     "o": [
+      "Stack",
+      "Queue",
+      "Tree",
+      "Graph"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which operation adds an element to a stack?",
+     "o": [
+      "Enqueue",
+      "Push",
+      "Insert",
+      "Append"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which operation removes an element from a stack?",
+     "o": [
+      "Dequeue",
+      "Pop",
+      "Delete",
+      "Remove"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which operation adds an element to a queue?",
+     "o": [
+      "Push",
+      "Enqueue",
+      "Insert",
+      "Add"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which operation removes an element from a queue?",
+     "o": [
+      "Pop",
+      "Dequeue",
+      "Shift",
+      "Drop"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What happens when you try to push onto a full stack?",
+     "o": [
+      "Underflow",
+      "Overflow",
+      "The stack resizes",
+      "Nothing"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What happens when you try to pop from an empty stack?",
+     "o": [
+      "Overflow",
+      "Underflow",
+      "It returns zero",
+      "It returns NULL safely"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which notation places the operator after the operands, as in AB+?",
+     "o": [
+      "Infix",
+      "Prefix",
+      "Postfix",
+      "Mixfix"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Which notation places the operator before the operands, as in +AB?",
+     "o": [
+      "Infix",
+      "Prefix",
+      "Postfix",
+      "Reverse Polish"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which data structure is used to convert infix to postfix notation?",
+     "o": [
+      "Queue",
+      "Stack",
+      "Tree",
+      "Graph"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which data structure is used for function call management in most languages?",
+     "o": [
+      "Queue",
+      "Stack",
+      "Heap",
+      "Hash table"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a linked list?",
+     "o": [
+      "A fixed-size array",
+      "A sequence of nodes where each node points to the next",
+      "A sorted array",
+      "A type of tree"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does each node of a singly linked list contain?",
+     "o": [
+      "Data only",
+      "Data and a pointer to the next node",
+      "Two pointers only",
+      "Data and an index"
+     ],
+     "a": 1
+    },
+    {
+     "q": "In a doubly linked list, each node has how many pointers?",
+     "o": [
+      "One",
+      "Two",
+      "Three",
+      "None"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the main advantage of a linked list over an array?",
+     "o": [
+      "Faster random access",
+      "Dynamic size — it can grow and shrink at run time",
+      "Less memory per element",
+      "Simpler code"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the main disadvantage of a linked list compared with an array?",
+     "o": [
+      "It cannot store integers",
+      "No direct random access — you must traverse from the head",
+      "It has a fixed size",
+      "It cannot be sorted"
+     ],
+     "a": 1
+    },
+    {
+     "q": "In a circular linked list, what does the last node point to?",
+     "o": [
+      "NULL",
+      "The first node",
+      "Itself",
+      "The middle node"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the time complexity of accessing an element in an array by index?",
+     "o": [
+      "O(1)",
+      "O(n)",
+      "O(log n)",
+      "O(n log n)"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is the time complexity of searching an unsorted array linearly?",
+     "o": [
+      "O(1)",
+      "O(n)",
+      "O(log n)",
+      "O(n²)"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the time complexity of binary search on a sorted array?",
+     "o": [
+      "O(1)",
+      "O(n)",
+      "O(log n)",
+      "O(n²)"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What is a prerequisite for using binary search?",
+     "o": [
+      "The array must be sorted",
+      "The array must be small",
+      "The array must contain integers",
+      "The array must be dynamic"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is the worst-case time complexity of bubble sort?",
+     "o": [
+      "O(n)",
+      "O(n log n)",
+      "O(n²)",
+      "O(log n)"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What is the average time complexity of quick sort?",
+     "o": [
+      "O(n)",
+      "O(n log n)",
+      "O(n²)",
+      "O(log n)"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the worst-case time complexity of quick sort?",
+     "o": [
+      "O(n log n)",
+      "O(n²)",
+      "O(n)",
+      "O(log n)"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the time complexity of merge sort in all cases?",
+     "o": [
+      "O(n)",
+      "O(n log n)",
+      "O(n²)",
+      "O(log n)"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which sorting algorithm repeatedly selects the smallest remaining element?",
+     "o": [
+      "Bubble sort",
+      "Selection sort",
+      "Merge sort",
+      "Quick sort"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which sorting algorithm builds the sorted list one element at a time by inserting?",
+     "o": [
+      "Insertion sort",
+      "Selection sort",
+      "Heap sort",
+      "Radix sort"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which sorting technique uses the divide-and-conquer strategy?",
+     "o": [
+      "Bubble sort",
+      "Merge sort",
+      "Selection sort",
+      "Insertion sort"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which sorting algorithm is generally the fastest in practice for large random data?",
+     "o": [
+      "Bubble sort",
+      "Quick sort",
+      "Selection sort",
+      "Insertion sort"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a tree in data structures?",
+     "o": [
+      "A linear structure",
+      "A hierarchical structure of nodes with one root",
+      "A circular structure",
+      "A sorted array"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the topmost node of a tree called?",
+     "o": [
+      "Leaf",
+      "Root",
+      "Branch",
+      "Parent"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a node with no children called?",
+     "o": [
+      "Root",
+      "Leaf",
+      "Parent",
+      "Sibling"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How many children can a node have at most in a binary tree?",
+     "o": [
+      "One",
+      "Two",
+      "Three",
+      "Any number"
+     ],
+     "a": 1
+    },
+    {
+     "q": "In a binary search tree, where are values smaller than the node placed?",
+     "o": [
+      "In the right subtree",
+      "In the left subtree",
+      "At the root",
+      "In a separate list"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which traversal visits left subtree, root, then right subtree?",
+     "o": [
+      "Preorder",
+      "Inorder",
+      "Postorder",
+      "Level order"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which traversal visits root, left subtree, then right subtree?",
+     "o": [
+      "Inorder",
+      "Preorder",
+      "Postorder",
+      "Level order"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which traversal visits left subtree, right subtree, then root?",
+     "o": [
+      "Preorder",
+      "Inorder",
+      "Postorder",
+      "Level order"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Inorder traversal of a binary search tree produces what?",
+     "o": [
+      "A random order",
+      "Elements in sorted ascending order",
+      "Elements in reverse order",
+      "Only leaf nodes"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the height of a tree with only a root node?",
+     "o": [
+      "-1",
+      "0",
+      "1",
+      "2"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the average time complexity of search in a balanced binary search tree?",
+     "o": [
+      "O(1)",
+      "O(log n)",
+      "O(n)",
+      "O(n²)"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a graph in data structures?",
+     "o": [
+      "A chart of data",
+      "A set of vertices connected by edges",
+      "A sorted tree",
+      "A type of array"
+     ],
+     "a": 1
+    },
+    {
+     "q": "In a directed graph, edges have what property?",
+     "o": [
+      "No direction",
+      "A specific direction from one vertex to another",
+      "Equal weight",
+      "Only one endpoint"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which data structure is used in breadth-first search (BFS)?",
+     "o": [
+      "Stack",
+      "Queue",
+      "Heap",
+      "Tree"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which data structure is used in depth-first search (DFS)?",
+     "o": [
+      "Queue",
+      "Stack (or recursion)",
+      "Hash table",
+      "Array"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which representation of a graph uses a two-dimensional matrix?",
+     "o": [
+      "Adjacency list",
+      "Adjacency matrix",
+      "Edge list",
+      "Incidence list"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which algorithm finds the shortest path from a single source in a weighted graph?",
+     "o": [
+      "Kruskal's algorithm",
+      "Dijkstra's algorithm",
+      "Bubble sort",
+      "Binary search"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which algorithms find a minimum spanning tree?",
+     "o": [
+      "Dijkstra and Bellman-Ford",
+      "Kruskal and Prim",
+      "BFS and DFS",
+      "Quick sort and merge sort"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a hash table used for?",
+     "o": [
+      "Sorting data",
+      "Fast key-based lookup of values",
+      "Storing data in order",
+      "Compressing data"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a collision in hashing?",
+     "o": [
+      "Two keys mapping to the same index",
+      "The table becoming full",
+      "A hash function failing",
+      "Data being corrupted"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which technique resolves collisions by storing a linked list at each index?",
+     "o": [
+      "Linear probing",
+      "Chaining",
+      "Double hashing",
+      "Rehashing"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the average time complexity of lookup in a good hash table?",
+     "o": [
+      "O(1)",
+      "O(log n)",
+      "O(n)",
+      "O(n²)"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What does Big O notation describe?",
+     "o": [
+      "The exact run time of a program",
+      "The upper bound of an algorithm's growth rate",
+      "The memory address of data",
+      "The number of variables used"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which complexity is the most efficient for large inputs?",
+     "o": [
+      "O(n²)",
+      "O(n log n)",
+      "O(n)",
+      "O(log n)"
+     ],
+     "a": 3
+    },
+    {
+     "q": "What is a circular queue used to solve?",
+     "o": [
+      "Sorting problems",
+      "Wasted space at the front of a linear queue",
+      "Recursion depth",
+      "Memory leaks"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a priority queue?",
+     "o": [
+      "A queue where elements are served by priority, not arrival order",
+      "A queue with two ends",
+      "A sorted array",
+      "A stack variant"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which data structure is commonly used to implement a priority queue?",
+     "o": [
+      "Array",
+      "Heap",
+      "Stack",
+      "Linked list"
+     ],
+     "a": 1
+    },
+    {
+     "q": "In a min-heap, where is the smallest element located?",
+     "o": [
+      "At a leaf",
+      "At the root",
+      "In the middle",
+      "At the last index"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a deque?",
+     "o": [
+      "A queue that can only be read",
+      "A double-ended queue allowing insertion and deletion at both ends",
+      "A deleted queue",
+      "A sorted queue"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is recursion in the context of data structures?",
+     "o": [
+      "A loop that never ends",
+      "A function calling itself to solve smaller subproblems",
+      "A sorting method",
+      "A memory allocation technique"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which memory area is used for dynamically allocated data structures?",
+     "o": [
+      "Stack",
+      "Heap",
+      "Register",
+      "Cache"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a sparse matrix?",
+     "o": [
+      "A matrix with mostly zero elements",
+      "A matrix with no rows",
+      "A three-dimensional matrix",
+      "A sorted matrix"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "topic": "Computer Networks",
+   "category": "systems",
+   "questions": [
+    {
+     "q": "What is a computer network?",
+     "o": [
+      "A single powerful computer",
+      "Two or more computers connected to share data and resources",
+      "A type of software",
+      "An operating system"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does LAN stand for?",
+     "o": [
+      "Long Area Network",
+      "Local Area Network",
+      "Linked Access Node",
+      "Logical Address Number"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which network type covers the largest geographical area?",
+     "o": [
+      "LAN",
+      "MAN",
+      "WAN",
+      "PAN"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What does MAN stand for in networking?",
+     "o": [
+      "Main Access Network",
+      "Metropolitan Area Network",
+      "Managed Area Node",
+      "Multiple Access Network"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which network covers a very small area such as around one person?",
+     "o": [
+      "LAN",
+      "WAN",
+      "PAN",
+      "MAN"
+     ],
+     "a": 2
+    },
+    {
+     "q": "How many layers does the OSI reference model have?",
+     "o": [
+      "4",
+      "5",
+      "7",
+      "9"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Which is the lowest layer of the OSI model?",
+     "o": [
+      "Data Link",
+      "Physical",
+      "Network",
+      "Transport"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which is the topmost layer of the OSI model?",
+     "o": [
+      "Session",
+      "Presentation",
+      "Application",
+      "Transport"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Which OSI layer is responsible for routing packets between networks?",
+     "o": [
+      "Data Link",
+      "Network",
+      "Transport",
+      "Session"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which OSI layer handles reliable end-to-end delivery?",
+     "o": [
+      "Network",
+      "Transport",
+      "Session",
+      "Data Link"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which OSI layer deals with MAC addresses and framing?",
+     "o": [
+      "Physical",
+      "Data Link",
+      "Network",
+      "Transport"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which OSI layer handles encryption and data format translation?",
+     "o": [
+      "Session",
+      "Presentation",
+      "Application",
+      "Transport"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How many layers does the TCP/IP model have?",
+     "o": [
+      "3",
+      "4",
+      "5",
+      "7"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which protocol provides reliable, connection-oriented delivery?",
+     "o": [
+      "UDP",
+      "TCP",
+      "IP",
+      "ICMP"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which protocol is connectionless and does not guarantee delivery?",
+     "o": [
+      "TCP",
+      "UDP",
+      "FTP",
+      "HTTP"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which protocol is used to transfer web pages?",
+     "o": [
+      "FTP",
+      "HTTP",
+      "SMTP",
+      "SNMP"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which protocol is used to transfer files between computers?",
+     "o": [
+      "HTTP",
+      "FTP",
+      "SMTP",
+      "DNS"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which protocol is used to send email?",
+     "o": [
+      "POP3",
+      "SMTP",
+      "IMAP",
+      "HTTP"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which protocols are used to receive email?",
+     "o": [
+      "SMTP and FTP",
+      "POP3 and IMAP",
+      "HTTP and HTTPS",
+      "TCP and UDP"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does DNS do?",
+     "o": [
+      "Assigns IP addresses automatically",
+      "Translates domain names into IP addresses",
+      "Encrypts web traffic",
+      "Routes packets"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which protocol automatically assigns IP addresses to devices?",
+     "o": [
+      "DNS",
+      "DHCP",
+      "ARP",
+      "ICMP"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which protocol maps an IP address to a MAC address?",
+     "o": [
+      "DNS",
+      "ARP",
+      "DHCP",
+      "RARP"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which protocol does the ping command use?",
+     "o": [
+      "TCP",
+      "ICMP",
+      "UDP",
+      "HTTP"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How many bits are in an IPv4 address?",
+     "o": [
+      "16",
+      "32",
+      "64",
+      "128"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How many bits are in an IPv6 address?",
+     "o": [
+      "32",
+      "64",
+      "128",
+      "256"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Which IP address class has the default subnet mask 255.255.255.0?",
+     "o": [
+      "Class A",
+      "Class B",
+      "Class C",
+      "Class D"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Which IP address class has the default subnet mask 255.0.0.0?",
+     "o": [
+      "Class A",
+      "Class B",
+      "Class C",
+      "Class D"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which address is reserved as the loopback address in IPv4?",
+     "o": [
+      "192.168.0.1",
+      "127.0.0.1",
+      "255.255.255.255",
+      "0.0.0.0"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which of these is a private IP address range?",
+     "o": [
+      "8.8.8.0/24",
+      "192.168.0.0/16",
+      "203.0.113.0/24",
+      "1.1.1.0/24"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the default port number for HTTP?",
+     "o": [
+      "21",
+      "25",
+      "80",
+      "443"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What is the default port number for HTTPS?",
+     "o": [
+      "80",
+      "443",
+      "8080",
+      "22"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the default port number for FTP control?",
+     "o": [
+      "20",
+      "21",
+      "22",
+      "23"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the default port number for SSH?",
+     "o": [
+      "21",
+      "22",
+      "23",
+      "25"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the default port number for SMTP?",
+     "o": [
+      "21",
+      "25",
+      "110",
+      "143"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the default port number for DNS?",
+     "o": [
+      "43",
+      "53",
+      "63",
+      "73"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which network topology connects all devices to a single central cable?",
+     "o": [
+      "Star",
+      "Bus",
+      "Ring",
+      "Mesh"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which network topology connects all devices to a central hub or switch?",
+     "o": [
+      "Bus",
+      "Star",
+      "Ring",
+      "Tree"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which topology connects every device to every other device?",
+     "o": [
+      "Star",
+      "Bus",
+      "Mesh",
+      "Ring"
+     ],
+     "a": 2
+    },
+    {
+     "q": "In which topology does data travel in one direction around a loop?",
+     "o": [
+      "Bus",
+      "Star",
+      "Ring",
+      "Mesh"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Which topology is most reliable but uses the most cable?",
+     "o": [
+      "Bus",
+      "Star",
+      "Ring",
+      "Mesh"
+     ],
+     "a": 3
+    },
+    {
+     "q": "Which device connects two different networks and routes traffic between them?",
+     "o": [
+      "Hub",
+      "Switch",
+      "Router",
+      "Repeater"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Which device forwards data only to the intended port using MAC addresses?",
+     "o": [
+      "Hub",
+      "Switch",
+      "Repeater",
+      "Modem"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which device simply broadcasts incoming data to all its ports?",
+     "o": [
+      "Switch",
+      "Hub",
+      "Router",
+      "Bridge"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which device converts digital signals to analog and back for telephone lines?",
+     "o": [
+      "Router",
+      "Modem",
+      "Switch",
+      "Hub"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which device amplifies a signal to extend network distance?",
+     "o": [
+      "Repeater",
+      "Router",
+      "Gateway",
+      "Firewall"
+     ],
+     "a": 0
+    },
+    {
+     "q": "At which OSI layer does a router operate?",
+     "o": [
+      "Physical",
+      "Data Link",
+      "Network",
+      "Transport"
+     ],
+     "a": 2
+    },
+    {
+     "q": "At which OSI layer does a switch normally operate?",
+     "o": [
+      "Physical",
+      "Data Link",
+      "Network",
+      "Session"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How many bits are in a MAC address?",
+     "o": [
+      "32",
+      "48",
+      "64",
+      "128"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is bandwidth in networking?",
+     "o": [
+      "The physical width of a cable",
+      "The maximum data transfer rate of a connection",
+      "The distance a signal travels",
+      "The number of devices connected"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is latency in networking?",
+     "o": [
+      "Data transfer rate",
+      "The delay before data begins transferring",
+      "Signal strength",
+      "Packet size"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which transmission mode allows data to flow in both directions at once?",
+     "o": [
+      "Simplex",
+      "Half duplex",
+      "Full duplex",
+      "Multiplex"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Which transmission mode allows data flow in one direction only?",
+     "o": [
+      "Simplex",
+      "Half duplex",
+      "Full duplex",
+      "Duplex"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which cable type is most resistant to electromagnetic interference?",
+     "o": [
+      "Coaxial",
+      "Twisted pair",
+      "Fibre optic",
+      "Ribbon"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Which connector is normally used with Ethernet twisted-pair cable?",
+     "o": [
+      "BNC",
+      "RJ-45",
+      "RJ-11",
+      "USB-C"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a firewall used for?",
+     "o": [
+      "Speeding up the network",
+      "Filtering traffic to protect a network from unauthorised access",
+      "Assigning IP addresses",
+      "Storing web pages"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does VPN stand for?",
+     "o": [
+      "Virtual Private Network",
+      "Verified Public Node",
+      "Variable Packet Number",
+      "Virtual Protocol Name"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is a gateway in networking?",
+     "o": [
+      "A physical door to the server room",
+      "A node that connects two networks using different protocols",
+      "A cable connector",
+      "A type of firewall rule"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does the client-server model describe?",
+     "o": [
+      "Two equal computers sharing files",
+      "Clients requesting services from a central server",
+      "A wireless standard",
+      "A cable layout"
+     ],
+     "a": 1
+    },
+    {
+     "q": "In a peer-to-peer network, what is true of the computers?",
+     "o": [
+      "One controls all others",
+      "Each can act as both client and server",
+      "They must run the same OS",
+      "They cannot share files"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which wireless standard family is commonly called Wi-Fi?",
+     "o": [
+      "IEEE 802.3",
+      "IEEE 802.11",
+      "IEEE 802.15",
+      "IEEE 802.16"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which IEEE standard defines wired Ethernet?",
+     "o": [
+      "802.3",
+      "802.11",
+      "802.15",
+      "802.5"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What does NAT do?",
+     "o": [
+      "Encrypts traffic",
+      "Translates private IP addresses to a public one",
+      "Assigns domain names",
+      "Blocks viruses"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a packet in networking?",
+     "o": [
+      "A physical box of hardware",
+      "A formatted unit of data carried across a network",
+      "A network cable",
+      "A software licence"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "topic": "C++ and OOP",
+   "category": "programming",
+   "questions": [
+    {
+     "q": "C++ was originally known by which name?",
+     "o": [
+      "C with Classes",
+      "Advanced C",
+      "Object C",
+      "New C"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which of these is NOT a feature of object-oriented programming?",
+     "o": [
+      "Encapsulation",
+      "Inheritance",
+      "Polymorphism",
+      "Compilation"
+     ],
+     "a": 3
+    },
+    {
+     "q": "What is a class in C++?",
+     "o": [
+      "A blueprint for creating objects",
+      "A type of loop",
+      "A memory address",
+      "A built-in function"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is an object in object-oriented programming?",
+     "o": [
+      "A copy of a function",
+      "An instance of a class",
+      "A data type",
+      "A header file"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which OOP concept hides internal data and exposes only what is needed?",
+     "o": [
+      "Inheritance",
+      "Encapsulation",
+      "Polymorphism",
+      "Recursion"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which OOP concept lets one class acquire the properties of another?",
+     "o": [
+      "Encapsulation",
+      "Inheritance",
+      "Abstraction",
+      "Overloading"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which OOP concept means 'one name, many forms'?",
+     "o": [
+      "Inheritance",
+      "Polymorphism",
+      "Encapsulation",
+      "Modularity"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which OOP concept shows only essential features and hides the details?",
+     "o": [
+      "Abstraction",
+      "Inheritance",
+      "Overriding",
+      "Linking"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which access specifier makes members accessible from anywhere?",
+     "o": [
+      "private",
+      "protected",
+      "public",
+      "internal"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What is the default access specifier for members of a C++ class?",
+     "o": [
+      "public",
+      "private",
+      "protected",
+      "static"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the default access specifier for members of a C++ struct?",
+     "o": [
+      "private",
+      "public",
+      "protected",
+      "none"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which access specifier allows access in derived classes but not outside?",
+     "o": [
+      "public",
+      "private",
+      "protected",
+      "friend"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What is a constructor in C++?",
+     "o": [
+      "A function that destroys an object",
+      "A special member function called when an object is created",
+      "A type of pointer",
+      "A loop control statement"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What name must a constructor have?",
+     "o": [
+      "init",
+      "main",
+      "The same name as the class",
+      "construct"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What does a constructor return?",
+     "o": [
+      "An integer",
+      "A pointer to the object",
+      "Nothing — it has no return type",
+      "A boolean"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Which symbol prefixes a destructor name in C++?",
+     "o": [
+      "#",
+      "~",
+      "!",
+      "@"
+     ],
+     "a": 1
+    },
+    {
+     "q": "When is a destructor called?",
+     "o": [
+      "When the object is created",
+      "When the object goes out of scope or is deleted",
+      "At program start",
+      "Before every method call"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How many destructors can a class have?",
+     "o": [
+      "Only one",
+      "Two",
+      "As many as needed",
+      "None"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is a copy constructor used for?",
+     "o": [
+      "To create an object from another object of the same class",
+      "To delete an object",
+      "To copy a file",
+      "To convert data types"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is function overloading?",
+     "o": [
+      "Calling a function too many times",
+      "Several functions with the same name but different parameters",
+      "A function that calls itself",
+      "A function with no return type"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which of these can NOT be used to distinguish overloaded functions?",
+     "o": [
+      "Number of parameters",
+      "Types of parameters",
+      "Return type alone",
+      "Order of parameters"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What is operator overloading?",
+     "o": [
+      "Using too many operators",
+      "Giving an existing operator a new meaning for user-defined types",
+      "Removing an operator",
+      "Changing operator precedence"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which operator can NOT be overloaded in C++?",
+     "o": [
+      "+",
+      "==",
+      "::",
+      "[]"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Which keyword declares a function that can be redefined in a derived class?",
+     "o": [
+      "static",
+      "virtual",
+      "friend",
+      "inline"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is function overriding?",
+     "o": [
+      "Two functions with the same name in one class",
+      "A derived class redefining a base class function",
+      "Calling a function repeatedly",
+      "Deleting a function"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a pure virtual function?",
+     "o": [
+      "A function with no parameters",
+      "A virtual function declared with = 0 and no body in the base class",
+      "A function that returns void",
+      "A private function"
+     ],
+     "a": 1
+    },
+    {
+     "q": "A class containing at least one pure virtual function is called what?",
+     "o": [
+      "Final class",
+      "Abstract class",
+      "Static class",
+      "Friend class"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Can an abstract class be instantiated directly?",
+     "o": [
+      "Yes, always",
+      "No, it cannot",
+      "Only with new",
+      "Only inside main()"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which type of polymorphism is resolved at compile time?",
+     "o": [
+      "Run-time polymorphism",
+      "Compile-time polymorphism",
+      "Dynamic binding",
+      "Late binding"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Virtual functions are an example of which kind of binding?",
+     "o": [
+      "Early binding",
+      "Late (dynamic) binding",
+      "Static binding",
+      "No binding"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a friend function?",
+     "o": [
+      "A function inside another class",
+      "A non-member function granted access to a class's private members",
+      "A recursive function",
+      "An overloaded function"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which inheritance type has one derived class from one base class?",
+     "o": [
+      "Multiple",
+      "Single",
+      "Hierarchical",
+      "Hybrid"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which inheritance type has one class derived from more than one base class?",
+     "o": [
+      "Single",
+      "Multiple",
+      "Multilevel",
+      "Hierarchical"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which inheritance type has a chain such as A → B → C?",
+     "o": [
+      "Multiple",
+      "Multilevel",
+      "Hierarchical",
+      "Hybrid"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which inheritance type has several classes derived from one base class?",
+     "o": [
+      "Multilevel",
+      "Hierarchical",
+      "Multiple",
+      "Single"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which C++ operator allocates memory dynamically?",
+     "o": [
+      "malloc",
+      "new",
+      "alloc",
+      "create"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which C++ operator releases memory allocated with new?",
+     "o": [
+      "free",
+      "delete",
+      "remove",
+      "release"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which object is used for standard output in C++?",
+     "o": [
+      "cin",
+      "cout",
+      "cerr",
+      "printf"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which object is used for standard input in C++?",
+     "o": [
+      "cout",
+      "cin",
+      "clog",
+      "scanf"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which operator is used with cout to send data to output?",
+     "o": [
+      ">>",
+      "<<",
+      "->",
+      "::"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which operator is used with cin to read data?",
+     "o": [
+      "<<",
+      ">>",
+      "&&",
+      "::"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which header is required for cin and cout?",
+     "o": [
+      "stdio.h",
+      "iostream",
+      "conio.h",
+      "stdlib.h"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does 'using namespace std;' do?",
+     "o": [
+      "Imports a file",
+      "Makes names from the std namespace available without the std:: prefix",
+      "Creates a new namespace",
+      "Starts the program"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the scope resolution operator in C++?",
+     "o": [
+      ".",
+      "->",
+      "::",
+      ":"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What is an inline function?",
+     "o": [
+      "A function written on one line",
+      "A function whose code the compiler may substitute at the call site",
+      "A function inside a loop",
+      "A private function"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which keyword refers to the current object inside a member function?",
+     "o": [
+      "self",
+      "this",
+      "me",
+      "current"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a static data member of a class?",
+     "o": [
+      "A member unique to each object",
+      "A member shared by all objects of the class",
+      "A constant member",
+      "A private member"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a template in C++?",
+     "o": [
+      "A design pattern",
+      "A way to write generic code that works with any data type",
+      "A header file",
+      "A class diagram"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which keyword introduces a template in C++?",
+     "o": [
+      "generic",
+      "template",
+      "typename only",
+      "class only"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which block is used to handle an exception in C++?",
+     "o": [
+      "try",
+      "catch",
+      "throw",
+      "final"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which keyword raises an exception in C++?",
+     "o": [
+      "raise",
+      "throw",
+      "signal",
+      "error"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does STL stand for in C++?",
+     "o": [
+      "Standard Template Library",
+      "System Type Library",
+      "Structured Text Language",
+      "Static Type Linker"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which STL container stores elements in a resizable array?",
+     "o": [
+      "list",
+      "vector",
+      "map",
+      "set"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which STL container stores unique key-value pairs?",
+     "o": [
+      "vector",
+      "map",
+      "stack",
+      "queue"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which STL container follows Last In First Out order?",
+     "o": [
+      "queue",
+      "stack",
+      "vector",
+      "deque"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Is C++ a purely object-oriented language?",
+     "o": [
+      "Yes, completely",
+      "No — it also supports procedural programming",
+      "Only in newer versions",
+      "Only with templates"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is data hiding in OOP?",
+     "o": [
+      "Deleting data",
+      "Restricting direct access to an object's internal data",
+      "Encrypting data",
+      "Compressing data"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a mutable member in C++?",
+     "o": [
+      "A member that cannot change",
+      "A member that can be modified even in a const object",
+      "A static member",
+      "A pointer member"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which comment style does C++ support that C89 did not?",
+     "o": [
+      "/* */",
+      "//",
+      "#",
+      "<!-- -->"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the size of an empty class object in C++ typically?",
+     "o": [
+      "0 bytes",
+      "1 byte",
+      "4 bytes",
+      "8 bytes"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which of these is a valid C++ file extension?",
+     "o": [
+      ".c",
+      ".cpp",
+      ".cs",
+      ".py"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "topic": "Python Programming",
+   "category": "programming",
+   "questions": [
+    {
+     "q": "Who created the Python programming language?",
+     "o": [
+      "Dennis Ritchie",
+      "Guido van Rossum",
+      "Bjarne Stroustrup",
+      "James Gosling"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the correct file extension for a Python file?",
+     "o": [
+      ".pt",
+      ".py",
+      ".pyt",
+      ".python"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Is Python a compiled or interpreted language?",
+     "o": [
+      "Compiled",
+      "Interpreted",
+      "Assembled",
+      "Linked"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How are code blocks defined in Python?",
+     "o": [
+      "Curly braces { }",
+      "Indentation",
+      "begin and end keywords",
+      "Parentheses"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which symbol begins a single-line comment in Python?",
+     "o": [
+      "//",
+      "#",
+      "--",
+      "/*"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which function displays output in Python 3?",
+     "o": [
+      "echo()",
+      "print()",
+      "write()",
+      "display()"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which function reads input from the user in Python 3?",
+     "o": [
+      "scan()",
+      "input()",
+      "read()",
+      "get()"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What data type does input() return in Python 3?",
+     "o": [
+      "int",
+      "str",
+      "float",
+      "It depends on what is typed"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which of these is a mutable data type in Python?",
+     "o": [
+      "Tuple",
+      "List",
+      "String",
+      "Frozen set"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which of these is an immutable data type in Python?",
+     "o": [
+      "List",
+      "Tuple",
+      "Dictionary",
+      "Set"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which brackets are used to create a list in Python?",
+     "o": [
+      "( )",
+      "[ ]",
+      "{ }",
+      "< >"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which brackets are used to create a tuple in Python?",
+     "o": [
+      "[ ]",
+      "( )",
+      "{ }",
+      "< >"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which brackets are used to create a dictionary in Python?",
+     "o": [
+      "[ ]",
+      "( )",
+      "{ }",
+      "< >"
+     ],
+     "a": 2
+    },
+    {
+     "q": "How is data stored in a Python dictionary?",
+     "o": [
+      "As an ordered list",
+      "As key-value pairs",
+      "As a matrix",
+      "As a stack"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the index of the first element of a Python list?",
+     "o": [
+      "1",
+      "0",
+      "-1",
+      "None"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does the index -1 refer to in a Python list?",
+     "o": [
+      "An error",
+      "The last element",
+      "The first element",
+      "An empty slot"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which method adds an element to the end of a list?",
+     "o": [
+      "add()",
+      "append()",
+      "insert()",
+      "push()"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which method removes and returns the last element of a list?",
+     "o": [
+      "remove()",
+      "pop()",
+      "delete()",
+      "cut()"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which function returns the number of items in a list?",
+     "o": [
+      "size()",
+      "len()",
+      "count()",
+      "length()"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which function generates a sequence of numbers in Python?",
+     "o": [
+      "seq()",
+      "range()",
+      "numbers()",
+      "series()"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How many numbers does range(5) produce?",
+     "o": [
+      "4",
+      "5",
+      "6",
+      "0"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the first value produced by range(5)?",
+     "o": [
+      "1",
+      "0",
+      "5",
+      "-1"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which keyword defines a function in Python?",
+     "o": [
+      "function",
+      "def",
+      "func",
+      "define"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which keyword returns a value from a Python function?",
+     "o": [
+      "give",
+      "return",
+      "output",
+      "send"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which keyword creates a class in Python?",
+     "o": [
+      "struct",
+      "class",
+      "object",
+      "type"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the constructor method in a Python class called?",
+     "o": [
+      "__new__",
+      "__init__",
+      "__start__",
+      "constructor"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the first parameter of a Python instance method by convention?",
+     "o": [
+      "this",
+      "self",
+      "me",
+      "cls"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which keyword is used to handle exceptions in Python?",
+     "o": [
+      "catch",
+      "except",
+      "handle",
+      "rescue"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which block always runs whether or not an exception occurs?",
+     "o": [
+      "else",
+      "finally",
+      "except",
+      "end"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which keyword raises an exception manually in Python?",
+     "o": [
+      "throw",
+      "raise",
+      "error",
+      "signal"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which keyword imports a module in Python?",
+     "o": [
+      "include",
+      "import",
+      "using",
+      "require"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which operator performs floor division in Python?",
+     "o": [
+      "/",
+      "//",
+      "%",
+      "**"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which operator raises a number to a power in Python?",
+     "o": [
+      "^",
+      "**",
+      "//",
+      "%%"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the result of 7 // 2 in Python?",
+     "o": [
+      "3.5",
+      "3",
+      "4",
+      "1"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which keyword tests membership in a sequence?",
+     "o": [
+      "has",
+      "in",
+      "contains",
+      "within"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which value represents 'nothing' in Python?",
+     "o": [
+      "null",
+      "None",
+      "nil",
+      "void"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which of these is the correct Boolean literal in Python?",
+     "o": [
+      "true",
+      "True",
+      "TRUE",
+      "yes"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which keyword creates a placeholder that does nothing?",
+     "o": [
+      "skip",
+      "pass",
+      "null",
+      "empty"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which loop iterates over the items of a sequence in Python?",
+     "o": [
+      "do-while",
+      "for",
+      "repeat",
+      "loop"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which statement exits a loop early in Python?",
+     "o": [
+      "exit",
+      "break",
+      "stop",
+      "end"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which statement skips to the next loop iteration?",
+     "o": [
+      "skip",
+      "continue",
+      "next",
+      "pass"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which function converts a string to an integer?",
+     "o": [
+      "str()",
+      "int()",
+      "float()",
+      "num()"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which function converts a number to a string?",
+     "o": [
+      "int()",
+      "str()",
+      "chr()",
+      "text()"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which method splits a string into a list?",
+     "o": [
+      "cut()",
+      "split()",
+      "divide()",
+      "parts()"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which method joins list items into a string?",
+     "o": [
+      "merge()",
+      "join()",
+      "concat()",
+      "add()"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which method converts a string to uppercase?",
+     "o": [
+      "toUpper()",
+      "upper()",
+      "capital()",
+      "uppercase()"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which method removes whitespace from both ends of a string?",
+     "o": [
+      "trim()",
+      "strip()",
+      "clean()",
+      "cut()"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a lambda in Python?",
+     "o": [
+      "A loop type",
+      "A small anonymous function",
+      "A module",
+      "A class method"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a list comprehension used for?",
+     "o": [
+      "Reading a list from a file",
+      "Building a list concisely from an expression and a loop",
+      "Sorting a list",
+      "Deleting a list"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which mode opens a file for writing in Python?",
+     "o": [
+      "'r'",
+      "'w'",
+      "'a'",
+      "'x'"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which statement automatically closes a file after use?",
+     "o": [
+      "try",
+      "with",
+      "using",
+      "open"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which module provides mathematical functions in Python?",
+     "o": [
+      "calc",
+      "math",
+      "numeric",
+      "arith"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which Python library is most used for data analysis with DataFrames?",
+     "o": [
+      "NumPy",
+      "pandas",
+      "Django",
+      "Flask"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which Python library is used for numerical arrays?",
+     "o": [
+      "pandas",
+      "NumPy",
+      "requests",
+      "Tkinter"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which Python library is used for building desktop GUIs in the standard library?",
+     "o": [
+      "Django",
+      "Tkinter",
+      "Flask",
+      "PyGame"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Is Python case-sensitive?",
+     "o": [
+      "Yes",
+      "No",
+      "Only for keywords",
+      "Only for functions"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which function returns the data type of a value?",
+     "o": [
+      "typeof()",
+      "type()",
+      "datatype()",
+      "kind()"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does PIP stand for in Python?",
+     "o": [
+      "Python Installation Program",
+      "Pip Installs Packages",
+      "Python Internal Parser",
+      "Package Import Protocol"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which set operation returns elements common to two sets?",
+     "o": [
+      "union()",
+      "intersection()",
+      "difference()",
+      "merge()"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "topic": "Operating Systems",
+   "category": "systems",
+   "questions": [
+    {
+     "q": "What is an operating system?",
+     "o": [
+      "An application for browsing the web",
+      "System software that manages hardware and provides services to programs",
+      "A hardware component",
+      "A programming language"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which of these is NOT an operating system?",
+     "o": [
+      "Windows",
+      "Linux",
+      "Oracle",
+      "macOS"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What is the core part of an operating system called?",
+     "o": [
+      "Shell",
+      "Kernel",
+      "Driver",
+      "BIOS"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the shell in an operating system?",
+     "o": [
+      "The physical case of the computer",
+      "The interface between the user and the kernel",
+      "A storage device",
+      "A memory chip"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which of these is a primary function of an operating system?",
+     "o": [
+      "Compiling source code",
+      "Process management",
+      "Designing graphics",
+      "Writing documents"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a process?",
+     "o": [
+      "A program stored on disk",
+      "A program in execution",
+      "A hardware interrupt",
+      "A file system"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the difference between a program and a process?",
+     "o": [
+      "There is none",
+      "A program is passive on disk; a process is an active running instance",
+      "A process is smaller",
+      "A program uses more memory"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a thread?",
+     "o": [
+      "A separate computer",
+      "The smallest unit of execution within a process",
+      "A type of file",
+      "A network cable"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does the Process Control Block (PCB) store?",
+     "o": [
+      "User passwords",
+      "Information about a process such as its state, program counter and registers",
+      "Disk partitions",
+      "Network addresses"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which scheduling algorithm serves processes in the order they arrive?",
+     "o": [
+      "Shortest Job First",
+      "First Come First Served",
+      "Round Robin",
+      "Priority scheduling"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which scheduling algorithm gives each process a fixed time slice?",
+     "o": [
+      "FCFS",
+      "SJF",
+      "Round Robin",
+      "Priority"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Which scheduling algorithm gives the best average waiting time in theory?",
+     "o": [
+      "FCFS",
+      "Shortest Job First",
+      "Round Robin",
+      "Random"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the time slice in Round Robin scheduling called?",
+     "o": [
+      "Burst",
+      "Quantum",
+      "Interval",
+      "Cycle"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is starvation in process scheduling?",
+     "o": [
+      "Running out of memory",
+      "A low-priority process waiting indefinitely for CPU time",
+      "A process using too much CPU",
+      "A disk failure"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a deadlock?",
+     "o": [
+      "A process finishing too early",
+      "Two or more processes each waiting for a resource held by the other",
+      "A full hard disk",
+      "A CPU overheating"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How many conditions must hold simultaneously for a deadlock to occur?",
+     "o": [
+      "Two",
+      "Three",
+      "Four",
+      "Five"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Which of these is NOT one of the four necessary conditions for deadlock?",
+     "o": [
+      "Mutual exclusion",
+      "Hold and wait",
+      "Circular wait",
+      "Round robin scheduling"
+     ],
+     "a": 3
+    },
+    {
+     "q": "Which algorithm is used for deadlock avoidance?",
+     "o": [
+      "Banker's algorithm",
+      "Dijkstra's shortest path",
+      "Round Robin",
+      "LRU"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is a critical section?",
+     "o": [
+      "A damaged part of the disk",
+      "A code segment that accesses shared resources and must not run concurrently",
+      "The kernel boot code",
+      "The BIOS setup area"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a semaphore used for?",
+     "o": [
+      "Speeding up the CPU",
+      "Controlling access to shared resources between processes",
+      "Formatting disks",
+      "Compressing files"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is mutual exclusion?",
+     "o": [
+      "Two processes sharing a resource at once",
+      "Ensuring only one process uses a shared resource at a time",
+      "Deleting a process",
+      "Merging two processes"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is context switching?",
+     "o": [
+      "Changing the desktop theme",
+      "Saving one process's state and loading another's so the CPU can switch between them",
+      "Restarting the computer",
+      "Switching users"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is virtual memory?",
+     "o": [
+      "Memory that does not exist",
+      "A technique using disk space to extend the apparent size of main memory",
+      "Cache memory",
+      "ROM"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is paging?",
+     "o": [
+      "Printing documents",
+      "Dividing memory into fixed-size blocks called pages",
+      "Sending messages",
+      "Scanning for viruses"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a page fault?",
+     "o": [
+      "A damaged memory chip",
+      "When a requested page is not present in main memory",
+      "A printing error",
+      "A corrupted file"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is thrashing?",
+     "o": [
+      "Deleting many files at once",
+      "Excessive paging that leaves little time for useful work",
+      "Overclocking the CPU",
+      "A disk defragmentation process"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which page replacement algorithm removes the page that has not been used for the longest time?",
+     "o": [
+      "FIFO",
+      "LRU",
+      "Optimal",
+      "Random"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which page replacement algorithm removes the oldest loaded page?",
+     "o": [
+      "LRU",
+      "FIFO",
+      "LFU",
+      "Optimal"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is segmentation in memory management?",
+     "o": [
+      "Dividing memory into variable-size logical units",
+      "Dividing memory into fixed-size pages",
+      "Deleting memory",
+      "Encrypting memory"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is fragmentation?",
+     "o": [
+      "Breaking a file into parts for transfer",
+      "Wasted memory space that cannot be used efficiently",
+      "A CPU error",
+      "A network delay"
+     ],
+     "a": 1
+    },
+    {
+     "q": "External fragmentation occurs when what happens?",
+     "o": [
+      "Allocated blocks are larger than needed",
+      "Free memory exists but is split into non-contiguous pieces",
+      "Memory is full",
+      "A page fault occurs"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a device driver?",
+     "o": [
+      "A person who operates hardware",
+      "Software that lets the operating system communicate with a hardware device",
+      "A type of cable",
+      "A power supply"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is spooling most commonly used for?",
+     "o": [
+      "Printing",
+      "Compiling",
+      "Encrypting",
+      "Booting"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is a file system?",
+     "o": [
+      "A method of naming, storing and retrieving files on storage media",
+      "A type of application",
+      "A network protocol",
+      "A CPU instruction set"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which file system is used by modern Windows installations?",
+     "o": [
+      "ext4",
+      "NTFS",
+      "HFS+",
+      "ZFS"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which file system is commonly used by Linux?",
+     "o": [
+      "NTFS",
+      "ext4",
+      "FAT16",
+      "APFS"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the maximum file size limitation of FAT32?",
+     "o": [
+      "2 GB",
+      "4 GB",
+      "16 GB",
+      "No limit"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the boot process?",
+     "o": [
+      "Shutting down the computer",
+      "The sequence that starts the computer and loads the operating system",
+      "Installing software",
+      "Deleting temporary files"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does BIOS stand for?",
+     "o": [
+      "Basic Input Output System",
+      "Binary Integrated Operating System",
+      "Base Internal Output Set",
+      "Boot Instruction Operating Sequence"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which operating system type allows several users at the same time?",
+     "o": [
+      "Single-user",
+      "Multi-user",
+      "Batch",
+      "Embedded"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a real-time operating system used for?",
+     "o": [
+      "Playing games",
+      "Applications with strict timing requirements such as industrial control",
+      "Web browsing",
+      "Word processing"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is multiprogramming?",
+     "o": [
+      "Writing many programs at once",
+      "Keeping several programs in memory so the CPU always has work",
+      "Using multiple monitors",
+      "Programming in several languages"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is time sharing in an operating system?",
+     "o": [
+      "Sharing files over a network",
+      "Rapidly switching the CPU between users so each seems to have their own machine",
+      "Setting the system clock",
+      "Scheduling backups"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a system call?",
+     "o": [
+      "A phone call to support",
+      "A request from a program to the operating system kernel for a service",
+      "A hardware interrupt",
+      "A shutdown command"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which Linux command lists the contents of a directory?",
+     "o": [
+      "dir",
+      "ls",
+      "list",
+      "show"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which Linux command changes the current directory?",
+     "o": [
+      "chdir",
+      "cd",
+      "move",
+      "goto"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which Linux command shows the current working directory?",
+     "o": [
+      "cwd",
+      "pwd",
+      "path",
+      "where"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which Linux command changes file permissions?",
+     "o": [
+      "chown",
+      "chmod",
+      "chgrp",
+      "perm"
+     ],
+     "a": 1
+    },
+    {
+     "q": "In Linux permissions, what does the number 7 grant?",
+     "o": [
+      "Read only",
+      "Read, write and execute",
+      "Write only",
+      "Execute only"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which Linux command displays running processes?",
+     "o": [
+      "list",
+      "ps",
+      "proc",
+      "run"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which Linux command terminates a process by its ID?",
+     "o": [
+      "stop",
+      "kill",
+      "end",
+      "halt"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which Windows utility manages running applications and processes?",
+     "o": [
+      "Control Panel",
+      "Task Manager",
+      "Device Manager",
+      "Disk Cleanup"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the swap space in Linux used for?",
+     "o": [
+      "Storing user documents",
+      "Acting as overflow when physical RAM is full",
+      "Caching web pages",
+      "Storing the kernel"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is an interrupt?",
+     "o": [
+      "A program error",
+      "A signal that tells the CPU to stop and handle an event",
+      "A power failure",
+      "A network timeout"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which memory is directly accessible to the CPU?",
+     "o": [
+      "Hard disk",
+      "Main memory (RAM)",
+      "Optical disc",
+      "Magnetic tape"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a zombie process in Linux?",
+     "o": [
+      "A virus",
+      "A finished process whose entry remains in the process table",
+      "A process using too much CPU",
+      "A hidden process"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the root user in Linux?",
+     "o": [
+      "A guest account",
+      "The administrator account with full system privileges",
+      "A hidden folder",
+      "The first directory"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the top-level directory in a Linux file system?",
+     "o": [
+      "/home",
+      "/",
+      "C:\\",
+      "/root"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "topic": "Computer Organisation",
+   "category": "systems",
+   "questions": [
+    {
+     "q": "Which number system uses only the digits 0 and 1?",
+     "o": [
+      "Decimal",
+      "Binary",
+      "Octal",
+      "Hexadecimal"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the base of the octal number system?",
+     "o": [
+      "2",
+      "8",
+      "10",
+      "16"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the base of the hexadecimal number system?",
+     "o": [
+      "8",
+      "10",
+      "16",
+      "32"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Which digits and letters are used in hexadecimal?",
+     "o": [
+      "0-9 only",
+      "0-9 and A-F",
+      "0-7 only",
+      "A-Z only"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the decimal value of the binary number 1010?",
+     "o": [
+      "8",
+      "10",
+      "12",
+      "20"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the decimal value of the binary number 1111?",
+     "o": [
+      "14",
+      "15",
+      "16",
+      "31"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the binary equivalent of the decimal number 8?",
+     "o": [
+      "100",
+      "1000",
+      "1010",
+      "1100"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the hexadecimal equivalent of the decimal number 255?",
+     "o": [
+      "FE",
+      "FF",
+      "F0",
+      "100"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How many bits make up one byte?",
+     "o": [
+      "4",
+      "8",
+      "16",
+      "32"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How many bits are in a nibble?",
+     "o": [
+      "2",
+      "4",
+      "8",
+      "16"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How many bytes are in one kilobyte (binary definition)?",
+     "o": [
+      "1000",
+      "1024",
+      "512",
+      "2048"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which is the largest unit among these?",
+     "o": [
+      "Megabyte",
+      "Gigabyte",
+      "Terabyte",
+      "Kilobyte"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What does ASCII stand for?",
+     "o": [
+      "American Standard Code for Information Interchange",
+      "Advanced System Character Input Interface",
+      "Automatic Serial Code for Internal Instructions",
+      "American System Computer Interface Index"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How many characters can standard 7-bit ASCII represent?",
+     "o": [
+      "64",
+      "128",
+      "256",
+      "512"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which encoding standard supports characters from most world languages?",
+     "o": [
+      "ASCII",
+      "Unicode",
+      "EBCDIC",
+      "BCD"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does the AND gate output when both inputs are 1?",
+     "o": [
+      "0",
+      "1",
+      "Undefined",
+      "It depends"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does the OR gate output when both inputs are 0?",
+     "o": [
+      "1",
+      "0",
+      "Undefined",
+      "Both"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does a NOT gate do?",
+     "o": [
+      "Adds two inputs",
+      "Inverts the input",
+      "Multiplies inputs",
+      "Stores a value"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which gate outputs 1 only when its inputs differ?",
+     "o": [
+      "AND",
+      "OR",
+      "XOR",
+      "NAND"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Which gates are called universal gates?",
+     "o": [
+      "AND and OR",
+      "NAND and NOR",
+      "XOR and XNOR",
+      "NOT and AND"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Why are NAND and NOR called universal gates?",
+     "o": [
+      "They are the fastest",
+      "Any other logic gate can be built from them",
+      "They use the least power",
+      "They were invented first"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a half adder used for?",
+     "o": [
+      "Adding two bits producing a sum and a carry",
+      "Adding three bits",
+      "Subtracting bits",
+      "Storing a bit"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What can a full adder do that a half adder cannot?",
+     "o": [
+      "Produce a sum",
+      "Accept a carry input",
+      "Work with binary",
+      "Produce a carry output"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a flip-flop in digital electronics?",
+     "o": [
+      "A logic gate",
+      "A circuit that stores one bit of data",
+      "An arithmetic unit",
+      "A bus"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does CPU stand for?",
+     "o": [
+      "Central Processing Unit",
+      "Computer Power Unit",
+      "Control Program Utility",
+      "Central Program Unit"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which two main units make up the CPU?",
+     "o": [
+      "RAM and ROM",
+      "ALU and Control Unit",
+      "Cache and Bus",
+      "Input and Output"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does the ALU do?",
+     "o": [
+      "Stores data permanently",
+      "Performs arithmetic and logical operations",
+      "Controls the printer",
+      "Manages the network"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does the Control Unit do?",
+     "o": [
+      "Performs calculations",
+      "Directs the operation of the processor by decoding instructions",
+      "Stores results",
+      "Displays output"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a register in a CPU?",
+     "o": [
+      "A large storage drive",
+      "A small, very fast storage location inside the processor",
+      "An input device",
+      "A cooling component"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which register holds the address of the next instruction to be executed?",
+     "o": [
+      "Accumulator",
+      "Program Counter",
+      "Instruction Register",
+      "Stack Pointer"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which register holds the instruction currently being executed?",
+     "o": [
+      "Program Counter",
+      "Instruction Register",
+      "Accumulator",
+      "Index Register"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which register stores intermediate arithmetic results?",
+     "o": [
+      "Program Counter",
+      "Accumulator",
+      "Instruction Register",
+      "Memory Address Register"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What are the three main steps of the instruction cycle?",
+     "o": [
+      "Read, write, delete",
+      "Fetch, decode, execute",
+      "Input, process, output",
+      "Load, store, jump"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a bus in computer architecture?",
+     "o": [
+      "A cooling fan",
+      "A set of wires that carries data between components",
+      "A storage device",
+      "A power supply"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which bus carries the location of data in memory?",
+     "o": [
+      "Data bus",
+      "Address bus",
+      "Control bus",
+      "System bus"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which bus carries the actual information being transferred?",
+     "o": [
+      "Address bus",
+      "Data bus",
+      "Control bus",
+      "Expansion bus"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which memory type loses its contents when power is switched off?",
+     "o": [
+      "ROM",
+      "RAM",
+      "Flash",
+      "Hard disk"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which memory type retains its contents without power?",
+     "o": [
+      "RAM",
+      "ROM",
+      "Cache",
+      "Register"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which memory is the fastest?",
+     "o": [
+      "Hard disk",
+      "RAM",
+      "Cache",
+      "Registers"
+     ],
+     "a": 3
+    },
+    {
+     "q": "What is cache memory used for?",
+     "o": [
+      "Permanent storage",
+      "Holding frequently used data close to the CPU for faster access",
+      "Storing the operating system",
+      "Backing up files"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which cache level is normally fastest and smallest?",
+     "o": [
+      "L1",
+      "L2",
+      "L3",
+      "L4"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is the difference between SRAM and DRAM?",
+     "o": [
+      "SRAM is slower",
+      "SRAM is faster and does not need refreshing; DRAM must be refreshed",
+      "DRAM is used in registers",
+      "There is no difference"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which type of RAM is normally used for main system memory?",
+     "o": [
+      "SRAM",
+      "DRAM",
+      "PROM",
+      "EPROM"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is EPROM?",
+     "o": [
+      "Memory that cannot be changed",
+      "Erasable Programmable ROM, erased with ultraviolet light",
+      "A type of RAM",
+      "A hard disk format"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which storage device has no moving parts?",
+     "o": [
+      "Hard disk drive",
+      "Solid state drive",
+      "Floppy disk",
+      "Optical drive"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does the term 'word size' mean for a processor?",
+     "o": [
+      "The number of characters it can display",
+      "The number of bits it processes at one time",
+      "The size of its cache",
+      "The clock speed"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does clock speed measure?",
+     "o": [
+      "The amount of memory",
+      "How many cycles the processor performs per second",
+      "The storage capacity",
+      "The screen refresh rate"
+     ],
+     "a": 1
+    },
+    {
+     "q": "In which unit is processor clock speed usually measured?",
+     "o": [
+      "Bytes",
+      "Gigahertz",
+      "Watts",
+      "Pixels"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is pipelining in a processor?",
+     "o": [
+      "Cooling the CPU with liquid",
+      "Overlapping the stages of multiple instructions to increase throughput",
+      "Connecting two processors",
+      "Storing data in a queue"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does RISC stand for?",
+     "o": [
+      "Reduced Instruction Set Computer",
+      "Random Internal Storage Chip",
+      "Rapid Instruction Sequence Control",
+      "Registered Integrated System Core"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is the main characteristic of a RISC processor?",
+     "o": [
+      "A large complex instruction set",
+      "A small set of simple, fast instructions",
+      "No registers",
+      "No pipelining"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is DMA in computer architecture?",
+     "o": [
+      "Direct Memory Access — devices transfer data without CPU involvement",
+      "Dynamic Memory Allocation",
+      "Digital Media Adapter",
+      "Disk Management Area"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which generation of computers used vacuum tubes?",
+     "o": [
+      "First",
+      "Second",
+      "Third",
+      "Fourth"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which generation of computers introduced microprocessors?",
+     "o": [
+      "First",
+      "Second",
+      "Third",
+      "Fourth"
+     ],
+     "a": 3
+    },
+    {
+     "q": "Which architecture stores program instructions and data in the same memory?",
+     "o": [
+      "Harvard architecture",
+      "Von Neumann architecture",
+      "RISC architecture",
+      "Parallel architecture"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the two's complement used for?",
+     "o": [
+      "Storing decimals",
+      "Representing negative numbers in binary",
+      "Encoding text",
+      "Compressing data"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is parity checking used for?",
+     "o": [
+      "Speeding up transfers",
+      "Detecting single-bit errors in transmitted data",
+      "Encrypting data",
+      "Compressing data"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "topic": "Cyber Security and IT",
+   "category": "systems",
+   "questions": [
+    {
+     "q": "What is cyber security?",
+     "o": [
+      "Protecting systems, networks and data from digital attacks",
+      "Building faster computers",
+      "Designing websites",
+      "Managing databases"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What does the CIA triad stand for in information security?",
+     "o": [
+      "Control, Integrity, Access",
+      "Confidentiality, Integrity, Availability",
+      "Cipher, Identity, Authorisation",
+      "Computer, Internet, Application"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which CIA principle ensures data is not altered by unauthorised parties?",
+     "o": [
+      "Confidentiality",
+      "Integrity",
+      "Availability",
+      "Authentication"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which CIA principle ensures data is accessible when needed?",
+     "o": [
+      "Confidentiality",
+      "Integrity",
+      "Availability",
+      "Accountability"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What is a computer virus?",
+     "o": [
+      "A hardware fault",
+      "Malicious code that attaches to a program and spreads when it runs",
+      "A slow internet connection",
+      "A backup utility"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How does a worm differ from a virus?",
+     "o": [
+      "A worm needs a host program",
+      "A worm spreads on its own without needing a host program",
+      "A worm is harmless",
+      "A worm only affects printers"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a Trojan horse in computing?",
+     "o": [
+      "A hardware device",
+      "Malware disguised as legitimate software",
+      "A firewall type",
+      "An encryption method"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is ransomware?",
+     "o": [
+      "Free software",
+      "Malware that encrypts files and demands payment to unlock them",
+      "A backup tool",
+      "An antivirus program"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is spyware?",
+     "o": [
+      "Software that secretly gathers information about a user",
+      "A firewall",
+      "A web browser",
+      "A disk cleaner"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is phishing?",
+     "o": [
+      "A network scanning technique",
+      "Tricking users into revealing sensitive information through fake messages",
+      "Encrypting a hard disk",
+      "Compressing files"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a DoS attack?",
+     "o": [
+      "Disk Operating System error",
+      "An attack that overwhelms a service so legitimate users cannot access it",
+      "A password cracking method",
+      "A type of encryption"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What distinguishes a DDoS attack from a DoS attack?",
+     "o": [
+      "It is slower",
+      "It comes from many distributed sources at once",
+      "It targets only websites",
+      "It requires physical access"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a brute force attack?",
+     "o": [
+      "Physically breaking a computer",
+      "Trying every possible password combination until one works",
+      "Sending fake emails",
+      "Installing a virus"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is SQL injection?",
+     "o": [
+      "Adding data to a database normally",
+      "Inserting malicious SQL through user input to manipulate a database",
+      "A backup method",
+      "A database index"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a man-in-the-middle attack?",
+     "o": [
+      "An attacker secretly intercepting communication between two parties",
+      "A physical break-in",
+      "A virus in an email",
+      "A hardware failure"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is social engineering in security?",
+     "o": [
+      "Designing social networks",
+      "Manipulating people into giving away confidential information",
+      "Building secure servers",
+      "Writing security policies"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is encryption?",
+     "o": [
+      "Deleting data permanently",
+      "Converting data into an unreadable form that only authorised parties can decode",
+      "Compressing data",
+      "Backing up data"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is symmetric encryption?",
+     "o": [
+      "Using the same key to encrypt and decrypt",
+      "Using two different keys",
+      "Encrypting without a key",
+      "Encrypting only text"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is asymmetric encryption also known as?",
+     "o": [
+      "Secret key cryptography",
+      "Public key cryptography",
+      "Hash cryptography",
+      "Stream cryptography"
+     ],
+     "a": 1
+    },
+    {
+     "q": "In public key cryptography, which key is shared openly?",
+     "o": [
+      "The private key",
+      "The public key",
+      "Both keys",
+      "Neither key"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which of these is a widely used symmetric encryption algorithm?",
+     "o": [
+      "RSA",
+      "AES",
+      "SHA-256",
+      "MD5"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which of these is a widely used asymmetric encryption algorithm?",
+     "o": [
+      "AES",
+      "RSA",
+      "DES",
+      "Blowfish"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a hash function used for?",
+     "o": [
+      "Encrypting reversible data",
+      "Producing a fixed-length fingerprint of data that cannot be reversed",
+      "Compressing files",
+      "Speeding up networks"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which of these is a cryptographic hash algorithm?",
+     "o": [
+      "AES",
+      "SHA-256",
+      "RSA",
+      "TLS"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a digital signature used to verify?",
+     "o": [
+      "File size",
+      "The authenticity and integrity of a message or document",
+      "Network speed",
+      "Screen resolution"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a digital certificate?",
+     "o": [
+      "A printed award",
+      "An electronic document that binds a public key to an identity",
+      "A password file",
+      "A software licence"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is two-factor authentication?",
+     "o": [
+      "Using two passwords",
+      "Verifying identity with two different types of evidence",
+      "Logging in twice",
+      "Using two computers"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which of these is the strongest password?",
+     "o": [
+      "password123",
+      "Rk#9vQ!2mZ@7",
+      "abcdefgh",
+      "12345678"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a firewall?",
+     "o": [
+      "A physical barrier",
+      "A system that filters network traffic based on security rules",
+      "An antivirus program",
+      "A backup device"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is an IDS in network security?",
+     "o": [
+      "Internet Data Server",
+      "Intrusion Detection System",
+      "Internal Domain Service",
+      "Integrated Disk Storage"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the purpose of a VPN?",
+     "o": [
+      "To speed up downloads",
+      "To create a secure encrypted tunnel over a public network",
+      "To block advertisements",
+      "To store passwords"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is ethical hacking?",
+     "o": [
+      "Illegal hacking",
+      "Authorised testing of systems to find and fix security weaknesses",
+      "Stealing data for research",
+      "Writing viruses"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a security patch?",
+     "o": [
+      "A physical repair",
+      "A software update that fixes a known vulnerability",
+      "A firewall rule",
+      "A password reset"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a zero-day vulnerability?",
+     "o": [
+      "A flaw fixed on the first day",
+      "A flaw unknown to the vendor with no patch yet available",
+      "A flaw in old software only",
+      "A hardware fault"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a backup used for?",
+     "o": [
+      "Making the computer faster",
+      "Restoring data after loss or corruption",
+      "Encrypting files",
+      "Blocking malware"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which backup type copies only files changed since the last backup of any kind?",
+     "o": [
+      "Full backup",
+      "Incremental backup",
+      "Differential backup",
+      "Mirror backup"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which backup type copies all files changed since the last full backup?",
+     "o": [
+      "Incremental",
+      "Differential",
+      "Full",
+      "Snapshot"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does the padlock icon in a browser address bar indicate?",
+     "o": [
+      "The site is fast",
+      "The connection is encrypted with HTTPS",
+      "The site is free",
+      "The site has no ads"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is spam?",
+     "o": [
+      "A type of virus",
+      "Unsolicited bulk email",
+      "A hardware device",
+      "A backup format"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is adware?",
+     "o": [
+      "Software that displays unwanted advertisements",
+      "An antivirus tool",
+      "A firewall",
+      "A backup service"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What does a keylogger do?",
+     "o": [
+      "Speeds up typing",
+      "Secretly records the keys a user presses",
+      "Cleans the keyboard",
+      "Backs up documents"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the primary purpose of antivirus software?",
+     "o": [
+      "To detect, prevent and remove malicious software",
+      "To speed up the internet",
+      "To design graphics",
+      "To manage files"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is a botnet?",
+     "o": [
+      "A social network",
+      "A network of compromised computers controlled by an attacker",
+      "A search engine",
+      "A type of firewall"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does IT stand for?",
+     "o": [
+      "Internal Transfer",
+      "Information Technology",
+      "Integrated Terminal",
+      "Internet Telephony"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is cloud computing?",
+     "o": [
+      "Computing during bad weather",
+      "Delivering computing services over the internet on demand",
+      "Wireless networking",
+      "Offline storage"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which cloud model delivers software over the internet to end users?",
+     "o": [
+      "IaaS",
+      "PaaS",
+      "SaaS",
+      "DaaS"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Which cloud model provides virtual machines and storage?",
+     "o": [
+      "SaaS",
+      "IaaS",
+      "PaaS",
+      "FaaS"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is e-governance?",
+     "o": [
+      "Electronic voting only",
+      "Using IT to deliver government services to citizens",
+      "A private company service",
+      "Online banking"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a digital signature certificate commonly used for in India?",
+     "o": [
+      "Playing media",
+      "Signing electronic documents such as tax and tender filings",
+      "Browsing the web",
+      "Sending SMS"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which Indian act deals with cybercrime and electronic commerce?",
+     "o": [
+      "The Companies Act",
+      "The Information Technology Act, 2000",
+      "The Copyright Act",
+      "The Contract Act"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "topic": "Software Engineering",
+   "category": "systems",
+   "questions": [
+    {
+     "q": "What is software engineering?",
+     "o": [
+      "Repairing computer hardware",
+      "A systematic, disciplined approach to developing and maintaining software",
+      "Writing code without a plan",
+      "Installing operating systems"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does SDLC stand for?",
+     "o": [
+      "Software Development Life Cycle",
+      "System Design Logic Chart",
+      "Standard Data Level Control",
+      "Software Deployment Load Control"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which is normally the first phase of the SDLC?",
+     "o": [
+      "Coding",
+      "Requirement analysis",
+      "Testing",
+      "Deployment"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which SDLC phase comes immediately after design?",
+     "o": [
+      "Testing",
+      "Implementation (coding)",
+      "Analysis",
+      "Maintenance"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which is usually the last phase of the SDLC?",
+     "o": [
+      "Testing",
+      "Deployment",
+      "Maintenance",
+      "Design"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Which software model follows a strict sequence of phases with no overlap?",
+     "o": [
+      "Spiral model",
+      "Waterfall model",
+      "Agile model",
+      "Prototype model"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the main disadvantage of the waterfall model?",
+     "o": [
+      "It is too fast",
+      "Going back to change earlier phases is difficult and costly",
+      "It needs no documentation",
+      "It cannot be used for large projects"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which model emphasises risk analysis in each cycle?",
+     "o": [
+      "Waterfall",
+      "Spiral",
+      "V-model",
+      "Big bang"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which model builds a working sample first to clarify requirements?",
+     "o": [
+      "Waterfall",
+      "Prototype model",
+      "V-model",
+      "Spiral"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which development approach delivers software in short, repeated iterations?",
+     "o": [
+      "Waterfall",
+      "Agile",
+      "Big bang",
+      "Linear"
+     ],
+     "a": 1
+    },
+    {
+     "q": "In the V-model, what is each development phase paired with?",
+     "o": [
+      "A documentation phase",
+      "A corresponding testing phase",
+      "A design review",
+      "A deployment step"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a Scrum sprint?",
+     "o": [
+      "A performance test",
+      "A short fixed-length iteration producing a working increment",
+      "A bug-fixing session",
+      "A project meeting"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is an SRS document?",
+     "o": [
+      "Software Requirement Specification",
+      "System Restore Setting",
+      "Standard Report Sheet",
+      "Software Release Schedule"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What are functional requirements?",
+     "o": [
+      "What the system should do",
+      "How fast the system should run",
+      "How secure the system should be",
+      "How the system should look"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What are non-functional requirements?",
+     "o": [
+      "The system's features",
+      "Qualities such as performance, security and usability",
+      "The list of users",
+      "The source code"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is coupling in software design?",
+     "o": [
+      "The degree of interdependence between modules",
+      "The number of lines of code",
+      "The speed of execution",
+      "The number of users"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is cohesion in software design?",
+     "o": [
+      "How closely related the responsibilities within a module are",
+      "How many modules exist",
+      "How fast a module runs",
+      "The size of a module"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is the goal of good modular design?",
+     "o": [
+      "High coupling and low cohesion",
+      "Low coupling and high cohesion",
+      "High coupling and high cohesion",
+      "Low coupling and low cohesion"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a DFD?",
+     "o": [
+      "Data Flow Diagram",
+      "Direct File Descriptor",
+      "Design Function Document",
+      "Dynamic Format Definition"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What does a level-0 DFD represent?",
+     "o": [
+      "Detailed sub-processes",
+      "The whole system as a single process (context diagram)",
+      "The database schema",
+      "The user interface"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is black box testing?",
+     "o": [
+      "Testing without knowledge of internal code structure",
+      "Testing the source code line by line",
+      "Testing only the database",
+      "Testing in a dark room"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is white box testing?",
+     "o": [
+      "Testing based on external behaviour only",
+      "Testing with full knowledge of the internal code",
+      "Testing by end users",
+      "Testing the hardware"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is unit testing?",
+     "o": [
+      "Testing the whole system",
+      "Testing individual components or functions in isolation",
+      "Testing by customers",
+      "Testing the network"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is integration testing?",
+     "o": [
+      "Testing single functions",
+      "Testing how combined modules work together",
+      "Testing the user interface only",
+      "Testing performance"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is regression testing?",
+     "o": [
+      "Testing new features only",
+      "Re-testing to confirm that changes have not broken existing functionality",
+      "Testing under heavy load",
+      "Testing for security holes"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is alpha testing?",
+     "o": [
+      "Testing by end users at their own site",
+      "Testing by the development team at the developer's site",
+      "Automated testing",
+      "Security testing"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is beta testing?",
+     "o": [
+      "Testing by real users in the real environment before final release",
+      "Testing by developers",
+      "Testing the database",
+      "Load testing"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is stress testing?",
+     "o": [
+      "Testing usability",
+      "Testing behaviour beyond normal operating limits",
+      "Testing documentation",
+      "Testing spelling"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which testing checks that the system meets the customer's requirements before acceptance?",
+     "o": [
+      "Unit testing",
+      "Acceptance testing",
+      "Smoke testing",
+      "Integration testing"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is debugging?",
+     "o": [
+      "Writing new features",
+      "Finding and fixing the cause of a known defect",
+      "Designing the interface",
+      "Deploying the software"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the difference between verification and validation?",
+     "o": [
+      "They are the same",
+      "Verification asks 'are we building it right', validation asks 'are we building the right thing'",
+      "Validation happens first",
+      "Verification is only for hardware"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is software maintenance?",
+     "o": [
+      "Cleaning the computer",
+      "Modifying software after delivery to fix faults or improve it",
+      "Writing the first version",
+      "Testing before release"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which type of maintenance fixes discovered defects?",
+     "o": [
+      "Adaptive",
+      "Corrective",
+      "Perfective",
+      "Preventive"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which type of maintenance adapts software to a changed environment?",
+     "o": [
+      "Corrective",
+      "Adaptive",
+      "Perfective",
+      "Emergency"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does UML stand for?",
+     "o": [
+      "Unified Modeling Language",
+      "Universal Machine Language",
+      "User Manual Layout",
+      "Unified Method Library"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which UML diagram shows how users interact with the system?",
+     "o": [
+      "Class diagram",
+      "Use case diagram",
+      "Sequence diagram",
+      "State diagram"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which UML diagram shows classes and their relationships?",
+     "o": [
+      "Use case diagram",
+      "Class diagram",
+      "Activity diagram",
+      "Deployment diagram"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which UML diagram shows the order of messages between objects over time?",
+     "o": [
+      "Class diagram",
+      "Sequence diagram",
+      "Component diagram",
+      "Object diagram"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a Gantt chart used for?",
+     "o": [
+      "Database design",
+      "Project scheduling and tracking",
+      "Code review",
+      "Network layout"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does COCOMO estimate?",
+     "o": [
+      "Network bandwidth",
+      "Software development cost and effort",
+      "Database size",
+      "Test coverage"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a software prototype?",
+     "o": [
+      "The final product",
+      "An early working sample used to explore requirements",
+      "A test script",
+      "A design document"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is version control used for?",
+     "o": [
+      "Controlling software licences",
+      "Tracking and managing changes to source code over time",
+      "Managing user accounts",
+      "Testing performance"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which of these is a popular version control system?",
+     "o": [
+      "Git",
+      "MySQL",
+      "Apache",
+      "Linux"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is CASE in software engineering?",
+     "o": [
+      "Computer Aided Software Engineering",
+      "Central Application System Engine",
+      "Coded Automatic Systems Environment",
+      "Client Application Service Estimate"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is software quality assurance concerned with?",
+     "o": [
+      "Selling the software",
+      "Ensuring processes and products meet defined quality standards",
+      "Writing the code",
+      "Buying hardware"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a use case?",
+     "o": [
+      "A hardware container",
+      "A description of how a user achieves a goal with the system",
+      "A test result",
+      "A database table"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is feasibility study in software projects?",
+     "o": [
+      "Testing the finished product",
+      "Assessing whether the project is practical and worthwhile",
+      "Writing the manual",
+      "Training the users"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which feasibility type examines whether the technology needed is available?",
+     "o": [
+      "Economic feasibility",
+      "Technical feasibility",
+      "Operational feasibility",
+      "Legal feasibility"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "topic": "Multimedia and Digital Design",
+   "category": "design",
+   "questions": [
+    {
+     "q": "What is multimedia?",
+     "o": [
+      "Only video content",
+      "The combined use of text, audio, images, animation and video",
+      "A type of hardware",
+      "A network protocol"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which of these is NOT an element of multimedia?",
+     "o": [
+      "Text",
+      "Audio",
+      "Animation",
+      "Compiler"
+     ],
+     "a": 3
+    },
+    {
+     "q": "What does a pixel represent?",
+     "o": [
+      "A sound sample",
+      "The smallest addressable element of a digital image",
+      "A file format",
+      "A colour profile"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does resolution describe in an image?",
+     "o": [
+      "The file size",
+      "The number of pixels, usually width by height",
+      "The colour depth",
+      "The compression ratio"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does DPI stand for?",
+     "o": [
+      "Digital Print Index",
+      "Dots Per Inch",
+      "Data Pixel Input",
+      "Display Print Interface"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which colour model is used for screens and digital displays?",
+     "o": [
+      "CMYK",
+      "RGB",
+      "Pantone",
+      "Grayscale"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which colour model is used for professional printing?",
+     "o": [
+      "RGB",
+      "CMYK",
+      "HSL",
+      "sRGB"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What do the letters in CMYK stand for?",
+     "o": [
+      "Cyan, Magenta, Yellow, Key (black)",
+      "Colour, Mix, Yellow, Kelvin",
+      "Cyan, Mono, Yellow, Khaki",
+      "Contrast, Motion, Yield, Kern"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is the difference between raster and vector graphics?",
+     "o": [
+      "Raster uses pixels; vector uses mathematical paths",
+      "Vector uses pixels; raster uses paths",
+      "They are the same",
+      "Raster is only for printing"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which graphic type can be scaled to any size without losing quality?",
+     "o": [
+      "Raster",
+      "Vector",
+      "Bitmap",
+      "JPEG"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which image format supports transparency and lossless compression?",
+     "o": [
+      "JPEG",
+      "PNG",
+      "BMP",
+      "TIFF"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which image format is best for photographs with small file size?",
+     "o": [
+      "PNG",
+      "JPEG",
+      "GIF",
+      "SVG"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which image format supports simple animation with limited colours?",
+     "o": [
+      "JPEG",
+      "GIF",
+      "PNG",
+      "BMP"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which image format is vector based and XML driven?",
+     "o": [
+      "PNG",
+      "SVG",
+      "JPEG",
+      "GIF"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How many colours can a GIF image display at most?",
+     "o": [
+      "16",
+      "256",
+      "65536",
+      "16 million"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is lossy compression?",
+     "o": [
+      "Compression that discards some data to reduce file size",
+      "Compression with no data loss",
+      "Compression that increases quality",
+      "Compression that only works on text"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which of these uses lossless compression?",
+     "o": [
+      "JPEG",
+      "PNG",
+      "MP3",
+      "MPEG"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which audio format is compressed and widely used for music?",
+     "o": [
+      "WAV",
+      "MP3",
+      "AIFF",
+      "RAW"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which audio format is uncompressed and high quality?",
+     "o": [
+      "MP3",
+      "WAV",
+      "AAC",
+      "OGG"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the standard sampling rate for audio CDs?",
+     "o": [
+      "22.05 kHz",
+      "44.1 kHz",
+      "48 kHz",
+      "96 kHz"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which of these is a common video file format?",
+     "o": [
+      "MP4",
+      "PNG",
+      "DOC",
+      "XLS"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What does frame rate measure in video?",
+     "o": [
+      "The image size",
+      "The number of frames displayed per second",
+      "The audio quality",
+      "The colour depth"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the common frame rate for cinema film?",
+     "o": [
+      "24 fps",
+      "30 fps",
+      "60 fps",
+      "120 fps"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is a codec?",
+     "o": [
+      "A colour setting",
+      "Software that compresses and decompresses audio or video",
+      "A cable type",
+      "A display standard"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is animation?",
+     "o": [
+      "A still photograph",
+      "A rapid display of images creating the illusion of movement",
+      "A sound effect",
+      "A text style"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What are keyframes in animation?",
+     "o": [
+      "The final frame only",
+      "Frames that define the start and end points of a change",
+      "Frames that are deleted",
+      "Background frames"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is tweening?",
+     "o": [
+      "Deleting frames",
+      "Automatically generating the frames between two keyframes",
+      "Adding sound",
+      "Exporting the file"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a layer in image editing software?",
+     "o": [
+      "A file format",
+      "A separate level of content that can be edited independently",
+      "A colour setting",
+      "A print size"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which Photoshop tool selects areas of similar colour with one click?",
+     "o": [
+      "Lasso tool",
+      "Magic Wand tool",
+      "Crop tool",
+      "Brush tool"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which tool removes unwanted outer parts of an image?",
+     "o": [
+      "Crop tool",
+      "Clone tool",
+      "Healing tool",
+      "Gradient tool"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What does a mask do in image editing?",
+     "o": [
+      "Deletes pixels permanently",
+      "Hides or reveals parts of a layer without deleting them",
+      "Changes the file format",
+      "Adds a border"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is opacity in graphics software?",
+     "o": [
+      "The sharpness of an image",
+      "How transparent or solid a layer appears",
+      "The file size",
+      "The colour mode"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a gradient in design?",
+     "o": [
+      "A sharp edge",
+      "A gradual blend between two or more colours",
+      "A text style",
+      "A file format"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is typography?",
+     "o": [
+      "The study of printing machines",
+      "The art of arranging type to make text readable and appealing",
+      "A colour theory",
+      "A file compression method"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is kerning in typography?",
+     "o": [
+      "The spacing between lines",
+      "The spacing between two specific characters",
+      "The size of the font",
+      "The weight of the font"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is leading in typography?",
+     "o": [
+      "The space between lines of text",
+      "The space between letters",
+      "The font colour",
+      "The first letter of a paragraph"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which font category has small decorative strokes on the letters?",
+     "o": [
+      "Sans serif",
+      "Serif",
+      "Monospace",
+      "Script"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does 'sans serif' mean?",
+     "o": [
+      "With decorative strokes",
+      "Without decorative strokes",
+      "Handwritten style",
+      "Fixed width"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is white space in design?",
+     "o": [
+      "Wasted area",
+      "Empty area used deliberately to improve clarity and balance",
+      "A printing error",
+      "A colour value"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is aspect ratio?",
+     "o": [
+      "The file size",
+      "The proportional relationship between width and height",
+      "The colour depth",
+      "The frame rate"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the aspect ratio of a standard widescreen display?",
+     "o": [
+      "4:3",
+      "16:9",
+      "1:1",
+      "3:2"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is virtual reality?",
+     "o": [
+      "A photo editing technique",
+      "A computer-generated environment users can interact with immersively",
+      "A video format",
+      "A printing method"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is augmented reality?",
+     "o": [
+      "A fully virtual world",
+      "Digital content overlaid on the real world",
+      "A type of animation",
+      "A compression method"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a storyboard used for?",
+     "o": [
+      "Storing files",
+      "Planning the sequence of scenes before production",
+      "Editing audio",
+      "Rendering video"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is rendering in computer graphics?",
+     "o": [
+      "Deleting an image",
+      "Generating the final image from a model or scene",
+      "Scanning a photo",
+      "Printing a document"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which software is best known for vector illustration?",
+     "o": [
+      "Adobe Photoshop",
+      "Adobe Illustrator",
+      "Adobe Premiere",
+      "Adobe Audition"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which software is best known for raster photo editing?",
+     "o": [
+      "Adobe Illustrator",
+      "Adobe Photoshop",
+      "CorelDRAW",
+      "InDesign"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which software is used mainly for page layout and publishing?",
+     "o": [
+      "Adobe InDesign",
+      "Adobe Photoshop",
+      "Adobe After Effects",
+      "Adobe Audition"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "topic": "System Analysis and Design",
+   "category": "systems",
+   "questions": [
+    {
+     "q": "What is a system?",
+     "o": [
+      "A single program",
+      "A set of interrelated components working together toward a goal",
+      "A computer case",
+      "A network cable"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Who is a system analyst?",
+     "o": [
+      "A person who repairs hardware",
+      "A person who studies a business problem and designs an information system solution",
+      "A data entry operator",
+      "A network cable technician"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the first stage of system development?",
+     "o": [
+      "Coding",
+      "Preliminary investigation / problem identification",
+      "Testing",
+      "Implementation"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the purpose of a feasibility study?",
+     "o": [
+      "To write the code",
+      "To decide whether the proposed system is practical and worth building",
+      "To train users",
+      "To install hardware"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which feasibility type asks whether the organisation can afford the system?",
+     "o": [
+      "Technical",
+      "Economic",
+      "Operational",
+      "Schedule"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which feasibility type asks whether staff will accept and use the system?",
+     "o": [
+      "Technical",
+      "Economic",
+      "Operational",
+      "Legal"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What is fact-finding in system analysis?",
+     "o": [
+      "Debugging code",
+      "Gathering information about the existing system and its requirements",
+      "Testing the system",
+      "Writing documentation"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which of these is a common fact-finding technique?",
+     "o": [
+      "Compiling",
+      "Interviews",
+      "Debugging",
+      "Indexing"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which fact-finding technique collects data from many people quickly?",
+     "o": [
+      "Interview",
+      "Questionnaire",
+      "Observation",
+      "Record review"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a DFD used to show?",
+     "o": [
+      "The hardware layout",
+      "How data moves through a system",
+      "The program's source code",
+      "The office floor plan"
+     ],
+     "a": 1
+    },
+    {
+     "q": "In a DFD, what does a circle or rounded rectangle usually represent?",
+     "o": [
+      "A data store",
+      "A process",
+      "An external entity",
+      "A data flow"
+     ],
+     "a": 1
+    },
+    {
+     "q": "In a DFD, what does an open-ended rectangle usually represent?",
+     "o": [
+      "A process",
+      "A data store",
+      "An external entity",
+      "A decision"
+     ],
+     "a": 1
+    },
+    {
+     "q": "In a DFD, what does an arrow represent?",
+     "o": [
+      "A process",
+      "A data flow",
+      "A data store",
+      "An entity"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a context diagram?",
+     "o": [
+      "A detailed process breakdown",
+      "The highest-level DFD showing the system as one process",
+      "A database schema",
+      "A network map"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a data dictionary?",
+     "o": [
+      "A printed word dictionary",
+      "A catalogue describing every data element in the system",
+      "A backup file",
+      "A user manual"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a decision table used for?",
+     "o": [
+      "Storing records",
+      "Representing complex combinations of conditions and resulting actions",
+      "Drawing diagrams",
+      "Scheduling tasks"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a decision tree in system analysis?",
+     "o": [
+      "A database index",
+      "A graphical representation of conditions and their outcomes",
+      "A file structure",
+      "A hardware diagram"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is structured English used for?",
+     "o": [
+      "Writing user manuals",
+      "Describing process logic in a precise, readable form",
+      "Naming variables",
+      "Formatting reports"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is input design concerned with?",
+     "o": [
+      "How results are displayed",
+      "How data enters the system accurately and efficiently",
+      "How data is stored",
+      "How the network is wired"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is output design concerned with?",
+     "o": [
+      "How data is captured",
+      "How information is presented to users in a useful form",
+      "How memory is allocated",
+      "How code is compiled"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is form design in system analysis?",
+     "o": [
+      "Designing the appearance of the office",
+      "Designing documents and screens that capture data",
+      "Designing the database",
+      "Designing the network"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is validation in input design?",
+     "o": [
+      "Making the form look attractive",
+      "Checking that entered data is correct and reasonable",
+      "Saving data to disk",
+      "Printing the form"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a check digit used for?",
+     "o": [
+      "Encrypting data",
+      "Detecting errors in entered codes such as account numbers",
+      "Sorting records",
+      "Compressing files"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is file organisation?",
+     "o": [
+      "Cleaning the desk",
+      "The way records are arranged and accessed in a file",
+      "Naming files",
+      "Backing up files"
+     ],
+     "a": 1
+    },
+    {
+     "q": "In sequential file organisation, how are records stored?",
+     "o": [
+      "In random order",
+      "One after another in a defined order",
+      "In a tree structure",
+      "By hash value"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which file organisation allows a record to be reached directly by its key?",
+     "o": [
+      "Sequential",
+      "Direct / random",
+      "Serial",
+      "Heap"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is an indexed sequential file?",
+     "o": [
+      "A file with no order",
+      "A sequential file with an index for faster direct access",
+      "A compressed file",
+      "An encrypted file"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is system testing?",
+     "o": [
+      "Testing one function",
+      "Testing the complete integrated system against requirements",
+      "Testing the hardware only",
+      "Testing the network cable"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is parallel conversion in system implementation?",
+     "o": [
+      "Running the old and new systems together for a period",
+      "Switching instantly to the new system",
+      "Installing on two computers",
+      "Testing two modules at once"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is direct (big bang) conversion?",
+     "o": [
+      "Gradually replacing modules",
+      "Stopping the old system and starting the new one immediately",
+      "Running both systems together",
+      "Testing in a pilot department"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is pilot conversion?",
+     "o": [
+      "Introducing the new system in one department or location first",
+      "Running both systems everywhere",
+      "Switching all at once",
+      "Cancelling the project"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is phased conversion?",
+     "o": [
+      "Introducing the new system module by module over time",
+      "Switching everything at once",
+      "Running two systems forever",
+      "Reverting to the old system"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which conversion method is safest but most expensive?",
+     "o": [
+      "Direct",
+      "Parallel",
+      "Pilot",
+      "Phased"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is system documentation used for?",
+     "o": [
+      "Advertising the system",
+      "Recording how the system is built and how it works for future reference",
+      "Training customers to sell it",
+      "Storing user data"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a system flowchart?",
+     "o": [
+      "A diagram of the physical flow of data and processing in a system",
+      "A list of variables",
+      "A database table",
+      "A test report"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is MIS?",
+     "o": [
+      "Management Information System",
+      "Machine Instruction Set",
+      "Modular Interface Standard",
+      "Manual Input System"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is a DSS?",
+     "o": [
+      "Data Storage System",
+      "Decision Support System",
+      "Direct Software Service",
+      "Digital Signal Source"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which type of information system supports day-to-day operations such as sales entry?",
+     "o": [
+      "DSS",
+      "Transaction Processing System",
+      "Expert System",
+      "Executive Information System"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is prototyping in system design?",
+     "o": [
+      "Building the final system directly",
+      "Building a preliminary working model to refine requirements",
+      "Writing test cases",
+      "Buying hardware"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the role of user training in implementation?",
+     "o": [
+      "It is unnecessary",
+      "It prepares users to operate the new system correctly",
+      "It replaces testing",
+      "It writes the code"
+     ],
+     "a": 1
+    }
+   ]
+  }
+ ]
+}

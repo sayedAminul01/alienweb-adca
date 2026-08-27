@@ -125,9 +125,22 @@ const total = topics.reduce((s, t) => s + t.questions.length, 0);
 
 fs.writeFileSync(path.join(__dirname, 'questions.json'), JSON.stringify({ topics }, null, 0));
 
+// A question with fewer than four options usually means the scrape lost one —
+// and the lost option is sometimes the correct one, which silently ships a wrong
+// answer key. Surface these rather than letting them through unnoticed.
+const short = [];
+topics.forEach(t => t.questions.forEach((q, i) => {
+  if (q.o.length !== 4) short.push(`  ${t.topic}[${i}] has ${q.o.length} options: ${q.q}`);
+}));
+
 console.log('topics:', topics.length);
 console.log('total questions:', total);
 console.log('duplicates removed:', dupes);
 console.log('dropped (bad/missing answer key):', dropped);
+if (short.length) {
+  console.log('');
+  console.log('REVIEW — questions without exactly 4 options:');
+  short.forEach(s => console.log(s));
+}
 console.log('');
 for (const t of topics) console.log(String(t.questions.length).padStart(4), ' ', t.topic, '(' + t.category + ')');

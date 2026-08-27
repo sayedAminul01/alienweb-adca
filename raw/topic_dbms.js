@@ -33,7 +33,7 @@ const questions = [
     { question: "What does 'DDL' stand for?", options: ["Data Description Language","Data Definition Language", "Data Delete Language", "Data Defining Language"], correctAnswer: 1 },
     { question: "Which SQL command is used to modify existing data in a table?", options: ["INSERT", "MODIFY","UPDATE", "ALTER"], correctAnswer: 2 },
     { question: "Which command is used to undo a transaction in SQL?", options: ["UNDO", "ROLLBACK","CANCEL", "DELETE"], correctAnswer: 1 },
-    { question: "What is a schema in a database?", options: ["A query language", "A command in SQL", "A type of data"], correctAnswer: 0 },
+    { question: "What is a schema in a database?", options: ["A query language", "A command in SQL", "The overall structure and design of the database", "A type of data"], correctAnswer: 2 },
     { question: "In a relational database, what does each table represent?", options: ["An entity", "A function", "A schema", "A relationship"], correctAnswer: 0 },
     { question: "What is a record in a database?", options: ["A column in a table","A row in a table",  "A table", "A database"], correctAnswer: 1 },
     { question: "Which command is used to create a new database in SQL?", options: ["NEW DATABASE", "MAKE DATABASE", "CREATE DATABASE", "ADD DATABASE"], correctAnswer: 2 },

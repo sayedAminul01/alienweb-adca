@@ -77,12 +77,23 @@ p{margin:0 0 1em;color:var(--text-muted)}
 .logo{display:flex;align-items:center;gap:9px;font-weight:700;font-size:1.08rem;color:var(--text);flex-shrink:0}
 .logo:hover{text-decoration:none}
 .logo .mark{width:30px;height:30px;border-radius:9px;background:var(--accent);display:grid;place-items:center;color:var(--accent-contrast);font-family:var(--font-serif);font-weight:700}
-.main-nav{display:none;gap:18px;font-size:.92rem;margin-left:auto}
+/* The nav stays visible on phones as a single scrollable row rather than
+   collapsing into a drawer. Most of this site's traffic is students on mobile,
+   and there are only five short destinations — hiding them behind a toggle
+   (or, as before, hiding them entirely) just costs page views. */
+.main-nav{
+  display:flex;gap:18px;font-size:.92rem;margin-left:auto;
+  min-width:0;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;
+}
+.main-nav::-webkit-scrollbar{display:none}
 .main-nav a{color:var(--text-muted);white-space:nowrap}
 .main-nav a:hover{color:var(--accent);text-decoration:none}
-@media(min-width:820px){.main-nav{display:flex}}
-.header-actions{display:flex;align-items:center;gap:10px;margin-left:auto}
-@media(min-width:820px){.header-actions{margin-left:0}}
+@media(max-width:819px){
+  .main-nav{gap:16px;font-size:.86rem;margin-left:14px;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
+  /* The logo wordmark is the first thing to go when space is tight. */
+  .logo .word{display:none}
+}
+.header-actions{display:flex;align-items:center;gap:10px;flex-shrink:0}
 .icon-btn{
   width:36px;height:36px;border-radius:var(--radius-pill);border:1px solid var(--border);
   background:var(--bg-raised);color:var(--text);display:grid;place-items:center;cursor:pointer;flex-shrink:0
@@ -212,6 +223,45 @@ p{margin:0 0 1em;color:var(--text-muted)}
 .qa-opts li.is-ans{color:var(--ok);font-weight:600}
 .qa-ans{margin:0 0 0 26px;font-size:.88rem;color:var(--text-faint)}
 .qa-ans b{color:var(--ok)}
+
+/* ---------- certificate offer on the result screen ---------- */
+.cert-cta{
+  margin:26px 0 0;padding:26px 24px;text-align:center;
+  border:1px solid var(--accent);border-radius:var(--radius-md);
+  background:var(--accent-soft);
+}
+.cert-badge{
+  display:inline-block;margin-bottom:10px;padding:5px 12px;border-radius:var(--radius-pill);
+  background:var(--accent);color:var(--accent-contrast);
+  font-size:.7rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+}
+.cert-cta h3{margin:0 0 10px;font-family:var(--font-serif);font-size:1.25rem;color:var(--text)}
+.cert-cta p{margin:0 auto 18px;max-width:52ch;font-size:.95rem;color:var(--text-muted)}
+.cert-cta .cert-note{margin:12px auto 0;font-size:.78rem;color:var(--text-faint)}
+/* WhatsApp green is fixed in both themes — it is the brand cue people look for. */
+.btn-wa{background:#25D366;color:#06301A;display:inline-flex;align-items:center;gap:10px}
+.btn-wa:hover{background:#1FBA57;color:#06301A}
+.btn-wa svg{width:20px;height:20px;flex-shrink:0}
+.retry-note{
+  margin:22px 0 0;padding:16px 18px;border:1px dashed var(--border-strong);
+  border-radius:var(--radius-md);background:var(--bg-sunken);text-align:center;
+}
+.retry-note p{margin:0;font-size:.9rem;color:var(--text-muted)}
+/* Separated from the result buttons above so the ad is never mistaken for one
+   of the actions — an accidental-click layout is an AdSense policy problem. */
+.result-ad{margin:30px 0;padding-top:26px;border-top:1px solid var(--border);text-align:center}
+.result-ad:empty{display:none}
+
+/* The static version of the offer, shown in the page body before a test is
+   taken. Deliberately quieter than .cert-cta, which is the earned reward. */
+.cert-panel{
+  margin:34px 0;padding:28px 24px;text-align:center;
+  border:1px solid var(--border-strong);border-radius:var(--radius-md);
+  background:var(--bg-raised);box-shadow:var(--shadow-sm);
+}
+.cert-panel h2{margin:0 0 10px;font-size:1.3rem}
+.cert-panel p{margin:0 auto 18px;max-width:58ch;color:var(--text-muted)}
+.cert-actions{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
 
 /* ---------- misc ---------- */
 .ad-slot{margin:26px 0;text-align:center}

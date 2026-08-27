@@ -1,32 +1,101 @@
 /*
- * Generates the static adca.alienweb.in site from questions.json.
+ * Generates the static adca.alienweb.in site from the two question banks:
+ * questions.json (ADCA) and pgdca-questions.json (PGDCA).
  *
- * Every test page ships two things: the interactive quiz (JS) and the full
- * question list rendered as static HTML. The static list matters — the
- * queries this site targets ("adca online test 100 question and answer") are
- * explicitly looking for the answers, so they need to be in the markup rather
- * than only appearing after a click.
+ * Every test page ships two copies of its questions. The interactive quiz reads
+ * the JSON blob; the full question list is also rendered as static HTML. The
+ * static list matters — the queries this site targets ("adca online test 100
+ * question and answer") are explicitly looking for the answers, so they need to
+ * be in the markup rather than only appearing after a click.
+ *
+ * On top of that each test page carries Practice Problem structured data
+ * (Quiz > hasPart > Question), which is what makes a quiz page eligible for
+ * Google's education rich result.
  */
 const fs = require('fs');
 const path = require('path');
 
 const OUT = __dirname;
-const DATA = JSON.parse(fs.readFileSync(path.join(OUT, 'questions.json'), 'utf8'));
 const SITE = 'https://adca.alienweb.in';
 const PUB = 'ca-pub-3056427584192481';
-const TODAY = '2026-08-27';
+const TODAY = new Date().toISOString().slice(0, 10);
 
-const AD_TOP = '2758594113';
-const AD_ARTICLE = '6348651733';
-const AD_BOTTOM = '1256722131';
+const INSTITUTE = 'Alien Institute of Computer';
+const WA = '919365489154';
+const EMAIL = 'hellowsupprt@gmail.com';
+const CERT_MIN = 50;
+const CERT_DISCOUNT = 40;
 
-const all = DATA.topics.flatMap(t => t.questions.map(q => Object.assign({ topic: t.topic }, q)));
+/* Ad units. Slot ids come from the AdSense account; the format decides how the
+ * unit renders, so keep them paired. */
+const AD = {
+  top:     { slot: '2758594113', attrs: ' data-ad-format="auto" data-full-width-responsive="true"' },
+  article: { slot: '6348651733', attrs: ' data-ad-format="auto" data-full-width-responsive="true"' },
+  result:  { slot: '9380407125', attrs: ' data-ad-format="auto" data-full-width-responsive="true"' },
+  midlist: { slot: '6345574896', attrs: ' data-ad-format="auto" data-full-width-responsive="true"' },
+  infeed:  { slot: '1695705833', attrs: ' data-ad-format="fluid" data-ad-layout-key="-6t+ed+2i-1n-4w"' },
+  bottom:  { slot: '1256722131', attrs: ' data-ad-format="autorelaxed"' },
+};
+
+/* ---------- courses ---------- */
+
+const COURSES = [
+  {
+    id: 'adca',
+    name: 'ADCA',
+    full: 'Advanced Diploma in Computer Application',
+    data: JSON.parse(fs.readFileSync(path.join(OUT, 'questions.json'), 'utf8')),
+    // The ADCA mock tests were already submitted to Google under these paths.
+    // They must not move.
+    testSlug: n => `adca-online-test-${n}-questions`,
+    blurb: 'ADCA covers computer fundamentals, the MS Office suite, accounting with Tally, basic database concepts and internet skills.',
+    intro: 'ADCA — Advanced Diploma in Computer Application — is a one-year computer course widely taught across India. It covers computer fundamentals, the MS Office suite (Word, Excel, PowerPoint), accounting with Tally, basic database and internet concepts, and in most syllabuses some hardware and troubleshooting.',
+    subjects: 'computer fundamentals, MS Office, Tally, DBMS and Linux',
+  },
+  {
+    id: 'pgdca',
+    name: 'PGDCA',
+    full: 'Post Graduate Diploma in Computer Applications',
+    data: JSON.parse(fs.readFileSync(path.join(OUT, 'pgdca-questions.json'), 'utf8')),
+    testSlug: n => `pgdca-online-test-${n}-questions`,
+    blurb: 'PGDCA goes further than ADCA into programming, data structures, databases, networking and software engineering.',
+    intro: 'PGDCA — Post Graduate Diploma in Computer Applications — is a one-year postgraduate diploma taken after a bachelor\u2019s degree. It goes well beyond basic office skills into C and C++ programming, data structures, database management with SQL, operating systems, computer networks, web technology and software engineering.',
+    subjects: 'C programming, data structures, SQL, operating systems and networking',
+  },
+];
+
+const MOCK_SIZES = [
+  { n: 100, pri: '1.0', kind: 'Full mock test' },
+  { n: 50,  pri: '0.9', kind: 'Practice test' },
+  { n: 30,  pri: '0.9', kind: 'Quick test' },
+];
+
+/* ---------- helpers ---------- */
+
+// "C++ and OOP" would otherwise slug to "c-and-oop" and lose the term people
+// actually search for.
+const SLUG_OVERRIDE = { 'C++ and OOP': 'cpp-and-oop' };
 
 function slugify(s) {
-  return s.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  if (SLUG_OVERRIDE[s]) return SLUG_OVERRIDE[s];
+  return s.toLowerCase().replace(/&/g, 'and')
+    .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 }
 function esc(s) {
   return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+// JSON-LD sits inside a <script> element, so any "<" in the data has to be
+// escaped or a stray "</script>" in a question would close the block early.
+function ld(obj) {
+  return `<script type="application/ld+json">\n${JSON.stringify(obj, null, 1).replace(/</g, '\\u003c')}\n</script>`;
+}
+const topicSlug = t => slugify(t.topic);
+const topicUrl = t => `/topic/${topicSlug(t)}-mcq-test.html`;
+
+function writePage(rel, html) {
+  const p = path.join(OUT, rel);
+  fs.mkdirSync(path.dirname(p), { recursive: true });
+  fs.writeFileSync(p, html, 'utf8');
 }
 
 /* ---------- shared chrome ---------- */
@@ -41,12 +110,17 @@ function head(o) {
 <meta name="description" content="${esc(o.desc)}">
 <link rel="canonical" href="${o.url}">
 <meta name="theme-color" content="#1F8181">
-<meta name="robots" content="index, follow">
+<meta name="robots" content="${o.robots || 'index, follow, max-image-preview:large, max-snippet:-1'}">
+<meta name="author" content="${INSTITUTE}">
 <meta property="og:type" content="website">
 <meta property="og:title" content="${esc(o.title)}">
 <meta property="og:description" content="${esc(o.desc)}">
 <meta property="og:url" content="${o.url}">
-<meta property="og:site_name" content="AlienWeb ADCA">
+<meta property="og:site_name" content="AlienWeb Computer Tests">
+<meta property="og:locale" content="en_IN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="${esc(o.title)}">
+<meta name="twitter:description" content="${esc(o.desc)}">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -59,13 +133,13 @@ ${o.schema || ''}
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="container nav-container">
-    <a href="/" class="logo"><span class="mark">A</span> AlienWeb ADCA</a>
+    <a href="/" class="logo"><span class="mark">A</span><span class="word">AlienWeb Tests</span></a>
     <nav class="main-nav">
       <a href="/">All tests</a>
-      <a href="/test/adca-online-test-100-questions.html">100 Questions</a>
-      <a href="/test/adca-online-test-30-questions.html">30 Questions</a>
-      <a href="/#topics">Topic tests</a>
-      <a href="https://alienweb.in/" >AlienWeb</a>
+      <a href="/adca/">ADCA</a>
+      <a href="/pgdca/">PGDCA</a>
+      <a href="/certificate.html">Certificate</a>
+      <a href="https://alienweb.in/">AlienWeb</a>
     </nav>
     <div class="header-actions">
       <button class="icon-btn theme-toggle" data-theme-toggle aria-label="Toggle dark mode">
@@ -78,40 +152,50 @@ ${o.schema || ''}
 <main id="main">`;
 }
 
-function ad(slot, extra) {
+function ad(key) {
+  const a = AD[key];
   return `<div class="ad-slot">
   <div class="ad-label">Advertisement</div>
-  <ins class="adsbygoogle" style="display:block" data-ad-client="${PUB}" data-ad-slot="${slot}"${extra || ' data-ad-format="auto" data-full-width-responsive="true"'}></ins>
+  <ins class="adsbygoogle" style="display:block" data-ad-client="${PUB}" data-ad-slot="${a.slot}"${a.attrs}></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 </div>`;
 }
 
-function foot(topicLinks) {
+// The result ad is cloned in by quiz.js only once a student finishes a test, so
+// the slot is never requested on a page view that never reaches a result.
+function resultAdTemplate() {
+  const a = AD.result;
+  return `<template id="result-ad-tpl">
+  <div class="ad-label">Advertisement</div>
+  <ins class="adsbygoogle" style="display:block" data-ad-client="${PUB}" data-ad-slot="${a.slot}"${a.attrs}></ins>
+</template>`;
+}
+
+function foot() {
+  const links = c => c.data.topics.slice(0, 5)
+    .map(t => `<li><a href="${topicUrl(t)}">${esc(t.topic)}</a></li>`).join('');
   return `</main>
 <footer class="site-footer">
   <div class="container">
     <div class="foot-grid">
       <div>
-        <a href="/" class="logo"><span class="mark">A</span> AlienWeb ADCA</a>
-        <p style="font-size:.86rem;max-width:34ch">Free ADCA online tests and computer course MCQs — no signup, instant results with answers.</p>
-        <p style="font-size:.8rem;color:var(--text-faint)">Alien Institute of Computer<br>Chauliabari, Bajali, Assam 781318, India</p>
+        <a href="/" class="logo"><span class="mark">A</span><span class="word">AlienWeb Tests</span></a>
+        <p style="font-size:.86rem;max-width:34ch">Free ADCA and PGDCA online tests — no signup, instant results with answers.</p>
+        <p style="font-size:.8rem;color:var(--text-faint)">${INSTITUTE}<br>Chauliabari, Bajali, Assam 781318, India<br>
+          <a href="https://wa.me/${WA}" target="_blank" rel="noopener">+91 93654 89154</a></p>
       </div>
       <div>
-        <h4>Mock tests</h4>
-        <ul>
-          <li><a href="/test/adca-online-test-100-questions.html">100 Questions</a></li>
-          <li><a href="/test/adca-online-test-50-questions.html">50 Questions</a></li>
-          <li><a href="/test/adca-online-test-30-questions.html">30 Questions</a></li>
-        </ul>
+        <h4>ADCA topics</h4>
+        <ul>${links(COURSES[0])}</ul>
       </div>
       <div>
-        <h4>Popular topics</h4>
-        <ul>${topicLinks}</ul>
+        <h4>PGDCA topics</h4>
+        <ul>${links(COURSES[1])}</ul>
       </div>
     </div>
     <div class="foot-bottom">
-      <span>© <span id="yr"></span> AlienWeb — Alien Institute of Computer</span>
-      <span><a href="https://alienweb.in/">alienweb.in</a> · <a href="https://computer.alienweb.in/">Courses</a></span>
+      <span>&copy; <span id="yr"></span> AlienWeb &mdash; ${INSTITUTE}</span>
+      <span><a href="/certificate.html">Certificate</a> &middot; <a href="https://alienweb.in/">alienweb.in</a> &middot; <a href="https://computer.alienweb.in/">Courses</a></span>
     </div>
   </div>
 </footer>
@@ -123,261 +207,545 @@ function foot(topicLinks) {
 
 /* ---------- static, crawlable Q&A block ---------- */
 
+/*
+ * On long lists a single ad is dropped in partway down — those pages run to
+ * thousands of words, so without it everything below the fold is unmonetised.
+ * Short topic lists get no mid-list ad at all.
+ */
 function qaBlock(questions) {
-  return `<div class="qa-list">` + questions.map(q => {
+  const midAt = questions.length >= 25 ? Math.floor(questions.length / 2) : -1;
+  const items = questions.map((q, n) => {
     const opts = q.o.map((o, i) =>
       `<li${i === q.a ? ' class="is-ans"' : ''}>${'ABCD'.charAt(i)}. ${esc(o)}</li>`).join('');
-    return `<div class="qa-item">
-  <p class="qa-q">${esc(q.q)}</p>
+    const block = `<div class="qa-item">
+  <p class="qa-q">${n + 1}. ${esc(q.q)}</p>
   <ul class="qa-opts">${opts}</ul>
   <p class="qa-ans">Answer: <b>${esc(q.o[q.a])}</b></p>
 </div>`;
-  }).join('\n') + `</div>`;
+    return n === midAt ? ad('midlist') + '\n' + block : block;
+  });
+  return `<div class="qa-list">` + items.join('\n') + `</div>`;
+}
+
+/* ---------- structured data ---------- */
+
+const ORG = {
+  '@type': 'EducationalOrganization',
+  name: INSTITUTE,
+  url: 'https://computer.alienweb.in/',
+  email: EMAIL,
+  telephone: '+' + WA,
+  address: {
+    '@type': 'PostalAddress', streetAddress: 'Chauliabari', addressLocality: 'Bajali',
+    addressRegion: 'Assam', postalCode: '781318', addressCountry: 'IN',
+  },
+};
+
+/*
+ * Google's Practice Problem rich result. Each question needs the full option
+ * set: the correct one as acceptedAnswer, the rest as suggestedAnswer.
+ */
+function quizSchema(o) {
+  return {
+    '@context': 'https://schema.org/',
+    '@type': 'Quiz',
+    name: o.title,
+    url: o.url,
+    educationalLevel: 'Diploma',
+    assesses: o.assesses,
+    about: { '@type': 'Thing', name: o.about },
+    educationalAlignment: {
+      '@type': 'AlignmentObject',
+      alignmentType: 'educationalSubject',
+      targetName: o.about,
+    },
+    numberOfQuestions: o.questions.length,
+    provider: ORG,
+    hasPart: o.questions.map(q => ({
+      '@context': 'https://schema.org/',
+      '@type': 'Question',
+      eduQuestionType: 'Multiple choice',
+      learningResourceType: 'Practice problem',
+      name: q.q,
+      text: q.q,
+      acceptedAnswer: { '@type': 'Answer', position: q.a, text: q.o[q.a] },
+      suggestedAnswer: q.o.map((t, i) => ({ '@type': 'Answer', position: i, text: t }))
+        .filter((_, i) => i !== q.a),
+    })),
+  };
+}
+
+function faqSchema(pairs) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: pairs.map(([q, a]) => ({
+      '@type': 'Question', name: q,
+      acceptedAnswer: { '@type': 'Answer', text: a },
+    })),
+  };
+}
+
+function crumbs(items) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: items.map((it, i) => ({
+      '@type': 'ListItem', position: i + 1, name: it[0], item: SITE + it[1],
+    })),
+  };
+}
+
+function faqHtml(pairs, open) {
+  return `<div class="faq">` + pairs.map(([q, a], i) =>
+    `<details${i === 0 && open ? ' open' : ''}><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`
+  ).join('\n') + `</div>`;
+}
+
+/* ---------- the certificate offer, shown on every test page ---------- */
+
+function certPanel(course) {
+  return `<div class="cert-panel">
+  <span class="cert-badge">${CERT_DISCOUNT}% off</span>
+  <h2>Score ${CERT_MIN}% or more? Get a certificate at ${CERT_DISCOUNT}% off</h2>
+  <p>Finish any ${course.name} test on this site with a score of ${CERT_MIN}% or above and you can claim a
+    course certificate from <b>${INSTITUTE}</b> at a ${CERT_DISCOUNT}% discount. Your score appears on the
+    result screen with a WhatsApp button that carries it across for you.</p>
+  <a class="btn btn-wa" href="https://wa.me/${WA}?text=${encodeURIComponent(
+    `Hello ${INSTITUTE}, I want to know about the ${course.name} certificate at ${CERT_DISCOUNT}% discount.`)}" target="_blank" rel="noopener">Ask about the certificate</a>
+</div>`;
 }
 
 /* ---------- page builders ---------- */
 
-function writePage(rel, html) {
-  const p = path.join(OUT, rel);
-  fs.mkdirSync(path.dirname(p), { recursive: true });
-  fs.writeFileSync(p, html, 'utf8');
-}
-
-const topicSlug = t => slugify(t.topic);
-const topTopics = DATA.topics.slice(0, 6);
-const topicLinks = topTopics.map(t =>
-  `<li><a href="/topic/${topicSlug(t)}-mcq-test.html">${esc(t.topic)}</a></li>`).join('');
-
 const urls = [];
+const push = (loc, pri) => urls.push({ loc, pri });
 
-/* --- mock tests --- */
-const MOCKS = [
-  { n: 100, slug: 'adca-online-test-100-questions',
-    title: 'ADCA Online Test — 100 Questions with Answers (Free Mock Test)',
-    desc: 'Free ADCA online test with 100 questions and answers. Covers computer fundamentals, MS Office, Tally, DBMS and Linux. Instant score, full answer review, no signup.' },
-  { n: 50, slug: 'adca-online-test-50-questions',
-    title: 'ADCA Online Test — 50 Questions with Answers (Free Practice)',
-    desc: 'Free 50-question ADCA online practice test with answers. Mixed computer course MCQs with instant results and a full answer review.' },
-  { n: 30, slug: 'adca-online-test-30-questions',
-    title: 'ADCA Online Test — 30 Questions with Answers (Quick Test)',
-    desc: 'Quick 30-question ADCA online test with answers. Practise computer fundamentals, MS Word, Excel and Tally MCQs with instant scoring.' },
-];
+function mockTests(course) {
+  const pages = MOCK_SIZES.map(m => Object.assign({}, m, { slug: course.testSlug(m.n) }));
 
-for (const m of MOCKS) {
-  // Spread the sample across topics so a mock test is not dominated by one
-  // subject, then keep a stable slice so the static list matches the page.
-  const perTopic = Math.ceil(m.n / DATA.topics.length);
-  let picked = [];
-  DATA.topics.forEach(t => { picked = picked.concat(t.questions.slice(0, perTopic).map(q => Object.assign({ topic: t.topic }, q))); });
-  picked = picked.slice(0, m.n);
+  for (const m of pages) {
+    // Spread the sample across topics so a mock test is not dominated by one
+    // subject, then keep a stable slice so the static list matches the page.
+    const perTopic = Math.ceil(m.n / course.data.topics.length);
+    let picked = [];
+    course.data.topics.forEach(t => { picked = picked.concat(t.questions.slice(0, perTopic)); });
+    picked = picked.slice(0, m.n);
 
-  const url = `${SITE}/test/${m.slug}.html`;
-  urls.push({ loc: url, pri: m.n === 100 ? '1.0' : '0.9' });
+    const url = `${SITE}/test/${m.slug}.html`;
+    push(url, m.pri);
 
-  const schema = `<script type="application/ld+json">
-${JSON.stringify({
-  '@context': 'https://schema.org', '@type': 'Quiz',
-  name: m.title, url, educationalLevel: 'Diploma',
-  about: { '@type': 'Thing', name: 'ADCA (Advanced Diploma in Computer Application)' },
-  numberOfQuestions: m.n,
-  provider: { '@type': 'EducationalOrganization', name: 'Alien Institute of Computer', url: 'https://computer.alienweb.in/' }
-}, null, 1)}
-</script>
-<script type="application/ld+json">
-${JSON.stringify({
-  '@context': 'https://schema.org', '@type': 'BreadcrumbList',
-  itemListElement: [
-    { '@type': 'ListItem', position: 1, name: 'ADCA Tests', item: SITE + '/' },
-    { '@type': 'ListItem', position: 2, name: m.n + ' Questions', item: url }
-  ]
-}, null, 1)}
-</script>`;
+    const title = `${course.name} Online Test — ${m.n} Questions with Answers (Free Mock Test)`;
+    const desc = `Free ${course.name} online test with ${m.n} questions and answers. Covers ${course.subjects}. Instant score, full answer review, no signup.`;
+    const certTest = `${course.name} Online Test — ${m.n} Questions`;
 
-  writePage(`test/${m.slug}.html`, head({ title: m.title, desc: m.desc, url, schema }) + `
+    const faqs = [
+      [`Is this ${course.name} online test free?`,
+       `Yes. Every test on this site is free, needs no signup, and can be retaken as often as you like.`],
+      [`How many questions does this ${course.name} test have?`,
+       `This test has ${m.n} questions drawn from across the ${course.name} syllabus. There are also ${pages.filter(x => x.n !== m.n).map(x => x.n).join(' and ')} question versions.`],
+      [`Do I get the correct answers?`,
+       `Yes. After finishing you get a full review showing every question, the correct answer, and what you chose. All ${m.n} questions are also listed with answers below the test.`],
+      [`Can I get a certificate for this test?`,
+       `Students who score ${CERT_MIN}% or more can claim a certificate from ${INSTITUTE} at ${CERT_DISCOUNT}% off. A WhatsApp button appears on your result screen once you qualify.`],
+      [`Are these the actual exam questions?`,
+       `No — these are practice questions written to match the ${course.name} syllabus and question style. They are for revision, not a leaked paper.`],
+    ];
+
+    const schema = [
+      ld(quizSchema({ title, url, about: `${course.name} (${course.full})`,
+        assesses: course.subjects, questions: picked })),
+      ld(crumbs([['All tests', '/'], [course.name, `/${course.id}/`], [`${m.n} Questions`, `/test/${m.slug}.html`]])),
+      ld(faqSchema(faqs)),
+    ].join('\n');
+
+    writePage(`test/${m.slug}.html`, head({ title, desc, url, schema }) + `
   <div class="container narrow">
-    <p class="breadcrumbs"><a href="/">ADCA Tests</a> / ${m.n} Questions</p>
+    <p class="breadcrumbs"><a href="/">All tests</a> / <a href="/${course.id}/">${course.name}</a> / ${m.n} Questions</p>
     <div class="hero" style="text-align:left;padding-bottom:8px">
-      <span class="eyebrow">Free mock test</span>
-      <h1 style="max-width:none;margin:0 0 14px">ADCA Online Test — ${m.n} Questions with Answers</h1>
-      <p class="lede" style="margin:0">Practise ${m.n} real ADCA exam-style MCQs covering computer fundamentals, MS Office, Tally, DBMS and more. You get an instant score and a full answer review at the end — free, and no signup.</p>
+      <span class="eyebrow">${m.kind}</span>
+      <h1 style="max-width:none;margin:0 0 14px">${course.name} Online Test — ${m.n} Questions with Answers</h1>
+      <p class="lede" style="margin:0">Practise ${m.n} real ${course.name} exam-style MCQs covering ${course.subjects}. You get an instant score and a full answer review at the end — free, and no signup.</p>
     </div>
-    ${ad(AD_TOP)}
+    ${ad('top')}
     <div class="quiz-shell" id="quiz"></div>
+    ${resultAdTemplate()}
     <script type="application/json" id="quiz-data">${JSON.stringify({
-      label: 'ADCA mock test', title: `${m.n}-question ADCA test`,
-      limit: m.n, secondsPerQuestion: 45, questions: picked.map(q => ({ q: q.q, o: q.o, a: q.a }))
+      label: `${course.name} mock test`, title: `${m.n}-question ${course.name} test`,
+      certTest, limit: m.n, secondsPerQuestion: 45,
+      questions: picked.map(q => ({ q: q.q, o: q.o, a: q.a })),
     })}</script>
 
+    ${certPanel(course)}
+
     <div class="prose">
-      <h2>About this ADCA test</h2>
-      <p>ADCA (Advanced Diploma in Computer Application) covers computer fundamentals, the MS Office suite, accounting with Tally, basic database concepts and internet skills. This ${m.n}-question test pulls from all of those areas, in the multiple-choice format used in the actual paper.</p>
+      <h2>About this ${course.name} test</h2>
+      <p>${esc(course.blurb)} This ${m.n}-question test pulls from all of those areas, in the multiple-choice format used in the actual paper.</p>
       <p>Each attempt reshuffles the questions, so you can retake it as many times as you like. Nothing is stored and nothing is sent anywhere — the whole test runs in your browser.</p>
       <h2>How to use it</h2>
       <ol>
         <li>Press <strong>Start test</strong> — the timer allows about 45 seconds per question.</li>
         <li>Pick an answer, then move on. You can go back and change answers before finishing.</li>
-        <li>At the end you get your score plus every question with the correct answer marked.</li>
+        <li>At the end you get your score plus every question with the correct answer.</li>
+        <li>Score ${CERT_MIN}% or more and a WhatsApp button appears to claim your ${CERT_DISCOUNT}% certificate discount.</li>
       </ol>
     </div>
-    ${ad(AD_ARTICLE)}
+    ${ad('article')}
 
     <h2 id="answers">All ${m.n} questions with answers</h2>
     <p>The full question set below, with the correct answer marked — useful for revision without taking the timed test.</p>
     ${qaBlock(picked)}
-    ${ad(AD_BOTTOM, ' data-ad-format="autorelaxed"')}
 
     <div class="section">
-      <h2>Other ADCA tests</h2>
+      <h2>Frequently asked questions</h2>
+      ${faqHtml(faqs, true)}
+    </div>
+    ${ad('infeed')}
+
+    <div class="section">
+      <h2>More ${course.name} tests</h2>
       <div class="card-grid">
-        ${MOCKS.filter(x => x.slug !== m.slug).map(x =>
-          `<a class="test-card" href="/test/${x.slug}.html"><span class="badge">Mock test</span><h3>${x.n} Questions</h3><p>ADCA practice test with answers and instant scoring.</p><span class="meta">${x.n} MCQs</span></a>`).join('\n        ')}
-        <a class="test-card" href="/#topics"><span class="badge">By subject</span><h3>Topic-wise tests</h3><p>Practise one subject at a time — Tally, MS Word, Excel, DBMS, Linux and more.</p><span class="meta">${DATA.topics.length} topics</span></a>
+        ${pages.filter(x => x.slug !== m.slug).map(x =>
+          `<a class="test-card" href="/test/${x.slug}.html"><span class="badge">${x.kind}</span><h3>${x.n} Questions</h3><p>${course.name} practice test with answers and instant scoring.</p><span class="meta">${x.n} MCQs</span></a>`).join('\n        ')}
+        <a class="test-card" href="/${course.id}/"><span class="badge">By subject</span><h3>${course.name} topic tests</h3><p>Practise one subject at a time.</p><span class="meta">${course.data.topics.length} topics</span></a>
       </div>
     </div>
+    ${ad('bottom')}
   </div>
-` + foot(topicLinks));
+` + foot());
+  }
+  return pages;
 }
 
-/* --- topic tests --- */
-for (const t of DATA.topics) {
-  const slug = topicSlug(t);
-  const url = `${SITE}/topic/${slug}-mcq-test.html`;
-  urls.push({ loc: url, pri: '0.8' });
-  const n = t.questions.length;
-  const title = `${t.topic} MCQ Test — ${n} Questions with Answers | ADCA`;
-  const desc = `Free ${t.topic} MCQ online test with ${n} questions and answers. Practise ADCA and computer course questions with instant scoring and full answer review.`;
+function topicTests(course) {
+  for (const t of course.data.topics) {
+    const slug = topicSlug(t);
+    const url = `${SITE}${topicUrl(t)}`;
+    push(url, '0.8');
+    const n = t.questions.length;
+    const limit = Math.min(n, 25);
+    const title = `${t.topic} MCQ Test — ${n} Questions with Answers | ${course.name}`;
+    const desc = `Free ${t.topic} MCQ online test with ${n} questions and answers from the ${course.name} syllabus. Instant scoring and full answer review, no signup.`;
 
-  const schema = `<script type="application/ld+json">
-${JSON.stringify({
-  '@context': 'https://schema.org', '@type': 'Quiz', name: title, url,
-  about: { '@type': 'Thing', name: t.topic }, numberOfQuestions: n,
-  provider: { '@type': 'EducationalOrganization', name: 'Alien Institute of Computer', url: 'https://computer.alienweb.in/' }
-}, null, 1)}
-</script>`;
+    const faqs = [
+      [`How many ${t.topic} questions are in this test?`,
+       `This page has ${n} ${t.topic} MCQs with answers. Each attempt picks ${limit} of them at random.`],
+      [`Is the ${t.topic} test free?`,
+       `Yes — it is free, needs no signup, and you can retake it as many times as you like.`],
+      [`Can I get a certificate for this test?`,
+       `Score ${CERT_MIN}% or more and you can claim a certificate from ${INSTITUTE} at ${CERT_DISCOUNT}% off. The WhatsApp button appears on your result screen.`],
+    ];
 
-  writePage(`topic/${slug}-mcq-test.html`, head({ title, desc, url, schema }) + `
+    const schema = [
+      ld(quizSchema({ title, url, about: t.topic, assesses: t.topic, questions: t.questions })),
+      ld(crumbs([['All tests', '/'], [course.name, `/${course.id}/`], [t.topic, topicUrl(t)]])),
+      ld(faqSchema(faqs)),
+    ].join('\n');
+
+    const others = course.data.topics.filter(x => x.topic !== t.topic).slice(0, 5);
+
+    writePage(`topic/${slug}-mcq-test.html`, head({ title, desc, url, schema }) + `
   <div class="container narrow">
-    <p class="breadcrumbs"><a href="/">ADCA Tests</a> / <a href="/#topics">Topics</a> / ${esc(t.topic)}</p>
+    <p class="breadcrumbs"><a href="/">All tests</a> / <a href="/${course.id}/">${course.name}</a> / ${esc(t.topic)}</p>
     <div class="hero" style="text-align:left;padding-bottom:8px">
-      <span class="eyebrow">Topic test</span>
+      <span class="eyebrow">${course.name} topic test</span>
       <h1 style="max-width:none;margin:0 0 14px">${esc(t.topic)} MCQ Test</h1>
-      <p class="lede" style="margin:0">${n} ${esc(t.topic)} multiple-choice questions with answers, taken from the ADCA computer course syllabus. Instant score, full answer review, free and no signup.</p>
+      <p class="lede" style="margin:0">${n} ${esc(t.topic)} multiple-choice questions with answers, from the ${course.name} syllabus. Instant score, full answer review, free and no signup.</p>
     </div>
-    ${ad(AD_TOP)}
+    ${ad('top')}
     <div class="quiz-shell" id="quiz"></div>
+    ${resultAdTemplate()}
     <script type="application/json" id="quiz-data">${JSON.stringify({
-      label: t.topic, title: `${esc(t.topic)} test`,
-      limit: Math.min(n, 25), secondsPerQuestion: 45,
-      questions: t.questions.map(q => ({ q: q.q, o: q.o, a: q.a }))
+      label: `${course.name} · ${t.topic}`, title: `${t.topic} test`,
+      certTest: `${t.topic} MCQ Test (${course.name})`,
+      limit, secondsPerQuestion: 45,
+      questions: t.questions.map(q => ({ q: q.q, o: q.o, a: q.a })),
     })}</script>
-    <p style="text-align:center;font-size:.88rem;color:var(--text-faint)">Each attempt picks ${Math.min(n, 25)} questions at random from the ${n} in this topic.</p>
-    ${ad(AD_ARTICLE)}
+    <p style="text-align:center;font-size:.88rem;color:var(--text-faint)">Each attempt picks ${limit} questions at random from the ${n} in this topic.</p>
+
+    ${certPanel(course)}
+    ${ad('article')}
 
     <h2 id="answers">All ${n} ${esc(t.topic)} questions with answers</h2>
     ${qaBlock(t.questions)}
-    ${ad(AD_BOTTOM, ' data-ad-format="autorelaxed"')}
 
     <div class="section">
-      <h2>More topic tests</h2>
+      <h2>Frequently asked questions</h2>
+      ${faqHtml(faqs, true)}
+    </div>
+    ${ad('infeed')}
+
+    <div class="section">
+      <h2>More ${course.name} topic tests</h2>
       <div class="card-grid">
-        ${DATA.topics.filter(x => x.topic !== t.topic).slice(0, 5).map(x =>
-          `<a class="test-card" href="/topic/${topicSlug(x)}-mcq-test.html"><span class="badge">${esc(x.category)}</span><h3>${esc(x.topic)}</h3><p>${x.questions.length} MCQs with answers.</p><span class="meta">${x.questions.length} questions</span></a>`).join('\n        ')}
+        ${others.map(x =>
+          `<a class="test-card" href="${topicUrl(x)}"><span class="badge">${esc(x.category)}</span><h3>${esc(x.topic)}</h3><p>${x.questions.length} MCQs with answers.</p><span class="meta">${x.questions.length} questions</span></a>`).join('\n        ')}
+        <a class="test-card" href="/test/${course.testSlug(100)}.html"><span class="badge">Mock test</span><h3>${course.name} full test</h3><p>100 mixed ${course.name} questions with instant scoring.</p><span class="meta">100 MCQs</span></a>
       </div>
     </div>
+    ${ad('bottom')}
   </div>
-` + foot(topicLinks));
+` + foot());
+  }
 }
 
-/* --- home --- */
-{
-  const url = SITE + '/';
-  urls.push({ loc: url, pri: '1.0' });
-  const title = 'ADCA Online Test — Free Mock Tests & MCQs with Answers';
-  const desc = `Free ADCA online test series: ${all.length}+ computer course MCQs with answers. 100, 50 and 30 question mock tests plus topic tests on Tally, MS Word, Excel, DBMS and Linux.`;
+function courseHub(course, mocks) {
+  const url = `${SITE}/${course.id}/`;
+  push(url, '0.9');
+  const total = course.data.topics.reduce((a, t) => a + t.questions.length, 0);
+  const title = `${course.name} Online Test — Free Mock Tests & MCQs with Answers`;
+  const desc = `Free ${course.name} online test series: ${total} MCQs with answers. 100, 50 and 30 question mock tests plus ${course.data.topics.length} topic tests on ${course.subjects}.`;
 
-  const schema = `<script type="application/ld+json">
-${JSON.stringify({
-  '@context': 'https://schema.org', '@type': 'WebSite',
-  name: 'AlienWeb ADCA Tests', url, description: desc,
-  publisher: { '@type': 'EducationalOrganization', name: 'Alien Institute of Computer',
-    url: 'https://computer.alienweb.in/',
-    address: { '@type': 'PostalAddress', streetAddress: 'Chauliabari', addressLocality: 'Bajali',
-      addressRegion: 'Assam', postalCode: '781318', addressCountry: 'IN' } }
-}, null, 1)}
-</script>`;
+  const faqs = [
+    [`What is the ${course.name} course?`, course.intro],
+    [`How many ${course.name} questions are on this site?`,
+     `There are ${total} ${course.name} MCQs with answers across ${course.data.topics.length} topics, plus 100, 50 and 30 question mock tests.`],
+    [`Is there a ${course.name} certificate?`,
+     `Score ${CERT_MIN}% or more on any test and you can claim a certificate from ${INSTITUTE} at ${CERT_DISCOUNT}% off.`],
+  ];
 
-  writePage('index.html', head({ title, desc, url, schema }) + `
+  const schema = [
+    ld({
+      '@context': 'https://schema.org', '@type': 'Course',
+      name: `${course.name} — ${course.full}`, description: desc, url,
+      provider: ORG,
+      educationalLevel: 'Diploma',
+      hasCourseInstance: {
+        '@type': 'CourseInstance', courseMode: 'online',
+        courseWorkload: 'PT1H',
+        instructor: { '@type': 'Organization', name: INSTITUTE },
+      },
+    }),
+    ld(crumbs([['All tests', '/'], [course.name, `/${course.id}/`]])),
+    ld(faqSchema(faqs)),
+  ].join('\n');
+
+  writePage(`${course.id}/index.html`, head({ title, desc, url, schema }) + `
   <div class="container">
+    <p class="breadcrumbs"><a href="/">All tests</a> / ${course.name}</p>
     <div class="hero">
       <span class="eyebrow">Free · no signup · instant answers</span>
-      <h1>ADCA Online Test with Answers</h1>
-      <p class="lede">Practise ${all.length} real ADCA computer course MCQs — full mock tests and topic-wise practice. Every test scores instantly and shows you the correct answer for every question.</p>
+      <h1>${course.name} Online Test with Answers</h1>
+      <p class="lede">Practise ${total} real ${course.name} MCQs — full mock tests and topic-wise practice. Every test scores instantly and shows the correct answer for every question.</p>
       <div class="hero-actions">
-        <a class="btn btn-primary btn-lg" href="/test/adca-online-test-100-questions.html">Start 100-question test</a>
+        <a class="btn btn-primary btn-lg" href="/test/${course.testSlug(100)}.html">Start 100-question test</a>
         <a class="btn btn-secondary btn-lg" href="#topics">Practise by topic</a>
       </div>
       <div class="stat-row">
-        <div class="stat"><b>${all.length}</b><span>Questions</span></div>
-        <div class="stat"><b>${DATA.topics.length}</b><span>Topics</span></div>
-        <div class="stat"><b>Free</b><span>Always</span></div>
+        <div class="stat"><b>${total}</b><span>Questions</span></div>
+        <div class="stat"><b>${course.data.topics.length}</b><span>Topics</span></div>
+        <div class="stat"><b>${CERT_DISCOUNT}%</b><span>Cert. discount</span></div>
       </div>
     </div>
-    ${ad(AD_TOP)}
+    ${ad('top')}
 
     <div class="section">
       <div class="section-head">
-        <h2>Full mock tests</h2>
-        <p>Mixed questions from across the ADCA syllabus, timed like the real paper.</p>
+        <h2>${course.name} mock tests</h2>
+        <p>Mixed questions from across the ${course.name} syllabus, timed like the real paper.</p>
       </div>
       <div class="card-grid">
-        ${MOCKS.map(m =>
-          `<a class="test-card" href="/test/${m.slug}.html"><span class="badge">Mock test</span><h3>ADCA Test — ${m.n} Questions</h3><p>${m.n} mixed MCQs with instant scoring and a full answer review.</p><span class="meta">≈ ${Math.round(m.n * 45 / 60)} min</span></a>`).join('\n        ')}
+        ${mocks.map(m =>
+          `<a class="test-card" href="/test/${m.slug}.html"><span class="badge">${m.kind}</span><h3>${course.name} Test — ${m.n} Questions</h3><p>${m.n} mixed MCQs with instant scoring and a full answer review.</p><span class="meta">&asymp; ${Math.round(m.n * 45 / 60)} min</span></a>`).join('\n        ')}
       </div>
     </div>
 
     <div class="section" id="topics">
       <div class="section-head">
-        <h2>Topic-wise tests</h2>
+        <h2>${course.name} topic tests</h2>
         <p>Weak on one subject? Drill it on its own.</p>
       </div>
       <div class="card-grid">
-        ${DATA.topics.map(t =>
-          `<a class="test-card" href="/topic/${topicSlug(t)}-mcq-test.html"><span class="badge">${esc(t.category)}</span><h3>${esc(t.topic)}</h3><p>${t.questions.length} ${esc(t.topic)} MCQs with answers.</p><span class="meta">${t.questions.length} questions</span></a>`).join('\n        ')}
+        ${course.data.topics.map(t =>
+          `<a class="test-card" href="${topicUrl(t)}"><span class="badge">${esc(t.category)}</span><h3>${esc(t.topic)}</h3><p>${t.questions.length} ${esc(t.topic)} MCQs with answers.</p><span class="meta">${t.questions.length} questions</span></a>`).join('\n        ')}
       </div>
     </div>
-    ${ad(AD_ARTICLE)}
+    ${ad('article')}
+
+    ${certPanel(course)}
 
     <div class="container narrow prose" style="padding:0">
-      <h2>What is the ADCA course?</h2>
-      <p>ADCA — Advanced Diploma in Computer Application — is a one-year computer course widely taught across India. It covers computer fundamentals, the MS Office suite (Word, Excel, PowerPoint), accounting with Tally, basic database and internet concepts, and in most syllabuses some hardware and troubleshooting.</p>
-      <p>Assessment is usually multiple-choice, which is why practising MCQs is the most efficient way to prepare. These tests are built from the question bank used at Alien Institute of Computer in Bajali, Assam.</p>
+      <h2>What is the ${course.name} course?</h2>
+      <p>${esc(course.intro)}</p>
+      <p>Assessment is usually multiple-choice, which is why practising MCQs is the most efficient way to prepare. These tests are built from the question bank used at ${INSTITUTE} in Bajali, Assam.</p>
 
       <h2>Frequently asked questions</h2>
-      <div class="faq">
-        <details open><summary>Is this ADCA online test free?</summary><p>Yes. Every test on this site is free, needs no signup, and can be retaken as often as you like.</p></details>
-        <details><summary>How many questions are in the ADCA test?</summary><p>The full mock test has 100 questions. There are also 50 and 30 question versions, plus topic-wise tests ranging from ${Math.min(...DATA.topics.map(t => t.questions.length))} to ${Math.max(...DATA.topics.map(t => t.questions.length))} questions.</p></details>
-        <details><summary>Do I get the correct answers?</summary><p>Yes. After finishing you get a full review showing every question, the correct answer, and what you chose. Each page also lists all its questions with answers below the test.</p></details>
-        <details><summary>Are these the actual exam questions?</summary><p>No — these are practice questions written to match the ADCA syllabus and question style. They are for revision, not a leaked paper.</p></details>
+      ${faqHtml(faqs, true)}
+    </div>
+    ${ad('bottom')}
+  </div>
+` + foot());
+}
+
+/* ---------- build ---------- */
+
+const built = COURSES.map(c => ({ course: c, mocks: mockTests(c) }));
+built.forEach(b => topicTests(b.course));
+built.forEach(b => courseHub(b.course, b.mocks));
+
+/* --- home --- */
+{
+  const url = SITE + '/';
+  push(url, '1.0');
+  const totals = COURSES.map(c => c.data.topics.reduce((a, t) => a + t.questions.length, 0));
+  const grand = totals.reduce((a, b) => a + b, 0);
+  const title = 'ADCA & PGDCA Online Test — Free MCQs with Answers';
+  const desc = `Free ADCA and PGDCA online test series: ${grand} computer course MCQs with answers. Mock tests plus topic tests on Tally, MS Office, C programming, SQL, networking and more.`;
+
+  const faqs = [
+    ['Are these tests free?', 'Yes. Every test is free, needs no signup, and can be retaken as often as you like.'],
+    ['What is the difference between ADCA and PGDCA?',
+     'ADCA is a one-year diploma covering computer fundamentals, MS Office and Tally. PGDCA is a postgraduate diploma taken after a degree and goes further into programming, data structures, databases and networking.'],
+    ['Do I get the correct answers?',
+     'Yes. After finishing you get a full review showing every question, the correct answer, and what you chose. Every page also lists all its questions with answers.'],
+    ['Can I get a certificate?',
+     `Score ${CERT_MIN}% or more on any test and you can claim a certificate from ${INSTITUTE} at ${CERT_DISCOUNT}% off, straight from your result screen on WhatsApp.`],
+  ];
+
+  const schema = [
+    ld({
+      '@context': 'https://schema.org', '@type': 'WebSite',
+      name: 'AlienWeb Computer Tests', url, description: desc, publisher: ORG,
+    }),
+    ld(faqSchema(faqs)),
+  ].join('\n');
+
+  writePage('index.html', head({ title, desc, url, schema }) + `
+  <div class="container">
+    <div class="hero">
+      <span class="eyebrow">Free · no signup · instant answers</span>
+      <h1>ADCA &amp; PGDCA Online Tests with Answers</h1>
+      <p class="lede">${grand} real computer course MCQs — full mock tests and topic-wise practice for both diplomas. Every test scores instantly and shows the correct answer for every question.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary btn-lg" href="/adca/">ADCA tests</a>
+        <a class="btn btn-secondary btn-lg" href="/pgdca/">PGDCA tests</a>
+      </div>
+      <div class="stat-row">
+        <div class="stat"><b>${grand}</b><span>Questions</span></div>
+        <div class="stat"><b>${COURSES.reduce((a, c) => a + c.data.topics.length, 0)}</b><span>Topics</span></div>
+        <div class="stat"><b>${CERT_DISCOUNT}%</b><span>Cert. discount</span></div>
       </div>
     </div>
-    ${ad(AD_BOTTOM, ' data-ad-format="autorelaxed"')}
+    ${ad('top')}
+${COURSES.map((c, i) => `
+    <div class="section">
+      <div class="section-head">
+        <h2>${c.name} — ${c.full}</h2>
+        <p>${esc(c.blurb)} ${totals[i]} questions across ${c.data.topics.length} topics.</p>
+      </div>
+      <div class="card-grid">
+        ${MOCK_SIZES.map(m =>
+          `<a class="test-card" href="/test/${c.testSlug(m.n)}.html"><span class="badge">${m.kind}</span><h3>${c.name} Test — ${m.n} Questions</h3><p>${m.n} mixed MCQs with instant scoring and a full answer review.</p><span class="meta">&asymp; ${Math.round(m.n * 45 / 60)} min</span></a>`).join('\n        ')}
+        <a class="test-card" href="/${c.id}/"><span class="badge">All ${c.name}</span><h3>${c.name} topic tests</h3><p>Practise one subject at a time — ${c.data.topics.slice(0, 3).map(t => esc(t.topic)).join(', ')} and more.</p><span class="meta">${c.data.topics.length} topics</span></a>
+      </div>
+    </div>`).join('\n')}
+    ${ad('article')}
+
+    <div class="section">
+      <div class="section-head">
+        <h2>All topic tests</h2>
+        <p>Every subject from both syllabuses, with answers.</p>
+      </div>
+      <div class="card-grid">
+        ${COURSES.flatMap(c => c.data.topics.map(t =>
+          `<a class="test-card" href="${topicUrl(t)}"><span class="badge">${c.name}</span><h3>${esc(t.topic)}</h3><p>${t.questions.length} MCQs with answers.</p><span class="meta">${t.questions.length} questions</span></a>`)).join('\n        ')}
+      </div>
+    </div>
+    ${ad('infeed')}
+
+    <div class="container narrow prose" style="padding:0">
+      <h2>Frequently asked questions</h2>
+      ${faqHtml(faqs, true)}
+    </div>
+    ${ad('bottom')}
   </div>
-` + foot(topicLinks));
+` + foot());
+}
+
+/* --- certificate page --- */
+{
+  const url = SITE + '/certificate.html';
+  push(url, '0.7');
+  const title = `Computer Course Certificate at ${CERT_DISCOUNT}% Off — ${INSTITUTE}`;
+  const desc = `Score ${CERT_MIN}% or more on any free ADCA or PGDCA test on this site and claim a course certificate from ${INSTITUTE}, Bajali, Assam at ${CERT_DISCOUNT}% off.`;
+
+  const faqs = [
+    ['How do I qualify for the discount?',
+     `Take any ADCA or PGDCA test on this site and score ${CERT_MIN}% or more. A WhatsApp button appears on your result screen with your score already filled in.`],
+    ['Which tests count?',
+     'Any test on this site — the 100, 50 and 30 question mock tests, and every topic test for both courses.'],
+    ['Can I retake a test to reach the pass mark?',
+     'Yes. Tests can be retaken as many times as you like, and the questions are reshuffled each time.'],
+    ['How do I receive the certificate?',
+     `Message us on WhatsApp with your result and ${INSTITUTE} will confirm the details and the discounted fee.`],
+  ];
+
+  const schema = [
+    ld(crumbs([['All tests', '/'], ['Certificate', '/certificate.html']])),
+    ld(faqSchema(faqs)),
+  ].join('\n');
+
+  writePage('certificate.html', head({ title, desc, url, schema }) + `
+  <div class="container narrow">
+    <p class="breadcrumbs"><a href="/">All tests</a> / Certificate</p>
+    <div class="hero" style="text-align:left">
+      <span class="eyebrow">${CERT_DISCOUNT}% student discount</span>
+      <h1 style="max-width:none">Get your computer course certificate at ${CERT_DISCOUNT}% off</h1>
+      <p class="lede" style="margin-left:0">Score ${CERT_MIN}% or more on any free test on this site and ${INSTITUTE} will issue your ADCA or PGDCA course certificate at a ${CERT_DISCOUNT}% discount.</p>
+    </div>
+    ${ad('top')}
+
+    <div class="prose">
+      <h2>How it works</h2>
+      <ol>
+        <li><strong>Pick a test.</strong> Any <a href="/adca/">ADCA</a> or <a href="/pgdca/">PGDCA</a> test counts — mock tests and topic tests alike.</li>
+        <li><strong>Score ${CERT_MIN}% or more.</strong> You can retake a test as often as you like; questions reshuffle each attempt.</li>
+        <li><strong>Press the WhatsApp button.</strong> It appears on your result screen with your score already written in.</li>
+        <li><strong>We confirm the details.</strong> ${INSTITUTE} replies with the certificate details and the discounted fee.</li>
+      </ol>
+
+      <h2>Where we are</h2>
+      <p>${INSTITUTE}<br>Chauliabari, Bajali, Assam 781318, India<br>
+        WhatsApp: <a href="https://wa.me/${WA}" target="_blank" rel="noopener">+91 93654 89154</a><br>
+        Email: <a href="mailto:${EMAIL}">${EMAIL}</a></p>
+    </div>
+
+    <div class="cert-panel">
+      <span class="cert-badge">${CERT_DISCOUNT}% off</span>
+      <h2>Ready to start?</h2>
+      <p>Take the 100-question test, or message us first if you have a question about the certificate.</p>
+      <div class="cert-actions">
+        <a class="btn btn-primary" href="/test/${COURSES[0].testSlug(100)}.html">Start ADCA test</a>
+        <a class="btn btn-secondary" href="/test/${COURSES[1].testSlug(100)}.html">Start PGDCA test</a>
+        <a class="btn btn-wa" href="https://wa.me/${WA}?text=${encodeURIComponent(
+          `Hello ${INSTITUTE}, I want to know about the certificate at ${CERT_DISCOUNT}% discount.`)}" target="_blank" rel="noopener">Ask on WhatsApp</a>
+      </div>
+    </div>
+    ${ad('article')}
+
+    <div class="section">
+      <h2>Frequently asked questions</h2>
+      ${faqHtml(faqs, true)}
+    </div>
+    ${ad('bottom')}
+  </div>
+` + foot());
 }
 
 /* --- 404 --- */
 writePage('404.html', head({
-  title: 'Page not found — AlienWeb ADCA', desc: 'That page does not exist.', url: SITE + '/404.html'
-}).replace('<meta name="robots" content="index, follow">', '<meta name="robots" content="noindex, follow">') + `
+  title: 'Page not found — AlienWeb Tests', desc: 'That page does not exist.',
+  url: SITE + '/404.html', robots: 'noindex, follow',
+}) + `
   <div class="container narrow" style="text-align:center;padding:70px 20px">
     <div style="font-family:var(--font-serif);font-size:4.5rem;font-weight:700;color:var(--accent);line-height:1">404</div>
     <h1>We couldn't find that test.</h1>
     <p>It may have moved or never existed.</p>
-    <a class="btn btn-primary" href="/">Back to all ADCA tests</a>
+    <a class="btn btn-primary" href="/">Back to all tests</a>
   </div>
-` + foot(topicLinks));
+` + foot());
 
-/* --- sitemap, robots, CNAME --- */
+/* --- sitemap, robots, and the rest --- */
 fs.writeFileSync(path.join(OUT, 'sitemap.xml'),
 `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
@@ -391,6 +759,6 @@ fs.writeFileSync(path.join(OUT, 'ads.txt'), 'google.com, pub-3056427584192481, D
 fs.writeFileSync(path.join(OUT, 'assets', 'favicon.svg'),
 `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#1F8181"/><text x="32" y="43" font-family="Georgia,serif" font-size="30" font-weight="700" fill="#fff" text-anchor="middle">A</text></svg>\n`);
 
-console.log('pages:', urls.length + 1, '(incl. 404)');
-console.log('questions published:', all.length);
-console.log('topics:', DATA.topics.length);
+console.log('pages in sitemap:', urls.length, '(+404)');
+COURSES.forEach(c => console.log(' ', c.name.padEnd(6),
+  c.data.topics.reduce((a, t) => a + t.questions.length, 0), 'questions in', c.data.topics.length, 'topics'));
