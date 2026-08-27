@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://adca.alienweb.in/sitemap.xml
