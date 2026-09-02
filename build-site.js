@@ -64,11 +64,21 @@ const COURSES = [
   },
 ];
 
+/*
+ * Test lengths. The 20-question size exists because Search Console shows
+ * "adca online test 20 questions" drawing ~233 impressions a quarter with no
+ * page on the site to answer it.
+ */
 const MOCK_SIZES = [
   { n: 100, pri: '1.0', kind: 'Full mock test' },
   { n: 50,  pri: '0.9', kind: 'Practice test' },
   { n: 30,  pri: '0.9', kind: 'Quick test' },
+  { n: 20,  pri: '0.8', kind: 'Short test' },
 ];
+
+// Search traffic includes year-qualified queries ("adca online test 2026"), and
+// a year in the title also signals freshness in the result.
+const YEAR = new Date().getFullYear();
 
 /* ---------- helpers ---------- */
 
@@ -335,7 +345,7 @@ function mockTests(course) {
     const url = `${SITE}/test/${m.slug}.html`;
     push(url, m.pri);
 
-    const title = `${course.name} Online Test — ${m.n} Questions with Answers (Free Mock Test)`;
+    const title = `${course.name} Online Test ${YEAR} — ${m.n} Questions with Answers`;
     const desc = `Free ${course.name} online test with ${m.n} questions and answers. Covers ${course.subjects}. Instant score, full answer review, no signup.`;
     const certTest = `${course.name} Online Test — ${m.n} Questions`;
 
@@ -424,7 +434,7 @@ function topicTests(course) {
     push(url, '0.8');
     const n = t.questions.length;
     const limit = Math.min(n, 25);
-    const title = `${t.topic} MCQ Test — ${n} Questions with Answers | ${course.name}`;
+    const title = `${esc(t.topic)} MCQ Test with Answers — ${course.name}`;
     const desc = `Free ${t.topic} MCQ online test with ${n} questions and answers from the ${course.name} syllabus. Instant scoring and full answer review, no signup.`;
 
     const faqs = [
@@ -666,7 +676,7 @@ ${COURSES.map((c, i) => `
 {
   const url = SITE + '/certificate.html';
   push(url, '0.7');
-  const title = `Computer Course Certificate at ${CERT_DISCOUNT}% Off — ${INSTITUTE}`;
+  const title = `ADCA & PGDCA Certificate at ${CERT_DISCOUNT}% Off — Bajali, Assam`;
   const desc = `Score ${CERT_MIN}% or more on any free ADCA or PGDCA test on this site and claim a course certificate from ${INSTITUTE}, Bajali, Assam at ${CERT_DISCOUNT}% off.`;
 
   const faqs = [

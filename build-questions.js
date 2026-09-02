@@ -120,6 +120,64 @@ for (const file of fs.readdirSync(RAW).filter(f => f.endsWith('.js'))) {
   }
 }
 
+/*
+ * Topics written by hand rather than scraped, in adca-extra/*.json — same shape
+ * as the PGDCA bank. These fill gaps in the scraped set: the site's own copy
+ * describes ADCA as covering "Word, Excel, PowerPoint", but the scrape had no
+ * PowerPoint questions at all.
+ *
+ * They merge into the same bank, so a topic name that already exists is
+ * extended rather than replaced, and the same duplicate check applies.
+ */
+const EXTRA = path.join(__dirname, 'adca-extra');
+let authored = 0;
+
+/*
+ * Authored questions tend to be written with the correct answer first — the
+ * full-forms set came out 99% option A, which a student can beat without
+ * reading the question. The quiz engine shuffles the question order but not the
+ * options, so the fix belongs here.
+ *
+ * The shuffle is seeded from the question text so the output is identical on
+ * every build: the static answer list and the quiz JSON are generated from this
+ * same data, and they would disagree if the order changed between runs.
+ */
+function seededShuffle(q) {
+  let h = 2166136261;
+  for (let i = 0; i < q.q.length; i++) {
+    h ^= q.q.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  const rand = () => {
+    h ^= h << 13; h ^= h >>> 17; h ^= h << 5;
+    return ((h >>> 0) % 100000) / 100000;
+  };
+  const correct = q.o[q.a];
+  const opts = q.o.slice();
+  for (let i = opts.length - 1; i > 0; i--) {
+    const j = Math.floor(rand() * (i + 1));
+    [opts[i], opts[j]] = [opts[j], opts[i]];
+  }
+  return { q: q.q, o: opts, a: opts.indexOf(correct) };
+}
+
+if (fs.existsSync(EXTRA)) {
+  for (const file of fs.readdirSync(EXTRA).filter(f => f.endsWith('.json'))) {
+    const data = JSON.parse(fs.readFileSync(path.join(EXTRA, file), 'utf8'));
+    for (const raw of data.questions) {
+      const q = seededShuffle(raw);
+      const n = normalise({ question: q.q, options: q.o, correct: q.a });
+      if (!n) { dropped++; continue; }
+      const key = n.q.toLowerCase().replace(/\s+/g, ' ');
+      if (seen.has(key)) { dupes++; continue; }
+      seen.add(key);
+      bank[data.topic] = bank[data.topic] || { topic: data.topic, category: data.category, questions: [] };
+      bank[data.topic].questions.push(n);
+      authored++;
+    }
+  }
+}
+
 const topics = Object.values(bank).sort((a, b) => b.questions.length - a.questions.length);
 const total = topics.reduce((s, t) => s + t.questions.length, 0);
 
@@ -136,6 +194,7 @@ topics.forEach(t => t.questions.forEach((q, i) => {
 console.log('topics:', topics.length);
 console.log('total questions:', total);
 console.log('duplicates removed:', dupes);
+console.log('authored (adca-extra):', authored);
 console.log('dropped (bad/missing answer key):', dropped);
 if (short.length) {
   console.log('');
