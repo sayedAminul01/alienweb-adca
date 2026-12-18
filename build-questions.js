@@ -179,6 +179,7 @@ if (fs.existsSync(EXTRA)) {
 }
 
 const topics = Object.values(bank).sort((a, b) => b.questions.length - a.questions.length);
+require('./apply-corrections').apply(topics);   // fixes wrong answer keys in the source files
 const total = topics.reduce((s, t) => s + t.questions.length, 0);
 
 fs.writeFileSync(path.join(__dirname, 'questions.json'), JSON.stringify({ topics }, null, 0));

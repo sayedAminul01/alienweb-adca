@@ -1,0 +1,2050 @@
+[
+ {
+  "topic": "Tally",
+  "question": "Which Tally feature shows earnings vs. expenses together?",
+  "kind": "wrong",
+  "why": "Earnings against expenses is the Profit & Loss Account; it was not among the options",
+  "fixed": {
+   "q": "Which Tally feature shows earnings vs. expenses together?",
+   "o": [
+    "Profit & Loss Account",
+    "Ledger Creation",
+    "Voucher Entry",
+    "Gateway of Tally"
+   ],
+   "a": 0
+  }
+ },
+ {
+  "topic": "Tally",
+  "question": "Which version of Tally is widely used in India?",
+  "kind": "ambiguous",
+  "why": "Tally ERP 9 and Tally Prime were both offered here, and another question gives the other answer",
+  "fixed": {
+   "q": "Which version of Tally is widely used in India?",
+   "o": [
+    "Tally 5.4",
+    "Tally 7.2",
+    "Tally ERP 9",
+    "Tally 4.5"
+   ],
+   "a": 2
+  }
+ },
+ {
+  "topic": "Tally",
+  "question": "Which version of Tally is widely used?",
+  "kind": "ambiguous",
+  "why": "Tally ERP 9 and Tally Prime were both offered here, and another question gives the other answer",
+  "fixed": {
+   "q": "Which version of Tally is widely used?",
+   "o": [
+    "Tally 6.3",
+    "Tally 7.2",
+    "Tally 5.4",
+    "Tally Prime"
+   ],
+   "a": 3
+  }
+ },
+ {
+  "topic": "Tally",
+  "question": "Which key is used to open the Gateway of Tally?",
+  "kind": "wrong",
+  "why": "F1 selects a company; Esc goes back to the Gateway of Tally",
+  "fixed": {
+   "q": "Which key takes you back to the Gateway of Tally?",
+   "o": [
+    "Esc",
+    "F2",
+    "F3",
+    "F4"
+   ],
+   "a": 0
+  }
+ },
+ {
+  "topic": "Tally",
+  "question": "Which shortcut key is used to display the Day Book in Tally?",
+  "kind": "wrong",
+  "why": "The Day Book has no function key; it opens from the Display menu",
+  "fixed": {
+   "q": "How do you open the Day Book in Tally.ERP 9?",
+   "o": [
+    "Gateway of Tally > Accounts Info",
+    "Gateway of Tally > Inventory Info",
+    "Company Info > Backup",
+    "Gateway of Tally > Display > Day Book"
+   ],
+   "a": 3
+  }
+ },
+ {
+  "topic": "Tally",
+  "question": "Which editor can be used to prepare Tally reports?",
+  "kind": "wrong",
+  "why": "There is no \"Tally Editor\"; reports are written in Tally Developer (TDL)",
+  "fixed": {
+   "q": "Which editor can be used to prepare Tally reports?",
+   "o": [
+    "Notepad",
+    "Tally Developer (TDL)",
+    "Excel",
+    "SAP"
+   ],
+   "a": 1
+  }
+ },
+ {
+  "topic": "Tally",
+  "question": "What does 'Single Entry System' refer to in Tally?",
+  "kind": "ambiguous",
+  "why": "Single entry is also called \"accounts from incomplete records\", so two options were right",
+  "fixed": {
+   "q": "What does 'Single Entry System' refer to in Tally?",
+   "o": [
+    "Complete transaction entry",
+    "Recording only one type of transaction",
+    "Simple record keeping",
+    "Automatic bank entries"
+   ],
+   "a": 2
+  }
+ },
+ {
+  "topic": "Tally",
+  "question": "Which Tally feature allows physical stock verification?",
+  "kind": "wrong",
+  "why": "Tally uses the Physical Stock voucher for this",
+  "fixed": {
+   "q": "Which Tally feature allows physical stock verification?",
+   "o": [
+    "Reconciliation",
+    "Inventory Management",
+    "Physical Stock voucher",
+    "Trial Balance"
+   ],
+   "a": 2
+  }
+ },
+ {
+  "topic": "Tally",
+  "question": "Which shortcut key allows you to switch to another company?",
+  "kind": "wrong",
+  "why": "F3 switches between loaded companies; F2 changes the date",
+  "fixed": {
+   "q": "Which shortcut key allows you to switch to another company?",
+   "o": [
+    "F5",
+    "F3",
+    "F2",
+    "F4"
+   ],
+   "a": 1
+  }
+ },
+ {
+  "topic": "Tally",
+  "question": "Which report is essential for understanding financial performance over a period?",
+  "kind": "wrong",
+  "why": "Performance over a period is shown by the Profit & Loss Account; the Balance Sheet shows one date",
+  "fixed": {
+   "q": "Which report is essential for understanding financial performance over a period?",
+   "o": [
+    "Profit & Loss Account",
+    "Cash Book",
+    "Stock Summary",
+    "Ledger"
+   ],
+   "a": 0
+  }
+ },
+ {
+  "topic": "Tally",
+  "question": "What feature would you use for budgeting in Tally?",
+  "kind": "wrong",
+  "why": "Tally has its own Budgets feature; it was not among the options",
+  "fixed": {
+   "q": "What feature would you use for budgeting in Tally?",
+   "o": [
+    "Account Groups",
+    "Budgets",
+    "Stock Items",
+    "Transaction Vouchers"
+   ],
+   "a": 1
+  }
+ },
+ {
+  "topic": "Tally",
+  "question": "Which option is used to manage fixed assets in Tally?",
+  "kind": "wrong",
+  "why": "Tally has no Fixed Assets Module; assets are ledgers in the Fixed Assets group",
+  "fixed": {
+   "q": "Which option is used to manage fixed assets in Tally?",
+   "o": [
+    "Inventory Module",
+    "Purchase Module",
+    "Ledgers under the Fixed Assets group",
+    "Asset Management"
+   ],
+   "a": 2
+  }
+ },
+ {
+  "topic": "Tally",
+  "question": "What is the shortcut key to view the balance sheet in Tally?",
+  "kind": "wrong",
+  "why": "F4 is the Contra voucher; press B at the Gateway of Tally for the Balance Sheet",
+  "fixed": {
+   "q": "What is the shortcut key to view the balance sheet in Tally?",
+   "o": [
+    "F1",
+    "F2",
+    "F3",
+    "B (at the Gateway of Tally)"
+   ],
+   "a": 3
+  }
+ },
+ {
+  "topic": "Tally",
+  "question": "In Tally, what is 'Direct Income'?",
+  "kind": "wrong",
+  "why": "Direct income comes from the main business activity",
+  "fixed": {
+   "q": "In Tally, what is 'Direct Income'?",
+   "o": [
+    "Income earned through non-business activities",
+    "Income from the main business activity",
+    "Income from investments",
+    "Money borrowed from a bank"
+   ],
+   "a": 1
+  }
+ },
+ {
+  "topic": "Tally",
+  "question": "Which of these is a type of voucher in Tally?",
+  "kind": "ambiguous",
+  "why": "Sales Order and Purchase Order are voucher types too",
+  "fixed": {
+   "q": "Which of these is a type of voucher in Tally?",
+   "o": [
+    "Ledger",
+    "Stock Item",
+    "Receipt",
+    "Godown"
+   ],
+   "a": 2
+  }
+ },
+ {
+  "topic": "Tally",
+  "question": "How do you generate a Profit & Loss statement in Tally?",
+  "kind": "wrong",
+  "why": "Profit & Loss A/c is directly on the Gateway of Tally menu, not under Display",
+  "fixed": {
+   "q": "How do you generate a Profit & Loss statement in Tally?",
+   "o": [
+    "Gateway of Tally > Profit & Loss A/c",
+    "Gateway of Tally > Accounts Info > Profit & Loss",
+    "Company Info > Profit & Loss",
+    "Gateway of Tally > Balance Sheet > Profit & Loss"
+   ],
+   "a": 0
+  }
+ },
+ {
+  "topic": "Tally",
+  "question": "In Tally, which shortcut opens the Day Book?",
+  "kind": "reworded",
+  "why": "No function key opens the Day Book (F5 is the Payment voucher)",
+  "fixed": {
+   "q": "What does the Day Book in Tally show?",
+   "o": [
+    "Only the cash balance",
+    "Vouchers recorded on a day",
+    "A list of stock items",
+    "Employee details"
+   ],
+   "a": 1
+  }
+ },
+ {
+  "topic": "Tally",
+  "question": "What does the shortcut Ctrl+A do in Tally?",
+  "kind": "ambiguous",
+  "why": "Ctrl+A accepts and saves, so \"Save\" was right too",
+  "fixed": {
+   "q": "What does the shortcut Ctrl+A do in Tally?",
+   "o": [
+    "Print",
+    "Cancel",
+    "Accept",
+    "Add Ledger"
+   ],
+   "a": 2
+  }
+ },
+ {
+  "topic": "Tally",
+  "question": "Which menu in Tally is used to generate balance sheet reports?",
+  "kind": "wrong",
+  "why": "The Balance Sheet is on the Gateway of Tally menu itself",
+  "fixed": {
+   "q": "Which menu in Tally is used to generate balance sheet reports?",
+   "o": [
+    "Gateway of Tally",
+    "Display",
+    "Account Info",
+    "Inventory Info"
+   ],
+   "a": 0
+  }
+ },
+ {
+  "topic": "Tally",
+  "question": "Which shortcut in Tally opens the 'Accounting Voucher Creation' screen?",
+  "kind": "wrong",
+  "why": "F7 is the Journal voucher; V at the Gateway of Tally opens voucher creation",
+  "fixed": {
+   "q": "Which shortcut in Tally opens the 'Accounting Voucher Creation' screen?",
+   "o": [
+    "F9",
+    "V (at the Gateway of Tally)",
+    "F4",
+    "F5"
+   ],
+   "a": 1
+  }
+ },
+ {
+  "topic": "Tally",
+  "question": "What does Alt+G do in Tally?",
+  "kind": "text",
+  "why": "This is a TallyPrime shortcut; in Tally.ERP 9 it changes the display language",
+  "fixed": {
+   "q": "What does Alt+G (Go To) do in TallyPrime?",
+   "o": [
+    "Group Company",
+    "Go to Report",
+    "Go to Gateway",
+    "Generate Report"
+   ],
+   "a": 1
+  }
+ },
+ {
+  "topic": "Tally",
+  "question": "What does the shortcut Alt+R do in Tally?",
+  "kind": "reworded",
+  "why": "Tally does not list Alt+R as Receipt Entry (F6 is Receipt)",
+  "fixed": {
+   "q": "What does the shortcut Ctrl+T do in the voucher entry screen of Tally.ERP 9?",
+   "o": [
+    "Recalculate",
+    "Records a post-dated voucher",
+    "Reverse Entry",
+    "Create Report"
+   ],
+   "a": 1
+  }
+ },
+ {
+  "topic": "Tally",
+  "question": "In Tally, which shortcut key opens the profit and loss report?",
+  "kind": "wrong",
+  "why": "F10 is the Reversing Journal; press P at the Gateway of Tally for Profit & Loss",
+  "fixed": {
+   "q": "In Tally, which shortcut key opens the profit and loss report?",
+   "o": [
+    "Alt+F1",
+    "F8",
+    "P (at the Gateway of Tally)",
+    "F11"
+   ],
+   "a": 2
+  }
+ },
+ {
+  "topic": "Tally",
+  "question": "What does the shortcut Alt+W do in Tally?",
+  "kind": "reworded",
+  "why": "Tally does not list Alt+W as a write-off shortcut",
+  "fixed": {
+   "q": "What does the shortcut Alt+P do in Tally.ERP 9?",
+   "o": [
+    "Open Stock Summary",
+    "Create Purchase Voucher",
+    "Switch to Calculator",
+    "Prints the current screen"
+   ],
+   "a": 3
+  }
+ },
+ {
+  "topic": "Tally",
+  "question": "What is the use of Alt+F2 in Tally?",
+  "kind": "wrong",
+  "why": "Alt+F2 changes the period; F2 changes the date",
+  "fixed": {
+   "q": "What is the use of Alt+F2 in Tally?",
+   "o": [
+    "Change Period",
+    "Change Date",
+    "Add Voucher",
+    "Close Period"
+   ],
+   "a": 0
+  }
+ },
+ {
+  "topic": "Tally",
+  "question": "What does the shortcut Alt+S do in Tally?",
+  "kind": "wrong",
+  "why": "In a Sales or Purchase voucher Alt+S opens Stock Query; Stock Journal is Alt+F7",
+  "fixed": {
+   "q": "What does the shortcut Alt+S do in a Sales or Purchase voucher in Tally.ERP 9?",
+   "o": [
+    "Opens the Stock Query report",
+    "Save",
+    "Display Summary",
+    "Switch Company"
+   ],
+   "a": 0
+  }
+ },
+ {
+  "topic": "Tally",
+  "question": "Which shortcut shows the balance sheet in Tally?",
+  "kind": "wrong",
+  "why": "F10 is the Reversing Journal; press B at the Gateway of Tally for the Balance Sheet",
+  "fixed": {
+   "q": "Which shortcut shows the balance sheet in Tally?",
+   "o": [
+    "F1",
+    "F12",
+    "B (at the Gateway of Tally)",
+    "F9"
+   ],
+   "a": 2
+  }
+ },
+ {
+  "topic": "DBMS",
+  "question": "Which command is used to delete all records from a table?",
+  "kind": "ambiguous",
+  "why": "DELETE without WHERE also removes all records",
+  "fixed": {
+   "q": "Which command is used to delete all records from a table?",
+   "o": [
+    "ERASE",
+    "DROP",
+    "REMOVE",
+    "TRUNCATE"
+   ],
+   "a": 3
+  }
+ },
+ {
+  "topic": "DBMS",
+  "question": "Which term is used for columns in a database table?",
+  "kind": "ambiguous",
+  "why": "Columns are also called fields",
+  "fixed": {
+   "q": "Which term is used for columns in a database table?",
+   "o": [
+    "Rows",
+    "Records",
+    "Entries",
+    "Attributes"
+   ],
+   "a": 3
+  }
+ },
+ {
+  "topic": "DBMS",
+  "question": "Which constraint ensures that no duplicate values are inserted in a column?",
+  "kind": "ambiguous",
+  "why": "A primary key also blocks duplicates",
+  "fixed": {
+   "q": "Which constraint ensures that no duplicate values are inserted in a column?",
+   "o": [
+    "DEFAULT",
+    "UNIQUE",
+    "FOREIGN KEY",
+    "NOT NULL"
+   ],
+   "a": 1
+  }
+ },
+ {
+  "topic": "DBMS",
+  "question": "Which command in SQL removes all rows without deleting the table structure?",
+  "kind": "ambiguous",
+  "why": "DELETE also removes all rows and keeps the table",
+  "fixed": {
+   "q": "Which command in SQL removes all rows without deleting the table structure?",
+   "o": [
+    "ERASE",
+    "TRUNCATE",
+    "DROP",
+    "REMOVE"
+   ],
+   "a": 1
+  }
+ },
+ {
+  "topic": "Linux",
+  "question": "Which command compares two files?",
+  "kind": "ambiguous",
+  "why": "cmp, diff and comm all compare files",
+  "fixed": {
+   "q": "Which command compares two files?",
+   "o": [
+    "cmp",
+    "sort",
+    "cut",
+    "fc"
+   ],
+   "a": 0
+  }
+ },
+ {
+  "topic": "Linux",
+  "question": "How do you search for a file in Linux?",
+  "kind": "ambiguous",
+  "why": "locate also searches for files",
+  "fixed": {
+   "q": "How do you search for a file in Linux?",
+   "o": [
+    "search",
+    "lookup",
+    "grep",
+    "find"
+   ],
+   "a": 3
+  }
+ },
+ {
+  "topic": "Linux",
+  "question": "Which command displays network configuration?",
+  "kind": "ambiguous",
+  "why": "ip also shows network configuration",
+  "fixed": {
+   "q": "Which command displays network configuration?",
+   "o": [
+    "ifconfig",
+    "netstat",
+    "route",
+    "ls"
+   ],
+   "a": 0
+  }
+ },
+ {
+  "topic": "Linux",
+  "question": "Which command shows process memory usage?",
+  "kind": "ambiguous",
+  "why": "ps also shows memory use per process",
+  "fixed": {
+   "q": "Which command shows process memory usage?",
+   "o": [
+    "free",
+    "top",
+    "pwd",
+    "mem"
+   ],
+   "a": 1
+  }
+ },
+ {
+  "topic": "Linux",
+  "question": "What compresses files in Linux?",
+  "kind": "ambiguous",
+  "why": "zip and compress also compress files",
+  "fixed": {
+   "q": "What compresses files in Linux?",
+   "o": [
+    "list",
+    "mount",
+    "archive",
+    "gzip"
+   ],
+   "a": 3
+  }
+ },
+ {
+  "topic": "Linux",
+  "question": "Which command creates archives?",
+  "kind": "ambiguous",
+  "why": "zip also creates archives",
+  "fixed": {
+   "q": "Which command creates archives?",
+   "o": [
+    "cat",
+    "compress",
+    "tar",
+    "archive"
+   ],
+   "a": 2
+  }
+ },
+ {
+  "topic": "Linux",
+  "question": "What does 'killall' affect?",
+  "kind": "wrong",
+  "why": "killall ends every process with the name you give, not all processes",
+  "fixed": {
+   "q": "What does 'killall' affect?",
+   "o": [
+    "One process",
+    "Some processes",
+    "Few processes",
+    "All processes with the given name"
+   ],
+   "a": 3
+  }
+ },
+ {
+  "topic": "Linux",
+  "question": "Which signal terminates process?",
+  "kind": "ambiguous",
+  "why": "SIGKILL also ends a process",
+  "fixed": {
+   "q": "Which signal terminates process?",
+   "o": [
+    "SIGTERM",
+    "SIGCHLD",
+    "SIGSTOP",
+    "SIGCONT"
+   ],
+   "a": 0
+  }
+ },
+ {
+  "topic": "Linux",
+  "question": "Which command creates backup?",
+  "kind": "wrong",
+  "why": "Linux has no \"backup\" command; rsync is used for backups",
+  "fixed": {
+   "q": "Which command creates backup?",
+   "o": [
+    "copy",
+    "save",
+    "rsync",
+    "archive"
+   ],
+   "a": 2
+  }
+ },
+ {
+  "topic": "Computer Fundamentals",
+  "question": "What does the acronym 'DLP' stand for in cybersecurity?",
+  "kind": "ambiguous",
+  "why": "DLP is also expanded as Data Leakage Prevention",
+  "fixed": {
+   "q": "What does the acronym 'DLP' stand for in cybersecurity?",
+   "o": [
+    "Data Loss Prevention",
+    "Data Level Protection",
+    "Digital Loss Prevention",
+    "Data Leakage Protocol"
+   ],
+   "a": 0
+  }
+ },
+ {
+  "topic": "Computer Fundamentals",
+  "question": "Which of the following is a characteristic of a mobile application?",
+  "kind": "wrong",
+  "why": "Many mobile apps work without internet, so \"All of the above\" was wrong",
+  "fixed": {
+   "q": "Which of the following is a characteristic of a mobile application?",
+   "o": [
+    "Designed for mobile devices",
+    "Can use phone features such as the camera",
+    "Can be downloaded from an app store",
+    "All of the above"
+   ],
+   "a": 3
+  }
+ },
+ {
+  "topic": "Computer Fundamentals",
+  "question": "Which of the following is a common programming language for web development?",
+  "kind": "wrong",
+  "why": "HTML and CSS are not programming languages",
+  "fixed": {
+   "q": "Which of the following is a common programming language for web development?",
+   "o": [
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "All of the above"
+   ],
+   "a": 0
+  }
+ },
+ {
+  "topic": "MS Word",
+  "question": "What does the 'Home' tab in MS Word contain?",
+  "kind": "wrong",
+  "why": "The Home tab has no Insert options, so \"All of the above\" was wrong",
+  "fixed": {
+   "q": "What does the 'Home' tab in MS Word contain?",
+   "o": [
+    "Clipboard tools",
+    "Editing tools",
+    "Formatting tools",
+    "All of the above"
+   ],
+   "a": 3
+  }
+ },
+ {
+  "topic": "MS Word",
+  "question": "Which of the following is a valid way to create a new document?",
+  "kind": "wrong",
+  "why": "Shift+N only types N, so \"All of the above\" was wrong",
+  "fixed": {
+   "q": "Which of the following is a valid way to create a new document?",
+   "o": [
+    "All of the above",
+    "File > New",
+    "Ctrl+N",
+    "New button on the Quick Access Toolbar"
+   ],
+   "a": 0
+  }
+ },
+ {
+  "topic": "MS Word",
+  "question": "What is the default font size in Word 2016?",
+  "kind": "wrong",
+  "why": "Word 2016 uses Calibri 11 pt by default",
+  "fixed": {
+   "q": "What is the default font size in Word 2016?",
+   "o": [
+    "10 pt",
+    "11 pt",
+    "12 pt",
+    "14 pt"
+   ],
+   "a": 1
+  }
+ },
+ {
+  "topic": "MS Word",
+  "question": "How can you add a hyperlink to a document?",
+  "kind": "ambiguous",
+  "why": "Newer Word calls it Insert > Link",
+  "fixed": {
+   "q": "How can you add a hyperlink to a document?",
+   "o": [
+    "View > Hyperlink",
+    "Home > Hyperlink",
+    "Insert > Hyperlink",
+    "Design > Link"
+   ],
+   "a": 2
+  }
+ },
+ {
+  "topic": "MS Word",
+  "question": "Which of the following formats can you save a document as?",
+  "kind": "text",
+  "why": "Stray full stop in the option text",
+  "fixed": {
+   "q": "Which of the following formats can you save a document as?",
+   "o": [
+    ".doc",
+    ".pdf",
+    ".txt",
+    "All of the above"
+   ],
+   "a": 3
+  }
+ },
+ {
+  "topic": "MS Word",
+  "question": "Which toolbar would you use for drawing?",
+  "kind": "wrong",
+  "why": "The toolbar is called Drawing; Shapes is a button",
+  "fixed": {
+   "q": "Which toolbar would you use for drawing?",
+   "o": [
+    "Formatting",
+    "Drawing",
+    "Shapes",
+    "Design"
+   ],
+   "a": 1
+  }
+ },
+ {
+  "topic": "MS Word",
+  "question": "What is the shortcut for adding a comment?",
+  "kind": "wrong",
+  "why": "The shortcut for a comment in Word is Ctrl+Alt+M",
+  "fixed": {
+   "q": "What is the shortcut for adding a comment?",
+   "o": [
+    "Ctrl+Alt+C",
+    "Ctrl+C",
+    "Ctrl+Alt+M",
+    "Ctrl+M"
+   ],
+   "a": 2
+  }
+ },
+ {
+  "topic": "MS Word",
+  "question": "Which key combination is used for strikethrough formatting?",
+  "kind": "text",
+  "why": "Ctrl+D opens the Font box, where strikethrough is set",
+  "fixed": {
+   "q": "Which shortcut opens the Font dialog box, where strikethrough can be applied?",
+   "o": [
+    "Ctrl+D",
+    "Ctrl+T",
+    "Alt+D",
+    "Ctrl+E"
+   ],
+   "a": 0
+  }
+ },
+ {
+  "topic": "MS Word",
+  "question": "What does 'Ctrl+Shift+N' do?",
+  "kind": "wrong",
+  "why": "Ctrl+Shift+N applies the Normal style",
+  "fixed": {
+   "q": "What does 'Ctrl+Shift+N' do?",
+   "o": [
+    "Open new document",
+    "Create a new folder",
+    "Insert page break",
+    "Apply the Normal style"
+   ],
+   "a": 3
+  }
+ },
+ {
+  "topic": "MS Excel",
+  "question": "How can you format a cell as currency?",
+  "kind": "ambiguous",
+  "why": "Format Cells also sets currency",
+  "fixed": {
+   "q": "How can you format a cell as currency?",
+   "o": [
+    "View > Currency",
+    "Home > Number Format",
+    "Insert > Currency",
+    "Data > Currency"
+   ],
+   "a": 1
+  }
+ },
+ {
+  "topic": "MS Excel",
+  "question": "Which file format allows macros to be saved?",
+  "kind": "ambiguous",
+  "why": ".xls files can hold macros too",
+  "fixed": {
+   "q": "Which file format allows macros to be saved?",
+   "o": [
+    ".txt",
+    ".xlsx",
+    ".xlsm",
+    ".csv"
+   ],
+   "a": 2
+  }
+ },
+ {
+  "topic": "MS Excel",
+  "question": "Which of the following would you use to find a specific text in a cell?",
+  "kind": "ambiguous",
+  "why": "SEARCH also finds text in a cell",
+  "fixed": {
+   "q": "Which of the following would you use to find a specific text in a cell?",
+   "o": [
+    "COUNT()",
+    "FIND()",
+    "LOOKUP()",
+    "MATCH()"
+   ],
+   "a": 1
+  }
+ },
+ {
+  "topic": "MS Excel",
+  "question": "To switch between two open workbooks, which shortcut is used?",
+  "kind": "ambiguous",
+  "why": "Ctrl+Tab and Alt+Tab also switch windows",
+  "fixed": {
+   "q": "To switch between two open workbooks, which shortcut is used?",
+   "o": [
+    "Ctrl+T",
+    "Ctrl+F6",
+    "Alt+F",
+    "Shift+F10"
+   ],
+   "a": 1
+  }
+ },
+ {
+  "topic": "MS Excel",
+  "question": "How do you add comments to a cell?",
+  "kind": "ambiguous",
+  "why": "Right-click and the Insert tab also add comments",
+  "fixed": {
+   "q": "How do you add comments to a cell?",
+   "o": [
+    "View > Comment",
+    "Page Layout > Comment",
+    "Review > New Comment",
+    "Data > Comment"
+   ],
+   "a": 2
+  }
+ },
+ {
+  "topic": "MS Excel",
+  "question": "How can you access the 'Name Box' in Excel?",
+  "kind": "text",
+  "why": "The Name Box is to the left of the formula bar",
+  "fixed": {
+   "q": "How can you access the 'Name Box' in Excel?",
+   "o": [
+    "Select a cell",
+    "Click the box to the left of the formula bar",
+    "Use Alt+N",
+    "Dashboard options"
+   ],
+   "a": 1
+  }
+ },
+ {
+  "topic": "MS Excel",
+  "question": "How do you insert a hyperlink?",
+  "kind": "ambiguous",
+  "why": "Newer Excel calls it Insert > Link",
+  "fixed": {
+   "q": "How do you insert a hyperlink?",
+   "o": [
+    "View > Hyperlink",
+    "Insert > Hyperlink",
+    "Home > Hyperlink",
+    "Data > Link"
+   ],
+   "a": 1
+  }
+ },
+ {
+  "topic": "MS Excel",
+  "question": "What is the maximum number of characters in a cell?",
+  "kind": "wrong",
+  "why": "The limit is 32,767 characters",
+  "fixed": {
+   "q": "What is the maximum number of characters in a cell?",
+   "o": [
+    "256",
+    "1024",
+    "32767",
+    "65536"
+   ],
+   "a": 2
+  }
+ },
+ {
+  "topic": "MS Excel",
+  "question": "Which function can determine the number of days between two dates?",
+  "kind": "ambiguous",
+  "why": "DATEDIF also gives the days between two dates",
+  "fixed": {
+   "q": "Which function can determine the number of days between two dates?",
+   "o": [
+    "SUM()",
+    "DAYS()",
+    "DATEDAYS()",
+    "DATE()"
+   ],
+   "a": 1
+  }
+ },
+ {
+  "topic": "MS Excel",
+  "question": "To bring up a context menu (right-click menu) in Excel, you use:",
+  "kind": "ambiguous",
+  "why": "Right-click itself was an option",
+  "fixed": {
+   "q": "To bring up a context menu (right-click menu) in Excel, you use:",
+   "o": [
+    "Ctrl+F10",
+    "Shift+F10",
+    "Ctrl+M",
+    "Alt+M"
+   ],
+   "a": 1
+  }
+ },
+ {
+  "topic": "Computer Generations",
+  "question": "Which of these was introduced in third generation computers?",
+  "kind": "wrong",
+  "why": "COBOL and FORTRAN came earlier (1950s); integrated circuits arrived with the third generation",
+  "fixed": {
+   "q": "Which of these was introduced in third generation computers?",
+   "o": [
+    "Optical fiber",
+    "Integrated Circuits (ICs)",
+    "Parallel processing",
+    "Nanotechnology"
+   ],
+   "a": 1
+  }
+ },
+ {
+  "topic": "Computer Generations",
+  "question": "NEW: Which generation of computers first made use of networking and distributed systems?",
+  "kind": "wrong",
+  "why": "Networks and distributed systems belong to the fourth generation",
+  "fixed": {
+   "q": "Which generation of computers first made use of networking and distributed systems?",
+   "o": [
+    "Second Generation",
+    "Third Generation",
+    "Fourth Generation",
+    "Fifth Generation"
+   ],
+   "a": 2
+  }
+ },
+ {
+  "topic": "Computer Generations",
+  "question": "NEW: Which generation saw the rise of GUI-based operating systems like Windows?",
+  "kind": "text",
+  "why": "Stray \"NEW:\" in the question",
+  "fixed": {
+   "q": "Which generation saw the rise of GUI-based operating systems like Windows?",
+   "o": [
+    "Second Generation",
+    "Third Generation",
+    "Fourth Generation",
+    "Fifth Generation"
+   ],
+   "a": 2
+  }
+ },
+ {
+  "topic": "Computer Generations",
+  "question": "NEW: Which generation of computers introduced laptops and portable devices for the first time?",
+  "kind": "text",
+  "why": "Stray \"NEW:\" in the question",
+  "fixed": {
+   "q": "Which generation of computers introduced laptops and portable devices for the first time?",
+   "o": [
+    "First Generation",
+    "Second Generation",
+    "Third Generation",
+    "Fourth Generation"
+   ],
+   "a": 3
+  }
+ },
+ {
+  "topic": "Computer Generations",
+  "question": "The main processing unit in fifth-generation computers is based on?",
+  "kind": "wrong",
+  "why": "Fifth-generation processors are based on ULSI chips",
+  "fixed": {
+   "q": "The main processing unit in fifth-generation computers is based on?",
+   "o": [
+    "ULSI microprocessor chips",
+    "Fuzzy Logic",
+    "Transistors",
+    "Roman Numerals"
+   ],
+   "a": 0
+  }
+ },
+ {
+  "topic": "Computer Generations",
+  "question": "Which generation first introduced distributed computing?",
+  "kind": "wrong",
+  "why": "Distributed computing belongs to the fourth generation",
+  "fixed": {
+   "q": "Which generation first introduced distributed computing?",
+   "o": [
+    "First Generation",
+    "Third Generation",
+    "Fourth Generation",
+    "Second Generation"
+   ],
+   "a": 2
+  }
+ },
+ {
+  "topic": "Shortcut Keys",
+  "question": "Which shortcut minimizes all windows?",
+  "kind": "wrong",
+  "why": "Windows+M minimizes all windows; Windows+D shows the desktop",
+  "fixed": {
+   "q": "Which shortcut minimizes all windows?",
+   "o": [
+    "Windows+E",
+    "Alt+F4",
+    "Ctrl+M",
+    "Windows+M"
+   ],
+   "a": 3
+  }
+ },
+ {
+  "topic": "Shortcut Keys",
+  "question": "To take a screenshot of the entire screen, you would use:",
+  "kind": "ambiguous",
+  "why": "Windows+Print Screen also captures the whole screen",
+  "fixed": {
+   "q": "To take a screenshot of the entire screen, you would use:",
+   "o": [
+    "Print Screen",
+    "Alt+Print Screen",
+    "Ctrl+Print Screen",
+    "Shift+Print Screen"
+   ],
+   "a": 0
+  }
+ },
+ {
+  "topic": "Shortcut Keys",
+  "question": "Which shortcut is used to refresh the active window?",
+  "kind": "ambiguous",
+  "why": "Ctrl+R also refreshes",
+  "fixed": {
+   "q": "Which shortcut is used to refresh the active window?",
+   "o": [
+    "F5",
+    "Ctrl+E",
+    "Shift+F5",
+    "Alt+R"
+   ],
+   "a": 0
+  }
+ },
+ {
+  "topic": "Shortcut Keys",
+  "question": "Which key combination help in selecting the address bar in browsers?",
+  "kind": "ambiguous",
+  "why": "F6 and Alt+D also select the address bar",
+  "fixed": {
+   "q": "Which key combination help in selecting the address bar in browsers?",
+   "o": [
+    "F9",
+    "F5",
+    "Ctrl+L",
+    "Alt+S"
+   ],
+   "a": 2
+  }
+ },
+ {
+  "topic": "Shortcut Keys",
+  "question": "What does Windows+Shift+S do?",
+  "kind": "ambiguous",
+  "why": "It opens the Snipping Tool to take the screenshot, so two options were right",
+  "fixed": {
+   "q": "What does Windows+Shift+S do?",
+   "o": [
+    "Take a screenshot",
+    "Open File Explorer",
+    "Set focus on app",
+    "Open settings"
+   ],
+   "a": 0
+  }
+ },
+ {
+  "topic": "Shortcut Keys",
+  "question": "What does Ctrl+Shift+P do in most browsers?",
+  "kind": "text",
+  "why": "True only in Firefox; Chrome and Edge use Ctrl+Shift+N",
+  "fixed": {
+   "q": "What does Ctrl+Shift+P do in Mozilla Firefox?",
+   "o": [
+    "Open print dialog",
+    "Open private browsing",
+    "Open Preferences",
+    "Open Plugins"
+   ],
+   "a": 1
+  }
+ },
+ {
+  "topic": "Shortcut Keys",
+  "question": "Which shortcut allows you to toggle between characters when typing?",
+  "kind": "reworded",
+  "why": "The question was unclear; Microsoft lists Windows+Spacebar for switching language",
+  "fixed": {
+   "q": "Which shortcut switches the keyboard input language in Windows?",
+   "o": [
+    "Ctrl+Tab",
+    "Windows+Spacebar",
+    "Ctrl+Alt",
+    "Shift"
+   ],
+   "a": 1
+  }
+ },
+ {
+  "topic": "Shortcut Keys",
+  "question": "Which shortcut will start the Windows voice assistant?",
+  "kind": "wrong",
+  "why": "Windows+C opens Cortana; Windows+H starts dictation",
+  "fixed": {
+   "q": "Which shortcut starts the Cortana voice assistant in Windows 10?",
+   "o": [
+    "Windows+C",
+    "Windows+H",
+    "Windows+A",
+    "Ctrl+H"
+   ],
+   "a": 0
+  }
+ },
+ {
+  "topic": "Shortcut Keys",
+  "question": "To toggle the display of the taskbar, you would use:",
+  "kind": "reworded",
+  "why": "Windows+T moves through taskbar apps; it does not hide the taskbar",
+  "fixed": {
+   "q": "Which shortcut cycles through the apps on the taskbar?",
+   "o": [
+    "Windows+T",
+    "Ctrl+T",
+    "Alt+T",
+    "Shift+T"
+   ],
+   "a": 0
+  }
+ },
+ {
+  "topic": "Shortcut Keys",
+  "question": "To increase volume in Windows, which key combination is used?",
+  "kind": "reworded",
+  "why": "Windows+Up does not change the volume; it maximizes the window",
+  "fixed": {
+   "q": "Which shortcut maximizes the active window in Windows?",
+   "o": [
+    "Windows+Up Arrow",
+    "Ctrl+Up Arrow",
+    "Shift+Up Arrow",
+    "Alt+Up Arrow"
+   ],
+   "a": 0
+  }
+ },
+ {
+  "topic": "Shortcut Keys",
+  "question": "Which shortcut brings up the taskbar calendar?",
+  "kind": "wrong",
+  "why": "Windows+Alt+D shows the date and time",
+  "fixed": {
+   "q": "Which shortcut shows the date and time from the taskbar?",
+   "o": [
+    "Windows+Alt+D",
+    "Windows+C",
+    "Windows+E",
+    "Ctrl+C"
+   ],
+   "a": 0
+  }
+ },
+ {
+  "topic": "Shortcut Keys",
+  "question": "Using which shortcut reconnects to the last network connection?",
+  "kind": "reworded",
+  "why": "No Windows shortcut reconnects to the last network",
+  "fixed": {
+   "q": "Which shortcut adds a new virtual desktop in Windows 10 and 11?",
+   "o": [
+    "Windows+Ctrl+D",
+    "Alt+Shift+N",
+    "Windows+N",
+    "Ctrl+N"
+   ],
+   "a": 0
+  }
+ },
+ {
+  "topic": "Troubleshooting",
+  "question": "Which tab in Task Manager shows CPU and memory usage?",
+  "kind": "ambiguous",
+  "why": "The Processes tab also lists CPU and memory use",
+  "fixed": {
+   "q": "Which tab in Task Manager shows graphs of CPU and memory usage?",
+   "o": [
+    "Processes",
+    "Performance",
+    "Services",
+    "Users"
+   ],
+   "a": 1
+  }
+ },
+ {
+  "topic": "Troubleshooting",
+  "question": "Which Task Manager tab shows network usage?",
+  "kind": "ambiguous",
+  "why": "The Processes tab also lists network use",
+  "fixed": {
+   "q": "Which Task Manager tab shows a graph of network usage?",
+   "o": [
+    "Processes",
+    "Performance",
+    "App History",
+    "Startup"
+   ],
+   "a": 1
+  }
+ },
+ {
+  "topic": "Computer Memory",
+  "question": "How is data lost in volatile memory?",
+  "kind": "ambiguous",
+  "why": "Shutting down also removes the power",
+  "fixed": {
+   "q": "How is data lost in volatile memory?",
+   "o": [
+    "When power is removed",
+    "When data is overwritten",
+    "When it is erased",
+    "When the screen is locked"
+   ],
+   "a": 0
+  }
+ },
+ {
+  "topic": "Computer Memory",
+  "question": "What is the main difference between SRAM and DRAM?",
+  "kind": "wrong",
+  "why": "SRAM and DRAM are both volatile, so \"All of the above\" was wrong",
+  "fixed": {
+   "q": "What is the main difference between SRAM and DRAM?",
+   "o": [
+    "Speed",
+    "Cost",
+    "Need for refreshing",
+    "All of the above"
+   ],
+   "a": 3
+  }
+ },
+ {
+  "topic": "Computer Memory",
+  "question": "What is a disadvantage of using DRAM?",
+  "kind": "ambiguous",
+  "why": "DRAM is also slower than SRAM",
+  "fixed": {
+   "q": "What is a disadvantage of using DRAM?",
+   "o": [
+    "Higher cost",
+    "Requires constant refreshing",
+    "Cannot store data",
+    "None of the above"
+   ],
+   "a": 1
+  }
+ },
+ {
+  "topic": "Computer Memory",
+  "question": "What type of cache is usually slower but has larger storage capacity?",
+  "kind": "wrong",
+  "why": "L3 is the largest and slowest cache",
+  "fixed": {
+   "q": "What type of cache is usually slower but has larger storage capacity?",
+   "o": [
+    "L1 Cache",
+    "L3 Cache",
+    "L2 Cache",
+    "Memory Buffer"
+   ],
+   "a": 1
+  }
+ },
+ {
+  "topic": "Web & Internet",
+  "question": "What does the abbreviation 'URL' stand for?",
+  "kind": "wrong",
+  "why": "URL is Uniform Resource Locator",
+  "fixed": {
+   "q": "What does the abbreviation 'URL' stand for?",
+   "o": [
+    "Universal Reference Locator",
+    "Uniform Resource Locator",
+    "Universal Resource Locator",
+    "Uniform Reference Locator"
+   ],
+   "a": 1
+  }
+ },
+ {
+  "topic": "Web & Internet",
+  "question": "What is the default homepage for most browsers?",
+  "kind": "text",
+  "why": "Browsers have their own homepages; Google is the usual search engine",
+  "fixed": {
+   "q": "What is the default search engine in most browsers?",
+   "o": [
+    "DuckDuckGo",
+    "Yahoo",
+    "Bing",
+    "Google"
+   ],
+   "a": 3
+  }
+ },
+ {
+  "topic": "Web & Internet",
+  "question": "What is a 'Proxy Server'?",
+  "kind": "wrong",
+  "why": "A proxy server acts as an intermediary; caching is only one use",
+  "fixed": {
+   "q": "What is a 'Proxy Server'?",
+   "o": [
+    "A server that acts as an intermediary",
+    "A caching server",
+    "A detailed log server",
+    "A private server for downloads"
+   ],
+   "a": 0
+  }
+ },
+ {
+  "topic": "Photoshop",
+  "question": "What is the shortcut for the 'Eyedropper Tool' in Photoshop?",
+  "kind": "wrong",
+  "why": "The correct shortcut is I",
+  "fixed": {
+   "q": "What is the shortcut for the 'Eyedropper Tool' in Photoshop?",
+   "o": [
+    "E",
+    "I",
+    "P",
+    "O"
+   ],
+   "a": 1
+  }
+ },
+ {
+  "topic": "Photoshop",
+  "question": "What is the shortcut for the 'Quick Selection Tool' in Photoshop?",
+  "kind": "wrong",
+  "why": "The correct shortcut is W",
+  "fixed": {
+   "q": "What is the shortcut for the 'Quick Selection Tool' in Photoshop?",
+   "o": [
+    "R",
+    "Q",
+    "E",
+    "W"
+   ],
+   "a": 3
+  }
+ },
+ {
+  "topic": "Photoshop",
+  "question": "What is the shortcut for the 'Lasso Tool' in Photoshop?",
+  "kind": "wrong",
+  "why": "The correct shortcut is L",
+  "fixed": {
+   "q": "What is the shortcut for the 'Lasso Tool' in Photoshop?",
+   "o": [
+    "S",
+    "M",
+    "L",
+    "C"
+   ],
+   "a": 2
+  }
+ },
+ {
+  "topic": "Photoshop",
+  "question": "What is the shortcut for the 'Brush Tool' in Photoshop?",
+  "kind": "wrong",
+  "why": "The correct shortcut is B",
+  "fixed": {
+   "q": "What is the shortcut for the 'Brush Tool' in Photoshop?",
+   "o": [
+    "M",
+    "P",
+    "B",
+    "L"
+   ],
+   "a": 2
+  }
+ },
+ {
+  "topic": "Photoshop",
+  "question": "What is the shortcut for the 'Clone Stamp Tool' in Photoshop?",
+  "kind": "wrong",
+  "why": "The correct shortcut is S",
+  "fixed": {
+   "q": "What is the shortcut for the 'Clone Stamp Tool' in Photoshop?",
+   "o": [
+    "B",
+    "C",
+    "T",
+    "S"
+   ],
+   "a": 3
+  }
+ },
+ {
+  "topic": "Photoshop",
+  "question": "What is the shortcut for the 'Marquee Tool' in Photoshop?",
+  "kind": "wrong",
+  "why": "The correct shortcut is M",
+  "fixed": {
+   "q": "What is the shortcut for the 'Marquee Tool' in Photoshop?",
+   "o": [
+    "V",
+    "M",
+    "L",
+    "T"
+   ],
+   "a": 1
+  }
+ },
+ {
+  "topic": "Photoshop",
+  "question": "What is the shortcut for the 'Path Selection Tool' in Photoshop?",
+  "kind": "wrong",
+  "why": "The correct shortcut is A",
+  "fixed": {
+   "q": "What is the shortcut for the 'Path Selection Tool' in Photoshop?",
+   "o": [
+    "T",
+    "B",
+    "S",
+    "A"
+   ],
+   "a": 3
+  }
+ },
+ {
+  "topic": "Photoshop",
+  "question": "What is the shortcut for the 'Pen Tool' in Photoshop?",
+  "kind": "wrong",
+  "why": "The correct shortcut is P",
+  "fixed": {
+   "q": "What is the shortcut for the 'Pen Tool' in Photoshop?",
+   "o": [
+    "M",
+    "L",
+    "P",
+    "N"
+   ],
+   "a": 2
+  }
+ },
+ {
+  "topic": "Photoshop",
+  "question": "What is the shortcut for the 'Text Tool' in Photoshop?",
+  "kind": "wrong",
+  "why": "The correct shortcut is T",
+  "fixed": {
+   "q": "What is the shortcut for the 'Text Tool' in Photoshop?",
+   "o": [
+    "E",
+    "T",
+    "P",
+    "R"
+   ],
+   "a": 1
+  }
+ },
+ {
+  "topic": "Photoshop",
+  "question": "What is the shortcut for 'Undo' in Photoshop?",
+  "kind": "wrong",
+  "why": "The correct shortcut is Ctrl+Z",
+  "fixed": {
+   "q": "What is the shortcut for 'Undo' in Photoshop?",
+   "o": [
+    "Ctrl+S",
+    "Ctrl+Y",
+    "Ctrl+Z",
+    "Ctrl+X"
+   ],
+   "a": 2
+  }
+ },
+ {
+  "topic": "Photoshop",
+  "question": "What is the shortcut for 'Redo' in Photoshop?",
+  "kind": "wrong",
+  "why": "The correct shortcut is Ctrl+Shift+Z",
+  "fixed": {
+   "q": "What is the shortcut for 'Redo' in Photoshop?",
+   "o": [
+    "Ctrl+X",
+    "Ctrl+Z",
+    "Ctrl+Y",
+    "Ctrl+Shift+Z"
+   ],
+   "a": 3
+  }
+ },
+ {
+  "topic": "Photoshop",
+  "question": "What is the shortcut for 'New Document' in Photoshop?",
+  "kind": "wrong",
+  "why": "The correct shortcut is Ctrl+N",
+  "fixed": {
+   "q": "What is the shortcut for 'New Document' in Photoshop?",
+   "o": [
+    "Ctrl+S",
+    "Ctrl+M",
+    "Ctrl+N",
+    "Ctrl+O"
+   ],
+   "a": 2
+  }
+ },
+ {
+  "topic": "Photoshop",
+  "question": "What is the shortcut for the 'Hand Tool' in Photoshop?",
+  "kind": "wrong",
+  "why": "The correct shortcut is H",
+  "fixed": {
+   "q": "What is the shortcut for the 'Hand Tool' in Photoshop?",
+   "o": [
+    "V",
+    "H",
+    "B",
+    "C"
+   ],
+   "a": 1
+  }
+ },
+ {
+  "topic": "Photoshop",
+  "question": "What is the shortcut for 'Open' in Photoshop?",
+  "kind": "wrong",
+  "why": "The correct shortcut is Ctrl+O",
+  "fixed": {
+   "q": "What is the shortcut for 'Open' in Photoshop?",
+   "o": [
+    "Ctrl+N",
+    "Ctrl+O",
+    "Ctrl+M",
+    "Ctrl+P"
+   ],
+   "a": 1
+  }
+ },
+ {
+  "topic": "Photoshop",
+  "question": "What is the shortcut for 'Print' in Photoshop?",
+  "kind": "wrong",
+  "why": "The correct shortcut is Ctrl+P",
+  "fixed": {
+   "q": "What is the shortcut for 'Print' in Photoshop?",
+   "o": [
+    "Ctrl+E",
+    "Ctrl+Q",
+    "Ctrl+W",
+    "Ctrl+P"
+   ],
+   "a": 3
+  }
+ },
+ {
+  "topic": "Photoshop",
+  "question": "What is the shortcut for 'Deselect All' in Photoshop?",
+  "kind": "wrong",
+  "why": "The correct shortcut is Ctrl+D",
+  "fixed": {
+   "q": "What is the shortcut for 'Deselect All' in Photoshop?",
+   "o": [
+    "Ctrl+A",
+    "Ctrl+D",
+    "Ctrl+Z",
+    "Ctrl+X"
+   ],
+   "a": 1
+  }
+ },
+ {
+  "topic": "Photoshop",
+  "question": "What is the shortcut for 'Invert Selection' in Photoshop?",
+  "kind": "wrong",
+  "why": "The correct shortcut is Ctrl+Shift+I",
+  "fixed": {
+   "q": "What is the shortcut for 'Invert Selection' in Photoshop?",
+   "o": [
+    "Ctrl+Shift+A",
+    "Ctrl+I",
+    "Ctrl+Alt+I",
+    "Ctrl+Shift+I"
+   ],
+   "a": 3
+  }
+ },
+ {
+  "topic": "Photoshop",
+  "question": "What is the shortcut for 'Feather' in Photoshop?",
+  "kind": "wrong",
+  "why": "The correct shortcut is Shift+F6",
+  "fixed": {
+   "q": "What is the shortcut for 'Feather' in Photoshop?",
+   "o": [
+    "Shift+F5",
+    "Ctrl+F6",
+    "Shift+F6",
+    "Ctrl+F5"
+   ],
+   "a": 2
+  }
+ },
+ {
+  "topic": "Photoshop",
+  "question": "What is the shortcut for 'Free Transform' in Photoshop?",
+  "kind": "wrong",
+  "why": "The correct shortcut is Ctrl+T",
+  "fixed": {
+   "q": "What is the shortcut for 'Free Transform' in Photoshop?",
+   "o": [
+    "Ctrl+R",
+    "Ctrl+T",
+    "Ctrl+Shift+T",
+    "Ctrl+E"
+   ],
+   "a": 1
+  }
+ },
+ {
+  "topic": "Photoshop",
+  "question": "What is the shortcut for 'Hide/Show Layers Panel' in Photoshop?",
+  "kind": "wrong",
+  "why": "The correct shortcut is F7",
+  "fixed": {
+   "q": "What is the shortcut for 'Hide/Show Layers Panel' in Photoshop?",
+   "o": [
+    "Ctrl+T",
+    "Ctrl+L",
+    "Ctrl+H",
+    "F7"
+   ],
+   "a": 3
+  }
+ },
+ {
+  "topic": "Photoshop",
+  "question": "What is the shortcut for 'Add a New Layer' in Photoshop?",
+  "kind": "wrong",
+  "why": "The correct shortcut is Ctrl+Shift+N",
+  "fixed": {
+   "q": "What is the shortcut for 'Add a New Layer' in Photoshop?",
+   "o": [
+    "Ctrl+O",
+    "Ctrl+N",
+    "Ctrl+L",
+    "Ctrl+Shift+N"
+   ],
+   "a": 3
+  }
+ },
+ {
+  "topic": "Photoshop",
+  "question": "What is the shortcut for 'Duplicate Layer' in Photoshop?",
+  "kind": "wrong",
+  "why": "The correct shortcut is Ctrl+J",
+  "fixed": {
+   "q": "What is the shortcut for 'Duplicate Layer' in Photoshop?",
+   "o": [
+    "Ctrl+D",
+    "Ctrl+Shift+J",
+    "Ctrl+J",
+    "Ctrl+L"
+   ],
+   "a": 2
+  }
+ },
+ {
+  "topic": "Photoshop",
+  "question": "What is the shortcut for 'Brush Size' in Photoshop?",
+  "kind": "wrong",
+  "why": "The correct shortcut is Alt+Right Click",
+  "fixed": {
+   "q": "What is the shortcut for 'Brush Size' in Photoshop?",
+   "o": [
+    "Alt+Left Click",
+    "Ctrl+Right Click",
+    "Shift+Left Click",
+    "Alt+Right Click"
+   ],
+   "a": 3
+  }
+ },
+ {
+  "topic": "Photoshop",
+  "question": "What is the shortcut for 'Switch Foreground and Background Colors' in Photoshop?",
+  "kind": "wrong",
+  "why": "The correct shortcut is X",
+  "fixed": {
+   "q": "What is the shortcut for 'Switch Foreground and Background Colors' in Photoshop?",
+   "o": [
+    "C",
+    "X",
+    "B",
+    "Z"
+   ],
+   "a": 1
+  }
+ },
+ {
+  "topic": "Photoshop",
+  "question": "What is the shortcut for 'Fill with Background Color' in Photoshop?",
+  "kind": "wrong",
+  "why": "The correct shortcut is Ctrl+Backspace",
+  "fixed": {
+   "q": "What is the shortcut for 'Fill with Background Color' in Photoshop?",
+   "o": [
+    "Ctrl+Shift+Backspace",
+    "Alt+Backspace",
+    "Shift+Backspace",
+    "Ctrl+Backspace"
+   ],
+   "a": 3
+  }
+ },
+ {
+  "topic": "Photoshop",
+  "question": "What is the shortcut for 'Invert Colors' in Photoshop?",
+  "kind": "wrong",
+  "why": "The correct shortcut is Ctrl+I",
+  "fixed": {
+   "q": "What is the shortcut for 'Invert Colors' in Photoshop?",
+   "o": [
+    "Ctrl+Alt+I",
+    "Ctrl+I",
+    "Ctrl+Shift+I",
+    "Ctrl+T"
+   ],
+   "a": 1
+  }
+ },
+ {
+  "topic": "Photoshop",
+  "question": "What is the shortcut for 'Fill with Foreground Color' in Photoshop?",
+  "kind": "wrong",
+  "why": "The correct shortcut is Alt+Delete",
+  "fixed": {
+   "q": "What is the shortcut for 'Fill with Foreground Color' in Photoshop?",
+   "o": [
+    "Ctrl+Delete",
+    "Shift+Delete",
+    "Alt+Delete",
+    "Ctrl+Alt+Delete"
+   ],
+   "a": 2
+  }
+ },
+ {
+  "topic": "Photoshop",
+  "question": "What is the shortcut for 'Edit in Camera Raw' in Photoshop?",
+  "kind": "wrong",
+  "why": "The correct shortcut is Ctrl+Shift+A",
+  "fixed": {
+   "q": "What is the shortcut for the 'Camera Raw Filter' in Photoshop?",
+   "o": [
+    "Ctrl+Shift+E",
+    "Ctrl+R",
+    "Ctrl+Shift+A",
+    "Ctrl+Shift+P"
+   ],
+   "a": 2
+  }
+ },
+ {
+  "topic": "Photoshop",
+  "question": "What is the shortcut for 'Show/Hide Paths' in Photoshop?",
+  "kind": "wrong",
+  "why": "The correct shortcut is Ctrl+Shift+H; Ctrl+P prints",
+  "fixed": {
+   "q": "What is the shortcut for 'Show/Hide Paths' in Photoshop?",
+   "o": [
+    "Ctrl+H",
+    "Ctrl+P",
+    "Ctrl+Shift+H",
+    "Ctrl+Alt+H"
+   ],
+   "a": 2
+  }
+ },
+ {
+  "topic": "Photoshop",
+  "question": "What is the shortcut for 'Transform Selection' in Photoshop?",
+  "kind": "reworded",
+  "why": "Photoshop has no default shortcut for Transform Selection",
+  "fixed": {
+   "q": "What is the shortcut for 'Transform Again' in Photoshop?",
+   "o": [
+    "Ctrl+Shift+R",
+    "Ctrl+T",
+    "Ctrl+Shift+T",
+    "Ctrl+R"
+   ],
+   "a": 2
+  }
+ },
+ {
+  "topic": "Photoshop",
+  "question": "What is the shortcut for 'New Adjustment Layer' in Photoshop?",
+  "kind": "reworded",
+  "why": "Photoshop has no default shortcut for this; now asks what the marked keys really do",
+  "fixed": {
+   "q": "What is the shortcut for 'Auto Contrast' in Photoshop?",
+   "o": [
+    "Ctrl+Alt+L",
+    "Ctrl+Alt+Shift+L",
+    "Ctrl+Shift+N",
+    "Ctrl+N"
+   ],
+   "a": 1
+  }
+ },
+ {
+  "topic": "Photoshop",
+  "question": "What is the shortcut for 'Open Layer Style Dialog' in Photoshop?",
+  "kind": "reworded",
+  "why": "Photoshop has no default shortcut for Layer Style",
+  "fixed": {
+   "q": "What is the shortcut for the 'Levels' dialog in Photoshop?",
+   "o": [
+    "Ctrl+Alt+L",
+    "Ctrl+S",
+    "Ctrl+L",
+    "Ctrl+Shift+F"
+   ],
+   "a": 2
+  }
+ },
+ {
+  "topic": "Photoshop",
+  "question": "What is the shortcut for 'Layer Mask' in Photoshop?",
+  "kind": "reworded",
+  "why": "Photoshop has no default shortcut for this; now asks what the marked keys really do",
+  "fixed": {
+   "q": "What is the shortcut for creating a new layer without a dialog box in Photoshop?",
+   "o": [
+    "Ctrl+Alt+Shift+N",
+    "Ctrl+Alt+M",
+    "Ctrl+Shift+M",
+    "Ctrl+Shift+Alt+M"
+   ],
+   "a": 0
+  }
+ },
+ {
+  "topic": "Photoshop",
+  "question": "What is the shortcut for 'Activate the Previous Tool' in Photoshop?",
+  "kind": "reworded",
+  "why": "Photoshop has no shortcut for the previous tool",
+  "fixed": {
+   "q": "What is the shortcut for 'Step Backward' ('Toggle Last State' in newer versions) in Photoshop?",
+   "o": [
+    "Shift+Ctrl+Z",
+    "Ctrl+Z",
+    "Shift+Z",
+    "Ctrl+Alt+Z"
+   ],
+   "a": 3
+  }
+ },
+ {
+  "topic": "Photoshop",
+  "question": "What is the shortcut for 'Auto-Align Layers' in Photoshop?",
+  "kind": "reworded",
+  "why": "Photoshop has no default shortcut for this; now asks what the marked keys really do",
+  "fixed": {
+   "q": "What is the shortcut for 'Free Transform' on a duplicate in Photoshop?",
+   "o": [
+    "Ctrl+Shift+A",
+    "Ctrl+Alt+T",
+    "Ctrl+T",
+    "Ctrl+Shift+M"
+   ],
+   "a": 1
+  }
+ },
+ {
+  "topic": "Photoshop",
+  "question": "What is the shortcut for 'Converting to Smart Object' in Photoshop?",
+  "kind": "reworded",
+  "why": "Photoshop has no default shortcut for this; now asks what the marked keys really do",
+  "fixed": {
+   "q": "What is the shortcut for 'Save for Web' in Photoshop?",
+   "o": [
+    "Ctrl+Shift+S",
+    "Ctrl+S",
+    "Ctrl+Alt+S",
+    "Ctrl+Shift+Alt+S"
+   ],
+   "a": 3
+  }
+ },
+ {
+  "topic": "Input & Output Devices",
+  "question": "Which device can both input and output data?",
+  "kind": "ambiguous",
+  "why": "A hard drive also does both",
+  "fixed": {
+   "q": "Which device can both input and output data?",
+   "o": [
+    "Scanner",
+    "Printer",
+    "Monitor",
+    "Touch Screen"
+   ],
+   "a": 3
+  }
+ },
+ {
+  "topic": "Input & Output Devices",
+  "question": "Which of the following devices is used for processing data?",
+  "kind": "wrong",
+  "why": "The CPU processes data, not RAM; CPU was not among the options",
+  "fixed": {
+   "q": "Which of the following devices is used for processing data?",
+   "o": [
+    "CPU",
+    "Mouse",
+    "Speaker",
+    "Monitor"
+   ],
+   "a": 0
+  }
+ },
+ {
+  "topic": "Computer Components",
+  "question": "Which component helps improve the performance of the CPU?",
+  "kind": "wrong",
+  "why": "Cache memory speeds up the CPU; a GPU handles graphics",
+  "fixed": {
+   "q": "Which component helps improve the performance of the CPU?",
+   "o": [
+    "Cache Memory",
+    "HDD",
+    "Monitor",
+    "Power Supply"
+   ],
+   "a": 0
+  }
+ }
+]
