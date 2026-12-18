@@ -26,6 +26,12 @@ const EMAIL = 'hellowsupprt@gmail.com';
 const CERT_MIN = 50;
 const CERT_DISCOUNT = 40;
 
+/* Ads are switched OFF (December 2026). AdSense limited ad serving on the whole account after
+ * very high click rates on this student site (about 3%, where 0.5-1.5% is normal), including
+ * the ad shown right after a test result. Turn back on only after the limit is lifted, and
+ * never next to quiz buttons or results. */
+const ADS = false;
+
 /* Ad units. Slot ids come from the AdSense account; the format decides how the
  * unit renders, so keep them paired. */
 const AD = {
@@ -137,7 +143,7 @@ function head(o) {
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css">
 ${o.schema || ''}
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${PUB}" crossorigin="anonymous"></script>
+${ADS ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${PUB}" crossorigin="anonymous"></script>` : ''}
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -163,6 +169,7 @@ ${o.schema || ''}
 }
 
 function ad(key) {
+  if (!ADS) return '';
   const a = AD[key];
   return `<div class="ad-slot">
   <div class="ad-label">Advertisement</div>
@@ -174,6 +181,7 @@ function ad(key) {
 // The result ad is cloned in by quiz.js only once a student finishes a test, so
 // the slot is never requested on a page view that never reaches a result.
 function resultAdTemplate() {
+  if (!ADS) return '';
   const a = AD.result;
   return `<template id="result-ad-tpl">
   <div class="ad-label">Advertisement</div>
